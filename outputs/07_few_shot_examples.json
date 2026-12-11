@@ -1,0 +1,192 @@
+{
+  "seed": 42,
+  "per_intent": 3,
+  "word_range": [
+    4,
+    25
+  ],
+  "source": "data/splits/train.csv",
+  "order": "round-robin by intent, in prompt order",
+  "examples": [
+    {
+      "row_index": 38,
+      "text": "can you share card tracking number?",
+      "category": "card_arrival"
+    },
+    {
+      "row_index": 327,
+      "text": "How long is a delivery to the US?",
+      "category": "card_delivery_estimate"
+    },
+    {
+      "row_index": 257,
+      "text": "What's going on? My card wont accept any transactions.",
+      "category": "card_not_working"
+    },
+    {
+      "row_index": 786,
+      "text": "I believe that my card has been stolen!",
+      "category": "lost_or_stolen_card"
+    },
+    {
+      "row_index": 193,
+      "text": "why do i have a failed transfer",
+      "category": "failed_transfer"
+    },
+    {
+      "row_index": 29,
+      "text": "Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?",
+      "category": "cancel_transfer"
+    },
+    {
+      "row_index": 284,
+      "text": "How long will my transaction take?",
+      "category": "transfer_not_received_by_recipient"
+    },
+    {
+      "row_index": 52,
+      "text": "Why am i being charged for withdrawing cash funds?",
+      "category": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 390,
+      "text": "Why can't I withdraw money?",
+      "category": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 769,
+      "text": "i need to know about exchange rates",
+      "category": "exchange_rate"
+    },
+    {
+      "row_index": 352,
+      "text": "I do not recognize the card payment.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "row_index": 463,
+      "text": "Why was I charged a higher exchange rate when I bought something abroad?",
+      "category": "card_payment_wrong_exchange_rate"
+    },
+    {
+      "row_index": 105,
+      "text": "Is there a way to track the new card you sent me?",
+      "category": "card_arrival"
+    },
+    {
+      "row_index": 376,
+      "text": "I need my card to be delivered fast",
+      "category": "card_delivery_estimate"
+    },
+    {
+      "row_index": 337,
+      "text": "I am unable to use my card for some reason.",
+      "category": "card_not_working"
+    },
+    {
+      "row_index": 1033,
+      "text": "Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.",
+      "category": "lost_or_stolen_card"
+    },
+    {
+      "row_index": 968,
+      "text": "My transfer failed to process correctly. Is there a reason this would happen?",
+      "category": "failed_transfer"
+    },
+    {
+      "row_index": 45,
+      "text": "Am I able to stop a transfer?",
+      "category": "cancel_transfer"
+    },
+    {
+      "row_index": 301,
+      "text": "The money has not yet been placed in recipients account.",
+      "category": "transfer_not_received_by_recipient"
+    },
+    {
+      "row_index": 751,
+      "text": "Why have I been charged a fee for cash withdrawal?",
+      "category": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 1026,
+      "text": "The ATM wouldn't allow me to withdraw money",
+      "category": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 1074,
+      "text": "explain the interbank exchange rate",
+      "category": "exchange_rate"
+    },
+    {
+      "row_index": 728,
+      "text": "I don't recognize a purchase that was made with my card.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "row_index": 1085,
+      "text": "Seems like the exchange rate for my payment last Saturday was wrong. I was charged extra.",
+      "category": "card_payment_wrong_exchange_rate"
+    },
+    {
+      "row_index": 802,
+      "text": "Is there a reason my new card hasn't arrived yet?",
+      "category": "card_arrival"
+    },
+    {
+      "row_index": 521,
+      "text": "Can I have my card delivered on Tuesday?",
+      "category": "card_delivery_estimate"
+    },
+    {
+      "row_index": 1352,
+      "text": "I haven't been able to complete any transactions on my card today. Do you know what's wrong?",
+      "category": "card_not_working"
+    },
+    {
+      "row_index": 1174,
+      "text": "I'm panicking!  I lost my card!  Help!",
+      "category": "lost_or_stolen_card"
+    },
+    {
+      "row_index": 1312,
+      "text": "My transfer didn't work how come?",
+      "category": "failed_transfer"
+    },
+    {
+      "row_index": 116,
+      "text": "I need a transfer cancelled.",
+      "category": "cancel_transfer"
+    },
+    {
+      "row_index": 928,
+      "text": "When will I get my money? It's been too long.",
+      "category": "transfer_not_received_by_recipient"
+    },
+    {
+      "row_index": 827,
+      "text": "A percentage fee was charged to my withdrawal.",
+      "category": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 1094,
+      "text": "Why do I get declined when I try to withdraw cash?",
+      "category": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 1370,
+      "text": "What factors determine your exchange rate?",
+      "category": "exchange_rate"
+    },
+    {
+      "row_index": 880,
+      "text": "Hi something is going on with the app.  I see some payments I didn't make?",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "row_index": 1169,
+      "text": "I think there has been a mistake on my exchange rate for this purchase.",
+      "category": "card_payment_wrong_exchange_rate"
+    }
+  ]
+}

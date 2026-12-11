@@ -1,0 +1,2 @@
+scikit-learn==1.6.1
+mlx-lm==0.32.2

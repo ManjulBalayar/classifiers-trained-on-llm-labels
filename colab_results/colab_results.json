@@ -1,0 +1,1707 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "dtype": "torch.float16",
+  "decoding": "greedy, max_new_tokens=24, repetition_penalty=1.0",
+  "labeling_seconds": {
+    "zero_shot": 128.99851608276367,
+    "few_shot": 689.5580461025238
+  },
+  "repaired_rows": {
+    "zero_shot": 12,
+    "few_shot": 0
+  },
+  "few_shot_example_rows": [
+    29,
+    38,
+    45,
+    52,
+    105,
+    116,
+    193,
+    257,
+    284,
+    301,
+    327,
+    337,
+    352,
+    376,
+    390,
+    463,
+    521,
+    728,
+    751,
+    769,
+    786,
+    802,
+    827,
+    880,
+    928,
+    968,
+    1026,
+    1033,
+    1074,
+    1085,
+    1094,
+    1169,
+    1174,
+    1312,
+    1352,
+    1370
+  ],
+  "agreement": {
+    "local_zero_4bit": {
+      "all_1376": {
+        "n": 1376,
+        "accuracy": 0.6351744186046512,
+        "macro_f1": 0.612461471117158,
+        "per_intent": {
+          "card_arrival": 0.6065573770491803,
+          "card_delivery_estimate": 0.6888888888888889,
+          "card_not_working": 0.9555555555555556,
+          "lost_or_stolen_card": 0.9090909090909091,
+          "failed_transfer": 0.07272727272727272,
+          "cancel_transfer": 0.84,
+          "transfer_not_received_by_recipient": 0.6715328467153284,
+          "cash_withdrawal_charge": 0.9078014184397163,
+          "declined_cash_withdrawal": 0.18840579710144928,
+          "exchange_rate": 0.9888888888888889,
+          "card_payment_not_recognised": 0.5373134328358209,
+          "card_payment_wrong_exchange_rate": 0.5413533834586466
+        },
+        "times_used": {
+          "transfer_not_received_by_recipient": 156,
+          "exchange_rate": 150,
+          "card_not_working": 173,
+          "card_payment_not_recognised": 79,
+          "card_payment_wrong_exchange_rate": 104,
+          "card_delivery_estimate": 124,
+          "cash_withdrawal_charge": 187,
+          "cancel_transfer": 154,
+          "card_arrival": 148,
+          "lost_or_stolen_card": 62,
+          "declined_cash_withdrawal": 30,
+          "failed_transfer": 9
+        },
+        "confusions": [
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            61
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            57
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            51
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            44
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            43
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            41
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            28
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_payment_wrong_exchange_rate"
+            ],
+            24
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_not_working"
+            ],
+            19
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            18
+          ]
+        ]
+      },
+      "model_rows_1340": {
+        "n": 1340,
+        "accuracy": 0.6313432835820896,
+        "macro_f1": 0.6080157784319463,
+        "per_intent": {
+          "card_arrival": 0.6050420168067226,
+          "card_delivery_estimate": 0.6781609195402298,
+          "card_not_working": 0.9540229885057471,
+          "lost_or_stolen_card": 0.9047619047619048,
+          "failed_transfer": 0.06542056074766354,
+          "cancel_transfer": 0.8360655737704918,
+          "transfer_not_received_by_recipient": 0.6791044776119403,
+          "cash_withdrawal_charge": 0.9057971014492754,
+          "declined_cash_withdrawal": 0.18518518518518517,
+          "exchange_rate": 0.9885057471264368,
+          "card_payment_not_recognised": 0.5267175572519084,
+          "card_payment_wrong_exchange_rate": 0.5384615384615384
+        },
+        "times_used": {
+          "transfer_not_received_by_recipient": 153,
+          "exchange_rate": 146,
+          "card_not_working": 170,
+          "card_payment_not_recognised": 76,
+          "card_payment_wrong_exchange_rate": 102,
+          "card_delivery_estimate": 119,
+          "cash_withdrawal_charge": 182,
+          "cancel_transfer": 151,
+          "card_arrival": 145,
+          "lost_or_stolen_card": 59,
+          "declined_cash_withdrawal": 29,
+          "failed_transfer": 8
+        },
+        "confusions": [
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            60
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            55
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            49
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            44
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            42
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            41
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            28
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_payment_wrong_exchange_rate"
+            ],
+            24
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_not_working"
+            ],
+            19
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            17
+          ]
+        ]
+      }
+    },
+    "colab_zero": {
+      "all_1376": {
+        "n": 1376,
+        "accuracy": 0.6693313953488372,
+        "macro_f1": 0.6422689705383783,
+        "per_intent": {
+          "card_arrival": 0.7704918032786885,
+          "card_delivery_estimate": 0.6111111111111112,
+          "card_not_working": 0.8111111111111111,
+          "lost_or_stolen_card": 0.9242424242424242,
+          "failed_transfer": 0.02727272727272727,
+          "cancel_transfer": 0.832,
+          "transfer_not_received_by_recipient": 0.5328467153284672,
+          "cash_withdrawal_charge": 0.9787234042553191,
+          "declined_cash_withdrawal": 0.2391304347826087,
+          "exchange_rate": 0.9777777777777777,
+          "card_payment_not_recognised": 0.7686567164179104,
+          "card_payment_wrong_exchange_rate": 0.7218045112781954
+        },
+        "times_used": {
+          "card_delivery_estimate": 178,
+          "exchange_rate": 125,
+          "transfer_not_received_by_recipient": 116,
+          "card_payment_not_recognised": 144,
+          "card_payment_wrong_exchange_rate": 114,
+          "cash_withdrawal_charge": 184,
+          "cancel_transfer": 111,
+          "card_arrival": 146,
+          "lost_or_stolen_card": 70,
+          "card_not_working": 145,
+          "declined_cash_withdrawal": 35,
+          "failed_transfer": 8
+        },
+        "confusions": [
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            52
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            42
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            41
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            40
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            37
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_delivery_estimate"
+            ],
+            37
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            35
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            25
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_not_working"
+            ],
+            17
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_payment_not_recognised"
+            ],
+            13
+          ]
+        ]
+      },
+      "model_rows_1340": {
+        "n": 1340,
+        "accuracy": 0.6656716417910448,
+        "macro_f1": 0.6378846255160503,
+        "per_intent": {
+          "card_arrival": 0.7647058823529411,
+          "card_delivery_estimate": 0.5977011494252874,
+          "card_not_working": 0.8160919540229885,
+          "lost_or_stolen_card": 0.9206349206349206,
+          "failed_transfer": 0.018691588785046728,
+          "cancel_transfer": 0.8278688524590164,
+          "transfer_not_received_by_recipient": 0.5373134328358209,
+          "cash_withdrawal_charge": 0.9782608695652174,
+          "declined_cash_withdrawal": 0.23703703703703705,
+          "exchange_rate": 0.9770114942528736,
+          "card_payment_not_recognised": 0.7633587786259542,
+          "card_payment_wrong_exchange_rate": 0.7153846153846154
+        },
+        "times_used": {
+          "card_delivery_estimate": 173,
+          "exchange_rate": 122,
+          "transfer_not_received_by_recipient": 114,
+          "card_payment_not_recognised": 141,
+          "card_payment_wrong_exchange_rate": 111,
+          "cash_withdrawal_charge": 179,
+          "cancel_transfer": 108,
+          "card_arrival": 142,
+          "lost_or_stolen_card": 67,
+          "card_not_working": 142,
+          "declined_cash_withdrawal": 34,
+          "failed_transfer": 7
+        },
+        "confusions": [
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            51
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            41
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            40
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            39
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            37
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_delivery_estimate"
+            ],
+            37
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            35
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            25
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_not_working"
+            ],
+            16
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_payment_not_recognised"
+            ],
+            13
+          ]
+        ]
+      }
+    },
+    "colab_few": {
+      "all_1376": {
+        "n": 1376,
+        "accuracy": 0.8909883720930233,
+        "macro_f1": 0.8853089993331142,
+        "per_intent": {
+          "card_arrival": 0.8032786885245902,
+          "card_delivery_estimate": 0.7444444444444445,
+          "card_not_working": 0.8777777777777778,
+          "lost_or_stolen_card": 0.9393939393939394,
+          "failed_transfer": 0.9181818181818182,
+          "cancel_transfer": 1.0,
+          "transfer_not_received_by_recipient": 0.9416058394160584,
+          "cash_withdrawal_charge": 0.9645390070921985,
+          "declined_cash_withdrawal": 0.8768115942028986,
+          "exchange_rate": 0.9888888888888889,
+          "card_payment_not_recognised": 0.8283582089552238,
+          "card_payment_wrong_exchange_rate": 0.8120300751879699
+        },
+        "times_used": {
+          "transfer_not_received_by_recipient": 136,
+          "exchange_rate": 114,
+          "failed_transfer": 122,
+          "card_payment_not_recognised": 112,
+          "card_payment_wrong_exchange_rate": 109,
+          "card_delivery_estimate": 90,
+          "cash_withdrawal_charge": 140,
+          "cancel_transfer": 135,
+          "card_arrival": 123,
+          "lost_or_stolen_card": 70,
+          "card_not_working": 97,
+          "declined_cash_withdrawal": 128
+        },
+        "confusions": [
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            23
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            23
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            19
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            14
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "failed_transfer"
+            ],
+            11
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            5
+          ],
+          [
+            [
+              "card_not_working",
+              "declined_cash_withdrawal"
+            ],
+            5
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "cancel_transfer"
+            ],
+            4
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            4
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            4
+          ]
+        ]
+      },
+      "model_rows_1340": {
+        "n": 1340,
+        "accuracy": 0.8880597014925373,
+        "macro_f1": 0.881939314324724,
+        "per_intent": {
+          "card_arrival": 0.7983193277310925,
+          "card_delivery_estimate": 0.735632183908046,
+          "card_not_working": 0.8735632183908046,
+          "lost_or_stolen_card": 0.9365079365079365,
+          "failed_transfer": 0.9158878504672897,
+          "cancel_transfer": 1.0,
+          "transfer_not_received_by_recipient": 0.9402985074626866,
+          "cash_withdrawal_charge": 0.9637681159420289,
+          "declined_cash_withdrawal": 0.8740740740740741,
+          "exchange_rate": 0.9885057471264368,
+          "card_payment_not_recognised": 0.8244274809160306,
+          "card_payment_wrong_exchange_rate": 0.8076923076923077
+        },
+        "times_used": {
+          "transfer_not_received_by_recipient": 133,
+          "exchange_rate": 111,
+          "failed_transfer": 119,
+          "card_payment_not_recognised": 109,
+          "card_payment_wrong_exchange_rate": 106,
+          "card_delivery_estimate": 87,
+          "cash_withdrawal_charge": 137,
+          "cancel_transfer": 132,
+          "card_arrival": 120,
+          "lost_or_stolen_card": 67,
+          "card_not_working": 94,
+          "declined_cash_withdrawal": 125
+        },
+        "confusions": [
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            23
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            23
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            19
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            14
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "failed_transfer"
+            ],
+            11
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            5
+          ],
+          [
+            [
+              "card_not_working",
+              "declined_cash_withdrawal"
+            ],
+            5
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "cancel_transfer"
+            ],
+            4
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            4
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "classifiers": {
+    "human": {
+      "logistic_regression": {
+        "param": "C=10.0",
+        "val_grid": {
+          "0.1": 0.7871,
+          "1.0": 0.9383,
+          "10.0": 0.9449
+        },
+        "val_macro_f1": 0.9448653626771187,
+        "test_accuracy": 0.9416666666666667,
+        "test_macro_f1": 0.9420311550172845,
+        "errors": 28,
+        "per_intent_f1": {
+          "cancel_transfer": 0.9743589743589743,
+          "card_arrival": 0.8395061728395061,
+          "card_delivery_estimate": 0.926829268292683,
+          "card_not_working": 0.9382716049382716,
+          "card_payment_not_recognised": 0.9629629629629629,
+          "card_payment_wrong_exchange_rate": 0.975,
+          "cash_withdrawal_charge": 0.975,
+          "declined_cash_withdrawal": 0.961038961038961,
+          "exchange_rate": 0.9620253164556962,
+          "failed_transfer": 0.925,
+          "lost_or_stolen_card": 0.9487179487179487,
+          "transfer_not_received_by_recipient": 0.9156626506024096
+        },
+        "confusions": [
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            3
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            2
+          ],
+          [
+            [
+              "card_not_working",
+              "card_arrival"
+            ],
+            2
+          ],
+          [
+            [
+              "lost_or_stolen_card",
+              "card_arrival"
+            ],
+            2
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "failed_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            2
+          ],
+          [
+            [
+              "card_arrival",
+              "card_not_working"
+            ],
+            1
+          ],
+          [
+            [
+              "card_arrival",
+              "transfer_not_received_by_recipient"
+            ],
+            1
+          ]
+        ]
+      },
+      "linear_svm": {
+        "param": "C=1.0",
+        "val_grid": {
+          "0.1": 0.9278,
+          "1.0": 0.943,
+          "10.0": 0.9418
+        },
+        "val_macro_f1": 0.9429814269125535,
+        "test_accuracy": 0.9375,
+        "test_macro_f1": 0.937748186948686,
+        "errors": 30,
+        "per_intent_f1": {
+          "cancel_transfer": 0.9743589743589743,
+          "card_arrival": 0.8461538461538461,
+          "card_delivery_estimate": 0.8888888888888888,
+          "card_not_working": 0.9382716049382716,
+          "card_payment_not_recognised": 0.9620253164556962,
+          "card_payment_wrong_exchange_rate": 0.9512195121951219,
+          "cash_withdrawal_charge": 0.975,
+          "declined_cash_withdrawal": 0.9743589743589743,
+          "exchange_rate": 0.9743589743589743,
+          "failed_transfer": 0.9135802469135802,
+          "lost_or_stolen_card": 0.95,
+          "transfer_not_received_by_recipient": 0.9047619047619048
+        },
+        "confusions": [
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            3
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            3
+          ],
+          [
+            [
+              "card_arrival",
+              "transfer_not_received_by_recipient"
+            ],
+            2
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "failed_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            2
+          ],
+          [
+            [
+              "card_arrival",
+              "card_not_working"
+            ],
+            1
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            1
+          ],
+          [
+            [
+              "exchange_rate",
+              "card_delivery_estimate"
+            ],
+            1
+          ]
+        ]
+      },
+      "perceptron": {
+        "param": "eta0=1.0",
+        "val_grid": {
+          "0.01": 0.8931,
+          "0.1": 0.8931,
+          "1.0": 0.8933
+        },
+        "val_macro_f1": 0.8933364277460499,
+        "test_accuracy": 0.9145833333333333,
+        "test_macro_f1": 0.9140132407350513,
+        "errors": 41,
+        "per_intent_f1": {
+          "cancel_transfer": 0.9382716049382716,
+          "card_arrival": 0.7733333333333333,
+          "card_delivery_estimate": 0.85,
+          "card_not_working": 0.926829268292683,
+          "card_payment_not_recognised": 0.9230769230769231,
+          "card_payment_wrong_exchange_rate": 0.9523809523809523,
+          "cash_withdrawal_charge": 0.9620253164556962,
+          "declined_cash_withdrawal": 0.9487179487179487,
+          "exchange_rate": 0.9620253164556962,
+          "failed_transfer": 0.9113924050632911,
+          "lost_or_stolen_card": 0.9629629629629629,
+          "transfer_not_received_by_recipient": 0.8571428571428571
+        },
+        "confusions": [
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            6
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            4
+          ],
+          [
+            [
+              "card_arrival",
+              "transfer_not_received_by_recipient"
+            ],
+            3
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            2
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "failed_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "cancel_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            2
+          ],
+          [
+            [
+              "cash_withdrawal_charge",
+              "card_payment_not_recognised"
+            ],
+            2
+          ]
+        ]
+      }
+    },
+    "local_zero_4bit": {
+      "logistic_regression": {
+        "param": "C=10.0",
+        "val_grid": {
+          "0.1": 0.4242,
+          "1.0": 0.5799,
+          "10.0": 0.604
+        },
+        "val_macro_f1": 0.604013758523105,
+        "test_accuracy": 0.6708333333333333,
+        "test_macro_f1": 0.6339884720325318,
+        "errors": 158,
+        "per_intent_f1": {
+          "cancel_transfer": 0.7578947368421053,
+          "card_arrival": 0.5555555555555556,
+          "card_delivery_estimate": 0.6329113924050633,
+          "card_not_working": 0.7037037037037037,
+          "card_payment_not_recognised": 0.6440677966101694,
+          "card_payment_wrong_exchange_rate": 0.6111111111111112,
+          "cash_withdrawal_charge": 0.8247422680412371,
+          "declined_cash_withdrawal": 0.4,
+          "exchange_rate": 0.8247422680412371,
+          "failed_transfer": 0.09523809523809523,
+          "lost_or_stolen_card": 0.9473684210526315,
+          "transfer_not_received_by_recipient": 0.6105263157894737
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            23
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            16
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            15
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            14
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            13
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            10
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_not_working"
+            ],
+            10
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            10
+          ]
+        ]
+      },
+      "linear_svm": {
+        "param": "C=10.0",
+        "val_grid": {
+          "0.1": 0.5974,
+          "1.0": 0.6046,
+          "10.0": 0.6097
+        },
+        "val_macro_f1": 0.6097372540426664,
+        "test_accuracy": 0.66875,
+        "test_macro_f1": 0.6365182493486056,
+        "errors": 159,
+        "per_intent_f1": {
+          "cancel_transfer": 0.7422680412371134,
+          "card_arrival": 0.5376344086021505,
+          "card_delivery_estimate": 0.5789473684210527,
+          "card_not_working": 0.7047619047619048,
+          "card_payment_not_recognised": 0.5714285714285714,
+          "card_payment_wrong_exchange_rate": 0.64,
+          "cash_withdrawal_charge": 0.8333333333333334,
+          "declined_cash_withdrawal": 0.4,
+          "exchange_rate": 0.8080808080808081,
+          "failed_transfer": 0.2222222222222222,
+          "lost_or_stolen_card": 0.9473684210526315,
+          "transfer_not_received_by_recipient": 0.6521739130434783
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            19
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            16
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            16
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            15
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            14
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            11
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_not_working"
+            ],
+            11
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_payment_wrong_exchange_rate"
+            ],
+            9
+          ]
+        ]
+      },
+      "perceptron": {
+        "param": "eta0=0.1",
+        "val_grid": {
+          "0.01": 0.5964,
+          "0.1": 0.5964,
+          "1.0": 0.5766
+        },
+        "val_macro_f1": 0.5963669241594945,
+        "test_accuracy": 0.6479166666666667,
+        "test_macro_f1": 0.6064176863406164,
+        "errors": 169,
+        "per_intent_f1": {
+          "cancel_transfer": 0.7422680412371134,
+          "card_arrival": 0.5652173913043478,
+          "card_delivery_estimate": 0.5569620253164557,
+          "card_not_working": 0.7326732673267327,
+          "card_payment_not_recognised": 0.48148148148148145,
+          "card_payment_wrong_exchange_rate": 0.6666666666666666,
+          "cash_withdrawal_charge": 0.7878787878787878,
+          "declined_cash_withdrawal": 0.36,
+          "exchange_rate": 0.8080808080808081,
+          "failed_transfer": 0.09090909090909091,
+          "lost_or_stolen_card": 0.9230769230769231,
+          "transfer_not_received_by_recipient": 0.5617977528089888
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            22
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            17
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            15
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            14
+          ],
+          [
+            [
+              "failed_transfer",
+              "cancel_transfer"
+            ],
+            12
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            10
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_payment_wrong_exchange_rate"
+            ],
+            8
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            8
+          ]
+        ]
+      }
+    },
+    "colab_zero": {
+      "logistic_regression": {
+        "param": "C=1.0",
+        "val_grid": {
+          "0.1": 0.5345,
+          "1.0": 0.6589,
+          "10.0": 0.6399
+        },
+        "val_macro_f1": 0.6589048750014137,
+        "test_accuracy": 0.7125,
+        "test_macro_f1": 0.6774755126215504,
+        "errors": 138,
+        "per_intent_f1": {
+          "cancel_transfer": 0.8974358974358975,
+          "card_arrival": 0.6597938144329897,
+          "card_delivery_estimate": 0.4752475247524752,
+          "card_not_working": 0.7789473684210526,
+          "card_payment_not_recognised": 0.8860759493670886,
+          "card_payment_wrong_exchange_rate": 0.8947368421052632,
+          "cash_withdrawal_charge": 0.8,
+          "declined_cash_withdrawal": 0.3673469387755102,
+          "exchange_rate": 0.9285714285714286,
+          "failed_transfer": 0.0,
+          "lost_or_stolen_card": 0.9066666666666666,
+          "transfer_not_received_by_recipient": 0.5348837209302325
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            21
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            19
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            16
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            16
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_delivery_estimate"
+            ],
+            12
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            9
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            6
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            4
+          ]
+        ]
+      },
+      "linear_svm": {
+        "param": "C=0.1",
+        "val_grid": {
+          "0.1": 0.6562,
+          "1.0": 0.6423,
+          "10.0": 0.6222
+        },
+        "val_macro_f1": 0.6561714459679587,
+        "test_accuracy": 0.7125,
+        "test_macro_f1": 0.6765024700073502,
+        "errors": 138,
+        "per_intent_f1": {
+          "cancel_transfer": 0.8717948717948718,
+          "card_arrival": 0.6666666666666666,
+          "card_delivery_estimate": 0.48484848484848486,
+          "card_not_working": 0.7872340425531915,
+          "card_payment_not_recognised": 0.8860759493670886,
+          "card_payment_wrong_exchange_rate": 0.8974358974358975,
+          "cash_withdrawal_charge": 0.8,
+          "declined_cash_withdrawal": 0.36,
+          "exchange_rate": 0.9285714285714286,
+          "failed_transfer": 0.0,
+          "lost_or_stolen_card": 0.9066666666666666,
+          "transfer_not_received_by_recipient": 0.5287356321839081
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            22
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            19
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            16
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            15
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_delivery_estimate"
+            ],
+            11
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            9
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            6
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            4
+          ]
+        ]
+      },
+      "perceptron": {
+        "param": "eta0=1.0",
+        "val_grid": {
+          "0.01": 0.6211,
+          "0.1": 0.6047,
+          "1.0": 0.6215
+        },
+        "val_macro_f1": 0.6215276754103852,
+        "test_accuracy": 0.6833333333333333,
+        "test_macro_f1": 0.6502808553002641,
+        "errors": 152,
+        "per_intent_f1": {
+          "cancel_transfer": 0.85,
+          "card_arrival": 0.5833333333333334,
+          "card_delivery_estimate": 0.4791666666666667,
+          "card_not_working": 0.7659574468085106,
+          "card_payment_not_recognised": 0.7246376811594203,
+          "card_payment_wrong_exchange_rate": 0.8974358974358975,
+          "cash_withdrawal_charge": 0.7878787878787878,
+          "declined_cash_withdrawal": 0.4,
+          "exchange_rate": 0.9176470588235294,
+          "failed_transfer": 0.0,
+          "lost_or_stolen_card": 0.891566265060241,
+          "transfer_not_received_by_recipient": 0.5057471264367817
+        },
+        "confusions": [
+          [
+            [
+              "failed_transfer",
+              "transfer_not_received_by_recipient"
+            ],
+            22
+          ],
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            16
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "cash_withdrawal_charge"
+            ],
+            16
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "card_delivery_estimate"
+            ],
+            14
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            8
+          ],
+          [
+            [
+              "declined_cash_withdrawal",
+              "card_not_working"
+            ],
+            8
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_delivery_estimate"
+            ],
+            7
+          ],
+          [
+            [
+              "failed_transfer",
+              "card_not_working"
+            ],
+            6
+          ]
+        ]
+      }
+    },
+    "colab_few": {
+      "logistic_regression": {
+        "param": "C=10.0",
+        "val_grid": {
+          "0.1": 0.8142,
+          "1.0": 0.9119,
+          "10.0": 0.9308
+        },
+        "val_macro_f1": 0.9308174613739183,
+        "test_accuracy": 0.8916666666666667,
+        "test_macro_f1": 0.8936344006421509,
+        "errors": 52,
+        "per_intent_f1": {
+          "cancel_transfer": 0.95,
+          "card_arrival": 0.6741573033707865,
+          "card_delivery_estimate": 0.7435897435897436,
+          "card_not_working": 0.925,
+          "card_payment_not_recognised": 0.9066666666666666,
+          "card_payment_wrong_exchange_rate": 0.9487179487179487,
+          "cash_withdrawal_charge": 0.975,
+          "declined_cash_withdrawal": 0.961038961038961,
+          "exchange_rate": 0.9397590361445783,
+          "failed_transfer": 0.891566265060241,
+          "lost_or_stolen_card": 0.8831168831168831,
+          "transfer_not_received_by_recipient": 0.925
+        },
+        "confusions": [
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            11
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            7
+          ],
+          [
+            [
+              "card_not_working",
+              "card_arrival"
+            ],
+            3
+          ],
+          [
+            [
+              "lost_or_stolen_card",
+              "card_arrival"
+            ],
+            3
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            2
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "failed_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "failed_transfer"
+            ],
+            2
+          ]
+        ]
+      },
+      "linear_svm": {
+        "param": "C=1.0",
+        "val_grid": {
+          "0.1": 0.9145,
+          "1.0": 0.9229,
+          "10.0": 0.9064
+        },
+        "val_macro_f1": 0.9229363248078175,
+        "test_accuracy": 0.90625,
+        "test_macro_f1": 0.9072426266330499,
+        "errors": 45,
+        "per_intent_f1": {
+          "cancel_transfer": 0.9620253164556962,
+          "card_arrival": 0.7209302325581395,
+          "card_delivery_estimate": 0.7692307692307693,
+          "card_not_working": 0.9230769230769231,
+          "card_payment_not_recognised": 0.9210526315789473,
+          "card_payment_wrong_exchange_rate": 0.9487179487179487,
+          "cash_withdrawal_charge": 0.9876543209876543,
+          "declined_cash_withdrawal": 0.9620253164556962,
+          "exchange_rate": 0.9397590361445783,
+          "failed_transfer": 0.9024390243902439,
+          "lost_or_stolen_card": 0.925,
+          "transfer_not_received_by_recipient": 0.925
+        },
+        "confusions": [
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            10
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            6
+          ],
+          [
+            [
+              "card_not_working",
+              "card_arrival"
+            ],
+            3
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            2
+          ],
+          [
+            [
+              "lost_or_stolen_card",
+              "card_arrival"
+            ],
+            2
+          ],
+          [
+            [
+              "transfer_not_received_by_recipient",
+              "failed_transfer"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "failed_transfer"
+            ],
+            2
+          ]
+        ]
+      },
+      "perceptron": {
+        "param": "eta0=0.01",
+        "val_grid": {
+          "0.01": 0.8716,
+          "0.1": 0.8716,
+          "1.0": 0.8687
+        },
+        "val_macro_f1": 0.8715724751106221,
+        "test_accuracy": 0.875,
+        "test_macro_f1": 0.8764755997556887,
+        "errors": 60,
+        "per_intent_f1": {
+          "cancel_transfer": 0.9512195121951219,
+          "card_arrival": 0.6526315789473685,
+          "card_delivery_estimate": 0.7142857142857143,
+          "card_not_working": 0.8860759493670886,
+          "card_payment_not_recognised": 0.8611111111111112,
+          "card_payment_wrong_exchange_rate": 0.9135802469135802,
+          "cash_withdrawal_charge": 0.95,
+          "declined_cash_withdrawal": 0.9487179487179487,
+          "exchange_rate": 0.9629629629629629,
+          "failed_transfer": 0.891566265060241,
+          "lost_or_stolen_card": 0.8831168831168831,
+          "transfer_not_received_by_recipient": 0.9024390243902439
+        },
+        "confusions": [
+          [
+            [
+              "card_delivery_estimate",
+              "card_arrival"
+            ],
+            14
+          ],
+          [
+            [
+              "card_arrival",
+              "card_delivery_estimate"
+            ],
+            4
+          ],
+          [
+            [
+              "lost_or_stolen_card",
+              "card_arrival"
+            ],
+            4
+          ],
+          [
+            [
+              "card_arrival",
+              "transfer_not_received_by_recipient"
+            ],
+            3
+          ],
+          [
+            [
+              "card_payment_not_recognised",
+              "card_payment_wrong_exchange_rate"
+            ],
+            3
+          ],
+          [
+            [
+              "card_arrival",
+              "lost_or_stolen_card"
+            ],
+            2
+          ],
+          [
+            [
+              "card_payment_wrong_exchange_rate",
+              "exchange_rate"
+            ],
+            2
+          ],
+          [
+            [
+              "card_not_working",
+              "failed_transfer"
+            ],
+            2
+          ]
+        ]
+      }
+    }
+  }
+}

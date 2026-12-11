@@ -1,0 +1,666 @@
+{
+  "label_source": "few-shot with 36 human-labeled fitting examples, Qwen2.5-3B-Instruct 16-bit (Colab T4)",
+  "prompt": "zero-shot intent names and short definitions",
+  "fit_on": "train_llm_labels",
+  "validation_labels": "human",
+  "test_labels": "human",
+  "selection_metric": "validation_macro_f1",
+  "label_agreement": {
+    "n": 1376,
+    "matches": 1226,
+    "accuracy": 0.8909883720930233,
+    "macro_f1": 0.8853089993331144,
+    "per_class": {
+      "cancel_transfer": {
+        "support": 125,
+        "matches": 125,
+        "accuracy": 1.0
+      },
+      "card_arrival": {
+        "support": 122,
+        "matches": 98,
+        "accuracy": 0.8032786885245902
+      },
+      "card_delivery_estimate": {
+        "support": 90,
+        "matches": 67,
+        "accuracy": 0.7444444444444445
+      },
+      "card_not_working": {
+        "support": 90,
+        "matches": 79,
+        "accuracy": 0.8777777777777778
+      },
+      "card_payment_not_recognised": {
+        "support": 134,
+        "matches": 111,
+        "accuracy": 0.8283582089552238
+      },
+      "card_payment_wrong_exchange_rate": {
+        "support": 133,
+        "matches": 108,
+        "accuracy": 0.8120300751879699
+      },
+      "cash_withdrawal_charge": {
+        "support": 141,
+        "matches": 136,
+        "accuracy": 0.9645390070921985
+      },
+      "declined_cash_withdrawal": {
+        "support": 138,
+        "matches": 121,
+        "accuracy": 0.8768115942028986
+      },
+      "exchange_rate": {
+        "support": 90,
+        "matches": 89,
+        "accuracy": 0.9888888888888889
+      },
+      "failed_transfer": {
+        "support": 110,
+        "matches": 101,
+        "accuracy": 0.9181818181818182
+      },
+      "lost_or_stolen_card": {
+        "support": 66,
+        "matches": 62,
+        "accuracy": 0.9393939393939394
+      },
+      "transfer_not_received_by_recipient": {
+        "support": 137,
+        "matches": 129,
+        "accuracy": 0.9416058394160584
+      }
+    },
+    "confusions": [
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_rate",
+        "count": 23
+      },
+      {
+        "true": "card_delivery_estimate",
+        "predicted": "card_arrival",
+        "count": 23
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 19
+      },
+      {
+        "true": "declined_cash_withdrawal",
+        "predicted": "card_not_working",
+        "count": 14
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "failed_transfer",
+        "count": 11
+      },
+      {
+        "true": "failed_transfer",
+        "predicted": "transfer_not_received_by_recipient",
+        "count": 5
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "declined_cash_withdrawal",
+        "count": 5
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "cancel_transfer",
+        "count": 4
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "lost_or_stolen_card",
+        "count": 4
+      },
+      {
+        "true": "failed_transfer",
+        "predicted": "cancel_transfer",
+        "count": 4
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "failed_transfer",
+        "count": 4
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "card_delivery_estimate",
+        "count": 3
+      }
+    ]
+  },
+  "selected": [
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.936231884057971,
+      "val_macro_f1": 0.9308174613739183,
+      "test_accuracy": 0.8916666666666667,
+      "test_macro_f1": 0.8936344006421509
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 0.998546511627907,
+      "train_macro_f1": 0.998597965922604,
+      "val_accuracy": 0.9304347826086956,
+      "val_macro_f1": 0.9229363248078175,
+      "test_accuracy": 0.90625,
+      "test_macro_f1": 0.9072426266330499
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.1,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.881159420289855,
+      "val_macro_f1": 0.8715724751106221,
+      "test_accuracy": 0.875,
+      "test_macro_f1": 0.8764755997556887
+    }
+  ],
+  "grid": [
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 0.1,
+      "train_accuracy": 0.8524709302325582,
+      "train_macro_f1": 0.8291352723609688,
+      "val_accuracy": 0.8521739130434782,
+      "val_macro_f1": 0.8141863394386172,
+      "selected": false
+    },
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 0.96875,
+      "train_macro_f1": 0.9680734692002767,
+      "val_accuracy": 0.9188405797101449,
+      "val_macro_f1": 0.9118607359926173,
+      "selected": false
+    },
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.936231884057971,
+      "val_macro_f1": 0.9308174613739183,
+      "test_accuracy": 0.8916666666666667,
+      "test_macro_f1": 0.8936344006421509,
+      "selected": true
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 0.1,
+      "train_accuracy": 0.9636627906976745,
+      "train_macro_f1": 0.9626872910748956,
+      "val_accuracy": 0.9217391304347826,
+      "val_macro_f1": 0.9144855298966076,
+      "selected": false
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 0.998546511627907,
+      "train_macro_f1": 0.998597965922604,
+      "val_accuracy": 0.9304347826086956,
+      "val_macro_f1": 0.9229363248078175,
+      "test_accuracy": 0.90625,
+      "test_macro_f1": 0.9072426266330499,
+      "selected": true
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9159420289855073,
+      "val_macro_f1": 0.9064120781270221,
+      "selected": false
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.01,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.8782608695652174,
+      "val_macro_f1": 0.8709773857507689,
+      "selected": false
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.1,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.881159420289855,
+      "val_macro_f1": 0.8715724751106221,
+      "test_accuracy": 0.875,
+      "test_macro_f1": 0.8764755997556887,
+      "selected": true
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 1.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.8782608695652174,
+      "val_macro_f1": 0.8686866858301986,
+      "selected": false
+    }
+  ],
+  "per_class_f1": {
+    "logistic_regression": {
+      "cancel_transfer": 0.95,
+      "card_arrival": 0.6741573033707865,
+      "card_delivery_estimate": 0.7435897435897436,
+      "card_not_working": 0.925,
+      "card_payment_not_recognised": 0.9066666666666666,
+      "card_payment_wrong_exchange_rate": 0.9487179487179487,
+      "cash_withdrawal_charge": 0.975,
+      "declined_cash_withdrawal": 0.961038961038961,
+      "exchange_rate": 0.9397590361445783,
+      "failed_transfer": 0.891566265060241,
+      "lost_or_stolen_card": 0.8831168831168831,
+      "transfer_not_received_by_recipient": 0.925
+    },
+    "linear_svm": {
+      "cancel_transfer": 0.9620253164556962,
+      "card_arrival": 0.7209302325581395,
+      "card_delivery_estimate": 0.7692307692307693,
+      "card_not_working": 0.9230769230769231,
+      "card_payment_not_recognised": 0.9210526315789473,
+      "card_payment_wrong_exchange_rate": 0.9487179487179487,
+      "cash_withdrawal_charge": 0.9876543209876543,
+      "declined_cash_withdrawal": 0.9620253164556962,
+      "exchange_rate": 0.9397590361445783,
+      "failed_transfer": 0.9024390243902439,
+      "lost_or_stolen_card": 0.925,
+      "transfer_not_received_by_recipient": 0.925
+    },
+    "perceptron": {
+      "cancel_transfer": 0.9512195121951219,
+      "card_arrival": 0.6526315789473685,
+      "card_delivery_estimate": 0.7142857142857143,
+      "card_not_working": 0.8860759493670886,
+      "card_payment_not_recognised": 0.8611111111111112,
+      "card_payment_wrong_exchange_rate": 0.9135802469135802,
+      "cash_withdrawal_charge": 0.95,
+      "declined_cash_withdrawal": 0.9487179487179487,
+      "exchange_rate": 0.9629629629629629,
+      "failed_transfer": 0.891566265060241,
+      "lost_or_stolen_card": 0.8831168831168831,
+      "transfer_not_received_by_recipient": 0.9024390243902439
+    }
+  },
+  "confusions": {
+    "logistic_regression": [
+      {
+        "true": "card_delivery_estimate",
+        "predicted": "card_arrival",
+        "count": 11
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 7
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "card_arrival",
+        "count": 3
+      },
+      {
+        "true": "lost_or_stolen_card",
+        "predicted": "card_arrival",
+        "count": 3
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "lost_or_stolen_card",
+        "count": 2
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_rate",
+        "count": 2
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "transfer_not_received_by_recipient",
+        "count": 1
+      },
+      {
+        "true": "exchange_rate",
+        "predicted": "card_delivery_estimate",
+        "count": 1
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "cash_withdrawal_charge",
+        "count": 1
+      },
+      {
+        "true": "lost_or_stolen_card",
+        "predicted": "exchange_rate",
+        "count": 1
+      }
+    ],
+    "linear_svm": [
+      {
+        "true": "card_delivery_estimate",
+        "predicted": "card_arrival",
+        "count": 10
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 6
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "card_arrival",
+        "count": 3
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "lost_or_stolen_card",
+        "count": 2
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_rate",
+        "count": 2
+      },
+      {
+        "true": "lost_or_stolen_card",
+        "predicted": "card_arrival",
+        "count": 2
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "transfer_not_received_by_recipient",
+        "count": 1
+      },
+      {
+        "true": "exchange_rate",
+        "predicted": "card_delivery_estimate",
+        "count": 1
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "cash_withdrawal_charge",
+        "count": 1
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "declined_cash_withdrawal",
+        "count": 1
+      }
+    ],
+    "perceptron": [
+      {
+        "true": "card_delivery_estimate",
+        "predicted": "card_arrival",
+        "count": 14
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 4
+      },
+      {
+        "true": "lost_or_stolen_card",
+        "predicted": "card_arrival",
+        "count": 4
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "transfer_not_received_by_recipient",
+        "count": 3
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "card_payment_wrong_exchange_rate",
+        "count": 3
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "lost_or_stolen_card",
+        "count": 2
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_rate",
+        "count": 2
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "card_arrival",
+        "count": 2
+      },
+      {
+        "true": "lost_or_stolen_card",
+        "predicted": "card_not_working",
+        "count": 2
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "failed_transfer",
+        "count": 2
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "failed_transfer",
+        "count": 2
+      }
+    ]
+  },
+  "comparison_to_human_labels": [
+    {
+      "model": "logistic_regression",
+      "llm_setting": 10.0,
+      "human_setting": 10.0,
+      "human_test_accuracy": 0.9416666666666667,
+      "human_test_macro_f1": 0.9420311550172845,
+      "llm_test_accuracy": 0.8916666666666667,
+      "llm_test_macro_f1": 0.8936344006421509,
+      "macro_f1_drop": 0.04839675437513358
+    },
+    {
+      "model": "linear_svm",
+      "llm_setting": 1.0,
+      "human_setting": 1.0,
+      "human_test_accuracy": 0.9375,
+      "human_test_macro_f1": 0.937748186948686,
+      "llm_test_accuracy": 0.90625,
+      "llm_test_macro_f1": 0.9072426266330499,
+      "macro_f1_drop": 0.030505560315636115
+    },
+    {
+      "model": "perceptron",
+      "llm_setting": 0.1,
+      "human_setting": 0.1,
+      "human_test_accuracy": 0.9145833333333333,
+      "human_test_macro_f1": 0.9139596050862487,
+      "llm_test_accuracy": 0.875,
+      "llm_test_macro_f1": 0.8764755997556887,
+      "macro_f1_drop": 0.037484005330560066
+    }
+  ],
+  "train_human_vs_llm_mismatch": 150,
+  "label_agreement_model_labeled_only": {
+    "n": 1340,
+    "matches": 1190,
+    "accuracy": 0.8880597014925373,
+    "macro_f1": 0.881939314324724,
+    "per_class": {
+      "cancel_transfer": {
+        "support": 122,
+        "matches": 122,
+        "accuracy": 1.0
+      },
+      "card_arrival": {
+        "support": 119,
+        "matches": 95,
+        "accuracy": 0.7983193277310925
+      },
+      "card_delivery_estimate": {
+        "support": 87,
+        "matches": 64,
+        "accuracy": 0.735632183908046
+      },
+      "card_not_working": {
+        "support": 87,
+        "matches": 76,
+        "accuracy": 0.8735632183908046
+      },
+      "card_payment_not_recognised": {
+        "support": 131,
+        "matches": 108,
+        "accuracy": 0.8244274809160306
+      },
+      "card_payment_wrong_exchange_rate": {
+        "support": 130,
+        "matches": 105,
+        "accuracy": 0.8076923076923077
+      },
+      "cash_withdrawal_charge": {
+        "support": 138,
+        "matches": 133,
+        "accuracy": 0.9637681159420289
+      },
+      "declined_cash_withdrawal": {
+        "support": 135,
+        "matches": 118,
+        "accuracy": 0.8740740740740741
+      },
+      "exchange_rate": {
+        "support": 87,
+        "matches": 86,
+        "accuracy": 0.9885057471264368
+      },
+      "failed_transfer": {
+        "support": 107,
+        "matches": 98,
+        "accuracy": 0.9158878504672897
+      },
+      "lost_or_stolen_card": {
+        "support": 63,
+        "matches": 59,
+        "accuracy": 0.9365079365079365
+      },
+      "transfer_not_received_by_recipient": {
+        "support": 134,
+        "matches": 126,
+        "accuracy": 0.9402985074626866
+      }
+    },
+    "confusions": [
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_rate",
+        "count": 23
+      },
+      {
+        "true": "card_delivery_estimate",
+        "predicted": "card_arrival",
+        "count": 23
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 19
+      },
+      {
+        "true": "declined_cash_withdrawal",
+        "predicted": "card_not_working",
+        "count": 14
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "failed_transfer",
+        "count": 11
+      },
+      {
+        "true": "failed_transfer",
+        "predicted": "transfer_not_received_by_recipient",
+        "count": 5
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "declined_cash_withdrawal",
+        "count": 5
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "predicted": "cancel_transfer",
+        "count": 4
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "lost_or_stolen_card",
+        "count": 4
+      },
+      {
+        "true": "failed_transfer",
+        "predicted": "cancel_transfer",
+        "count": 4
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "failed_transfer",
+        "count": 4
+      },
+      {
+        "true": "transfer_not_received_by_recipient",
+        "predicted": "card_delivery_estimate",
+        "count": 3
+      }
+    ]
+  }
+}

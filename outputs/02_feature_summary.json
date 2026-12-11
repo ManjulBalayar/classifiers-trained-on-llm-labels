@@ -1,0 +1,84 @@
+{
+  "validation_fraction": 0.2,
+  "random_seed": 42,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "min_df": 2,
+  "sublinear_tf": true,
+  "stop_words": null,
+  "sizes": {
+    "train": 1376,
+    "val": 345,
+    "test": 480
+  },
+  "n_features": 2523,
+  "nonzero_entries": {
+    "train": 26070,
+    "val": 6072,
+    "test": 7406
+  },
+  "class_counts": {
+    "cancel_transfer": {
+      "train": 125,
+      "val": 32,
+      "test": 40
+    },
+    "card_arrival": {
+      "train": 122,
+      "val": 31,
+      "test": 40
+    },
+    "card_delivery_estimate": {
+      "train": 90,
+      "val": 22,
+      "test": 40
+    },
+    "card_not_working": {
+      "train": 90,
+      "val": 22,
+      "test": 40
+    },
+    "card_payment_not_recognised": {
+      "train": 134,
+      "val": 34,
+      "test": 40
+    },
+    "card_payment_wrong_exchange_rate": {
+      "train": 133,
+      "val": 34,
+      "test": 40
+    },
+    "cash_withdrawal_charge": {
+      "train": 141,
+      "val": 36,
+      "test": 40
+    },
+    "declined_cash_withdrawal": {
+      "train": 138,
+      "val": 35,
+      "test": 40
+    },
+    "exchange_rate": {
+      "train": 90,
+      "val": 22,
+      "test": 40
+    },
+    "failed_transfer": {
+      "train": 110,
+      "val": 27,
+      "test": 40
+    },
+    "lost_or_stolen_card": {
+      "train": 66,
+      "val": 16,
+      "test": 40
+    },
+    "transfer_not_received_by_recipient": {
+      "train": 137,
+      "val": 34,
+      "test": 40
+    }
+  }
+}

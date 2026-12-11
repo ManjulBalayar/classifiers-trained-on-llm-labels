@@ -1,0 +1,1377 @@
+row_index,text,human_label,llm_label,raw_response
+0,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1,I'm on holiday and I noticed a different amount for exchange rate.  Can you explain?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+2,I think youre system may be broken because I have tried transfer money 5x and it isnt working!  I'm not doing anything complicated it is what I usually do.,failed_transfer,failed_transfer,failed_transfer
+3,Why hasn't my transaction completed?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+4,I don't recognize what this payment on my statement would be for.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+5,There's a card payment I didn't make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+6,There is a payment I don't recognize,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+7,"I seem to have been charged to much for my holiday purchases, the exchange rate is wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+8,How soon do cards arrive after I order them?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+9,"This is not right, I was told I could take out cash at the ATM for free?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+10,I want to cancel a transfer I just made.,cancel_transfer,cancel_transfer,cancel_transfer
+11,When will I get my new card?,card_arrival,card_arrival,card_arrival
+12,I haven't received money from a transfer?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+13,I made a transfer into my account and now I need to cancel it,cancel_transfer,cancel_transfer,cancel_transfer
+14,I think there's a purchase at a store that I didn't go to.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+15,What is an exchange rate?,exchange_rate,exchange_rate,exchange_rate
+16,I sent a payment but it isn't showing up in the app,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+17,how do i dispute a payment I didnt make,card_payment_not_recognised,cancel_transfer,cancel_transfer
+18,"What's go on, where is my new card?",card_arrival,card_arrival,card_arrival
+19,There is a card payment that I'm not recognizing.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+20,Can I specify a day for my card to be delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+21,There's a payment in the app I don't recognize.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+22,It seems that something went wrong with my exchange. I changed Russian Ruble into UK pounds but have been charged entirely too much!,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+23,What do I have to do to cancel a transfer?,cancel_transfer,cancel_transfer,cancel_transfer
+24,oh my god I lost my card! what should I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+25,When will my card come? I need it as soon as possible!,card_delivery_estimate,card_arrival,card_arrival
+26,Why has my transfer not arrived yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+27,Are you sure this is the interbank exchange rate? This rate is really bad.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+28,My card hasn't came in the mail yet?,card_arrival,card_arrival,card_arrival
+29,"Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?",cancel_transfer,cancel_transfer,human_example
+30,I think my transfer failed. What do I do now?,failed_transfer,failed_transfer,failed_transfer
+31,Why was i charged for making a withdrawal? After i went grocery shopping i withdrew some money from my account and now there is another charge.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+32,"How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+33,I can't seem to make a standard bank transfer. I have tried at least five times already but none of them are going through. Please tell me what is wrong?,failed_transfer,failed_transfer,failed_transfer
+34,How are exchange rates determined?,exchange_rate,exchange_rate,exchange_rate
+35,"The transfer keeps rejected, I tried to transfer some money to friends but it keeps getting rejected for some reason, Would you please check the issue?",failed_transfer,failed_transfer,failed_transfer
+36,I sent some money but the intended recipient says it hasn't arrived,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+37,"My card was lost on vacation, I don't know where it is. Can you help me take care of this immediately?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+38,can you share card tracking number?,card_arrival,card_arrival,human_example
+39,I was charged a fee with my cash withdrawal that I shouldn't have been charged.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+40,How can I see the progress of delivery of the card that was sent?,card_arrival,card_delivery_estimate,card_delivery_estimate
+41,Is there a specific date it can be delivered by?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+42,"I  have been charged more than I should for the presents I bought  when abroad, the problem seems to be the exchange rate.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+43,"I've been waiting since Friday, where is my money?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+44,My card hasn't arrived yet. What do I do?,card_arrival,card_arrival,card_arrival
+45,Am I able to stop a transfer?,cancel_transfer,cancel_transfer,human_example
+46,Why didn't my transfer get to the recipient?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+47,Was there a number to track that I could get?,card_arrival,card_arrival,card_arrival
+48,I would like to cancel a transfer...is this possible?,cancel_transfer,cancel_transfer,cancel_transfer
+49,I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?,failed_transfer,failed_transfer,failed_transfer
+50,My card gets rejected when I try to use it,card_not_working,card_not_working,card_not_working
+51,"I received a fee for obtaining cash, is this correct?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+52,Why am i being charged for withdrawing cash funds?,cash_withdrawal_charge,cash_withdrawal_charge,human_example
+53,How long does it take for me to get my new card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+54,I want to find out what happened to my new card?,card_arrival,card_arrival,card_arrival
+55,The rate applied to my purchase in a foreign currency was wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+56,How long should I wait for the card to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+57,I don't have my card after 1 week. What are my next steps?,card_arrival,lost_or_stolen_card,lost_or_stolen_card
+58,There is a payment with my card which i definitely did not make by me .Never seen that it before.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+59,"How do I know if I will get my card, or if it is lost?",card_arrival,lost_or_stolen_card,lost_or_stolen_card
+60,Is there a reason my transfer failed?,failed_transfer,failed_transfer,failed_transfer
+61,Is the exchange rate current?,exchange_rate,exchange_rate,exchange_rate
+62,I sent money to my family last Friday but they don't have it.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+63,There is a payment on my card that I do not recognize.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+64,I've made a horrible mistake!  I transferred money to the wrong account by accident!  I entered one of the digits wrong.  I need this cancelled immediately please.,cancel_transfer,cancel_transfer,cancel_transfer
+65,I purchased something abroad and the incorrect exchange rate was applied.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+66,The exchange rate for my payment last Saturday must be wrong because I was charged extra.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+67,"If I need delivery on a certain day, is that something that could be accommodated?",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+68,How long will it be to get this new card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+69,"I paid my rent into the wrong account, could you please pay it into the right account, it needs to be done by tomorrow.",cancel_transfer,cancel_transfer,cancel_transfer
+70,How can I cancel my transfer?,cancel_transfer,cancel_transfer,cancel_transfer
+71,How can it be that my Card is not functioning anymore?,card_not_working,card_not_working,card_not_working
+72,"I've been waiting a while for my card, is there a way to know when it will arrive?",card_arrival,card_delivery_estimate,card_delivery_estimate
+73,I sent money to a person and they haven't received the payment yet.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+74,I transferred money but the recipient does not see the funds in their account?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+75,What's the earliest time to receive my card?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+76,I think that there is a payment on my card that I did not authorize.  I don't recognize the name attached to the transaction.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+77,What is the system for determining the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+78,Why did my transfer not work?,failed_transfer,failed_transfer,failed_transfer
+79,I was declined when I tried to withdraw cash!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+80,"I withdrew money and got a fee, please explain",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+81,What's the phone number to freeze a card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+82,Can you tell me your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+83,How long is the delivery to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+84,I tried to do a transfer but it didn't go through.,failed_transfer,failed_transfer,failed_transfer
+85,I need my card soon.,card_delivery_estimate,card_arrival,card_arrival
+86,I recently made a transfer but I need to cancel it as soon as possible.  Please let me know when this happens.,cancel_transfer,cancel_transfer,cancel_transfer
+87,"How much time do transfers take? I sent money to a friend who needs it fast. It's been hours, and the money has not gone through.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+88,Why have I not gotten my new card?,card_arrival,card_arrival,card_arrival
+89,how much to get my card in 2 days?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+90,"i am express delivering my card to the us, how long will that take",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+91,How are the exchange rates for transfers calculated?,exchange_rate,exchange_rate,exchange_rate
+92,What is the current exchange rate?,exchange_rate,exchange_rate,exchange_rate
+93,There is a payment with my card which i definitely did not do.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+94,I dont see my reciept,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+95,Have you started charging for cash withdrawals? I always thought it was free until I noticed this fee. How much is the fee?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+96,What are the current exchange rates?,exchange_rate,exchange_rate,exchange_rate
+97,How will I get my card?,card_delivery_estimate,card_arrival,card_arrival
+98,Can it specifically be delivered on a certain date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+99,My card has been stolen what do I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+100,I need to cancel my recent transfer quickly since I made a mistake. Please help before it goes through.,cancel_transfer,cancel_transfer,cancel_transfer
+101,Did you deactivate my card it's not working anymore,card_not_working,card_not_working,card_not_working
+102,What is your policy on withdrawing cash from an ATM? There is a fee on my account that wasn't there before I paid for my groceries.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+103,Why hasn't a transaction I did to my friend arrived yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+104,"One of my card payments, I don't recognise the name of the merchant.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+105,Is there a way to track the new card you sent me?,card_arrival,card_arrival,human_example
+106,my friend has not got the money I sent last week.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+107,"My card was supposed to arrive, but hasn't?",card_arrival,card_arrival,card_arrival
+108,Will my money be of equal value when I travel abroad?,exchange_rate,exchange_rate,exchange_rate
+109,"So, I was just charged for my recent ATM withdrawal and any withdrawal prior to this has been free. What is the issue here?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+110,I need to cancel my card.  There are a few charges from a couple days ago that I didn't make.  Can I get credit for these charges?,card_payment_not_recognised,cancel_transfer,cancel_transfer
+111,How can I find out why my transfer didn't go through?,failed_transfer,failed_transfer,failed_transfer
+112,I need to get my card quickly,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+113,Cancelling a transaction,cancel_transfer,cancel_transfer,cancel_transfer
+114,A random charge got added to my card,card_payment_not_recognised,failed_transfer,failed_transfer
+115,How do I cancel a recent transfer?,cancel_transfer,cancel_transfer,cancel_transfer
+116,I need a transfer cancelled.,cancel_transfer,cancel_transfer,human_example
+117,"I made a mistake when making my last transfer, please cancel before it goes thru.",cancel_transfer,cancel_transfer,cancel_transfer
+118,Why was I not able to complete my transfer?,failed_transfer,failed_transfer,failed_transfer
+119,I thought I would have received my new card at this point.,card_arrival,card_arrival,card_arrival
+120,I did a transfer earlier but see that it failed to go through.,failed_transfer,failed_transfer,failed_transfer
+121,Two days ago I did a transfer to another account within the country.  It doesn't appear the transfer went through.  I have verified the account number several times.  Could you please check on this for me?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+122,When will I receive my card?,card_delivery_estimate,card_arrival,card_arrival
+123,Please cancel the transfer I just made.  I put in the wrong account number and can't seem to stop it on the app.,cancel_transfer,cancel_transfer,cancel_transfer
+124,Is it possible someone has access to my card? I noticed that there are a couple of payments in the app I'm sure I did not make. Can you find out what's going on here?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+125,Can I get my card fast tracked?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+126,The exchange rate you are using is really bad. This can't possibly be the official interbank exchange rate.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+127,I just had my card get declined at the ATM! I need to get money out but I am unable to.  Why has this happened?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+128,Do I get charged for withdrawals?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+129,"If I see a payment in the app that I don't recognize, what should I do?",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+130,Why was my atm withdrawl declined,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+131,I need to cancel a transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+132,totally unacceptable.  I'm stranded with no cash because the ATM wouldn't give me any money!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+133,Why was I charged a fee for my withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+134,"Why did I get charged a fee, I thought it was free?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+135,I tried to withdraw cash from the ATM machine and it did not work. Can you tell me why?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+136,The exchange rate from my card payment isn't right.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+137,i dont recognize a charge on my card,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+138,The recipient doesn't see the money transaction I made,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+139,Is there always a charge when withdrawing money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+140,I can't get the card itself to work.,card_not_working,card_not_working,card_not_working
+141,"that fee should not be there, you charged my cash for an unnecessary thing.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+142,Why was my ATM withdrawal cancelled?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+143,I transferred money and it didn't get there.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+144,I seem to have lost my card.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+145,"I bought something while traveling, and the exchange rate was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+146,I ordered my card but it hasn't been delivered yet,card_arrival,card_delivery_estimate,card_delivery_estimate
+147,When going to the ATM to take out some cash today my withdrawal was  declined.  I need to fix this problem as soon as possible. whats going on?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+148,Where is the card I ordered 2 weeks ago?,card_arrival,card_arrival,card_arrival
+149,Make me understand why I am charged an extra fee when I use the ATM.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+150,When can I expect my card to arrive?,card_delivery_estimate,card_arrival,card_arrival
+151,Why did the funds not transfer to another recipient?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+152,Where does the exchange rate stand right now?,exchange_rate,exchange_rate,exchange_rate
+153,Why is there an uknown charge showing on my account?,card_payment_not_recognised,failed_transfer,failed_transfer
+154,Is there a reason my cash withdrawal was declined?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+155,I bought something abroad and the exchange rate applied is wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+156,"Hi, I'm trying to purchase a flat and I'm needing the first payment for the mortgage to go through on the flat I'm trying to buy. For some reason I keep getting an error.can you assist in making this transfer? What is going on?",failed_transfer,failed_transfer,failed_transfer
+157,My physical card is not working,card_not_working,card_not_working,card_not_working
+158,I sent money about 5 days ago and the recipient has not received the money yet.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+159,I think the exchange rate on my card payment is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+160,There is a fraudulent payment!,card_payment_not_recognised,card_not_working,card_not_working
+161,What is the expected delivery date of my card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+162,I need to stop a transaction that I made.,cancel_transfer,cancel_transfer,cancel_transfer
+163,There are a couple payments with my card displayed in the app which I didn't make. What is happening? Maybe someone has access to my card.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+164,"I already made a transfer and want to cancel it, how do I do that?",cancel_transfer,cancel_transfer,cancel_transfer
+165,Can you tell me why I haven't received my new card?,card_arrival,card_arrival,card_arrival
+166,Why did you charge me for taking out cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+167,"I can't transfer any money from my account to my friend's account, it keeps rejecting it. Can you tell me why? I have enough funds in my account to transfer.",failed_transfer,failed_transfer,failed_transfer
+168,What should I do?  My card has been stolen!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+169,The attempted transfer failed.,failed_transfer,failed_transfer,failed_transfer
+170,I don't think my transfer wen through. Why?,failed_transfer,failed_transfer,failed_transfer
+171,I don't think the charges made when I had currency exchanged are right.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+172,I tried to get cash in the ATM but it was not approved,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+173,Who can I speak with regarding a lost card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+174,My transfer failed.  Help!,failed_transfer,failed_transfer,failed_transfer
+175,How long will a transaction to a friend take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+176,This card payment isn't is recognition.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+177,I need my card right away.,card_delivery_estimate,card_arrival,card_arrival
+178,How do I get my card to work?,card_not_working,card_not_working,card_not_working
+179,How long will delivery to the US take?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+180,"Please help me, there is a transaction in the incorrect account.",cancel_transfer,cancel_transfer,cancel_transfer
+181,Why won't my card work anymore?,card_not_working,card_not_working,card_not_working
+182,Why is it I am charged an extra fee when I use the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+183,"who do I talk to, to cancel a transfer?",cancel_transfer,cancel_transfer,cancel_transfer
+184,I'm getting an error when trying to make a payment. I want to purchase a flat but my mortgage payment needs to go through. Can you help me?,failed_transfer,failed_transfer,failed_transfer
+185,"I think my card is broken or something. I tried using it and it wouldn't go through, please help.",card_not_working,card_not_working,card_not_working
+186,"I want to get some cash from the ATM using my card but I dont want to be charged any fees. Ive taken some money out before with no fees, but recently Ive been getting charged. Why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+187,How's the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+188,"Hello, is there any way to double check my card? I have never had issues with withdraws in the past, but this morning on the way to work it was unexpectedly declined.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+189,I am not receiving the correct exchange rate on my card.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+190,It's been a week since you issued me a card and I still didn't get it. Should I keep waiting?,card_arrival,card_arrival,card_arrival
+191,"Hello, I believe there has been a mistake made on the exchange rate for my card. Could you please check the official interbank exchange rate for me?",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+192,I am unsuccessfully trying to make a transfer can you help?,failed_transfer,failed_transfer,failed_transfer
+193,why do i have a failed transfer,failed_transfer,failed_transfer,human_example
+194,Is a tracking number available for the card that was just sent?,card_arrival,card_arrival,card_arrival
+195,Will my card be here soon?,card_delivery_estimate,card_arrival,card_arrival
+196,"I need to verify a payment to my new landlord. I transferred the first rent payment a few days ago. While it shows on my side, the landlord is saying he hasn't received it yet. Can you verify that it has processed?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+197,Why doesn't my card work for any transactions?,card_not_working,card_not_working,card_not_working
+198,There are a couple of payments with my card shown in the app that in reality I didn't make. Maybe someone has access to my card?Can you check whats the issue ?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+199,"How long does it take for transfers to process?  I sent funds to a friend, and she says that she has not yet received anything.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+200,What may be the reason that my transfer did not go through?,failed_transfer,failed_transfer,failed_transfer
+201,Where are you getting your exchange rates from?,exchange_rate,exchange_rate,exchange_rate
+202,A transfer has to be cancelled.,cancel_transfer,cancel_transfer,cancel_transfer
+203,Why wont the ATM give me cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+204,"The past few times I've been to the ATM, I was charged a withdrawal fee. Have your policies changed regarding fees?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+205,I need to transfer some money to a friend who is in urgent need of some fast cash. How long will it take before she can use that money?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+206,Transfer isn't working?,failed_transfer,failed_transfer,failed_transfer
+207,I completed I transfer the day before yesterday in this country. The transfer still is not complete. I've checked on the account number multiple times to make sure that it is the right one. Can you check to see what's going on with this?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+208,I could not access my money at the ATM,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+209,My card still hasn't been delivered,card_arrival,card_arrival,card_arrival
+210,Why haven't I received my new card yet?,card_arrival,card_arrival,card_arrival
+211,I need to find out where the card is that I ordered.,card_arrival,card_arrival,card_arrival
+212,What is the exchange looking like?,exchange_rate,exchange_rate,exchange_rate
+213,The wrong account was used during a transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+214,I made a terrible mistake when typing in my account number.  I accidently sent money to the wrong account.  I noticed the app won't allow me to void the transaction.  Can someone help me with this immediately?,cancel_transfer,cancel_transfer,cancel_transfer
+215,the money i transferred didnt arrive,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+216,What is the fee for a cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+217,Why can't I withdraw funds from my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+218,One of my transactions needs to be canceled.,cancel_transfer,cancel_transfer,cancel_transfer
+219,"I tried to get money out of the Notting Hill ATM earlier, but I wasn't able to get anything out. Is there a problem with my card? It's the first time I tried using it.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+220,I got a strange fee when I used the ATM.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+221,How do I check security settings on my card?,card_not_working,card_not_working,card_not_working
+222,I couldnt transfer money from my account.,failed_transfer,failed_transfer,failed_transfer
+223,I might need a new card because it's not working at any of the ATMs. I don't think ive used all my money. Why is it doing this?,declined_cash_withdrawal,card_not_working,card_not_working
+224,How do I track the card you sent to me?,card_arrival,card_arrival,card_arrival
+225,I ordered my card a couple weeks ago and haven't received it yet. When can I expect it?,card_delivery_estimate,card_arrival,card_arrival
+226,Have you sent out my card yet?,card_arrival,card_arrival,card_arrival
+227,Something's wrong my card won't work.,card_not_working,card_not_working,card_not_working
+228,"My transfer failed, why did that happen?",failed_transfer,failed_transfer,failed_transfer
+229,I have a charge I did not make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+230,"When I went to get cash, it was declined!",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+231,Could you send me and up date on the arrival of my card?,card_arrival,card_arrival,card_arrival
+232,Are the delivery days flexible?  My schedule only allows me to be a available on specific dates.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+233,Today I noticed a charge for an ATM withdrawal on my account. Can you please fix this? It's supposed to be no charge.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+234,I need to freeze my card as soon as possible. I just checked my account and saw that there have been several payments that I don't recognize over the course of a few days. Can we investigate and get my money back?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+235,Why am I being charged to withdrawal money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+236,Can you tell me why I can't make any transactions?,card_not_working,card_not_working,card_not_working
+237,Why can I not take out cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+238,Does the fee for exchange change?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+239,What is the estimated date for delivery to US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+240,How long does it take for the transfer to go through?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+241,What method do you use for the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+242,Why is it taking so long for a transfer to complete!,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+243,What do I do if I completed a money transfer but the recipient hasn't received it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+244,I didn't receive the correct exchange rate for an item that I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+245,Why did I get a fee from the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+246,Cancel a transaction,cancel_transfer,cancel_transfer,cancel_transfer
+247,Why was my transaction declined?,failed_transfer,failed_transfer,failed_transfer
+248,I have just read my statement and there is a payment I don't recognise.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+249,I can't get money out of the ATM. Is my card actually working? It's the first time I tried using it,declined_cash_withdrawal,card_not_working,card_not_working
+250,How is the exchange rate calculated?,exchange_rate,exchange_rate,exchange_rate
+251,It's been a week since I ordered my card and it's not here. Please help?,card_arrival,card_arrival,card_arrival
+252,Help me cancel a transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+253,When can I expect my card? I live in the US.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+254,My card don't work.,card_not_working,card_not_working,card_not_working
+255,Why am I being charge a fee when using an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+256,There is an unauthorized payment in my statement.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+257,What's going on? My card wont accept any transactions.,card_not_working,card_not_working,human_example
+258,ATM withdrawal not working.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+259,I'm trying to make a bank transfer but It's not going through. Could there not be enough funds to transfer or something? Have I done it too many times?,failed_transfer,failed_transfer,failed_transfer
+260,"My transfer was wrong, are you able to stop it before it goes through please?",cancel_transfer,cancel_transfer,cancel_transfer
+261,My exchange seems to have something wrong with it. I changed over Russian Ruble to UK pounds and it appears I was charged way more than I was supposed to be.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+262,What should I do if my card doesn't work?,card_not_working,card_not_working,card_not_working
+263,Money is not in recipients account.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+264,How can I cancel a transaction to a wrong account?,cancel_transfer,cancel_transfer,cancel_transfer
+265,Can I track the card you sent to me?,card_arrival,card_arrival,card_arrival
+266,When will I receive the card?,card_delivery_estimate,card_arrival,card_arrival
+267,I don't recognize a charge on my statement.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+268,"I transferred a payment a couple days ago and it shows done, but it has not been received.  Could you please help me?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+269,Why was there a fee with my cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+270,Why can't the recepient of my money transaction see it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+271,Help!  My card is stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+272,I need to cancel my recent transfer as soon as possible. I made an error there. Please help before it goes through.,cancel_transfer,cancel_transfer,cancel_transfer
+273,How is the exchange rate doing?,exchange_rate,exchange_rate,exchange_rate
+274,There's an error in regards to the exchange rate for an item I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+275,Why was I charged extra on my last UK pound to Russian ruble exchange?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+276,How can I revert a transaction from this morning?,cancel_transfer,cancel_transfer,cancel_transfer
+277,What is the first step that I should take after my card has been stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+278,"I would like to track a card sent to me, how do I do that?",card_arrival,card_arrival,card_arrival
+279,Your exchange rates come from where?,exchange_rate,exchange_rate,exchange_rate
+280,"I'm going on a trip soon and I needed to convert my Russian ruble to UK pounds, but when I did, your company charged me above the exchange rate. Did you mess up my transaction?",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+281,Has my account been frozen?  I tried to use my card but the ATM would not dispense cash.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+282,How come my money hasn't shown up yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+283,How long is US delivery?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+284,How long will my transaction take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,human_example
+285,"Hey, I'm buying a flat and I need my mortgage to go though. However, every time I check I get an error message. Is there any way you can help me with this transfer.",failed_transfer,cancel_transfer,cancel_transfer
+286,Is it possible for a transaction to be cancelled?,cancel_transfer,cancel_transfer,cancel_transfer
+287,is there a charge on withdrawals?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+288,My currency rate is inaccurate.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+289,There seems to be a couple of payments listed in the app I know weren't made by me. Is there a possibility someone has access to my card? Can you find out what's going on?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+290,Why was I charged when taking out money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+291,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+292,Please help me with my card. As i have tried to use my card in two different ATMs but repeatedly it was declining by ATM.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+293,There was an unexpected fee for my cash withdrawal!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+294,Could I get tracking on the card?,card_arrival,card_arrival,card_arrival
+295,Have a payment that I haven't done.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+296,What are your exchange rates calculated from?,exchange_rate,exchange_rate,exchange_rate
+297,why do I have an unknown payment?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+298,I need assistance completing a transfer. I'm trying to purchase a flat and need the money for the initial mortgage payment. I keep getting an error and the transfer is not going through. What is going on here?,failed_transfer,failed_transfer,failed_transfer
+299,How much longer is it going to take to get my new card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+300,Why hasn't the transaction I did to my friend arrived yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+301,The money has not yet been placed in recipients account.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,human_example
+302,Tell me why there is an extra charge when I used an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+303,There is a weird payment in my statement.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+304,Why hasn't my friend received the money i sent them yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+305,Why am I not able to withdraw cash from this ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+306,I was charged for getting cash.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+307,"On the card that is coming, what's the tracking info?",card_arrival,card_arrival,card_arrival
+308,Is the ATM broken? I can't get cash from it.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+309,What was the extra charge for withdrawing money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+310,"If I ordered my new card last week, how much longer should I wait to receive it?",card_arrival,card_delivery_estimate,card_delivery_estimate
+311,I have a question about fee for cash withdraw.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+312,A withdraw I tried to make at the ATM was declined I don't know why.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+313,How long are deliveries to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+314,Please help me.  My card is missing.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+315,My actual card isn't functioning.,card_not_working,card_not_working,card_not_working
+316,Where is my card?,card_arrival,card_arrival,card_arrival
+317,My card is not working when I try to use it.,card_not_working,card_not_working,card_not_working
+318,Why did withdrawing money cost me extra?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+319,I'm trying to purchase a flat but i need my first payment for my mortgage to go through first. I keep getting an error. I'm not sure what is going on but i need help making this transfer.,failed_transfer,cancel_transfer,cancel_transfer
+320,I don't understand where this charge came from.,card_payment_not_recognised,failed_transfer,failed_transfer
+321,Can I get an update on my replacement card?,card_arrival,card_arrival,card_arrival
+322,The fee charged when I changed rubles into British pounds was too much.,card_payment_wrong_exchange_rate,cash_withdrawal_charge,cash_withdrawal_charge
+323,When should I expect my card to arrive?,card_delivery_estimate,card_arrival,card_arrival
+324,"When I withdrew money from my account the other day, I noticed that there was a fee.  I didn't think that there were any fees for withdrawals...?  How much will I be charged?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+325,How does the exchange rate work?,exchange_rate,exchange_rate,exchange_rate
+326,"Help!  I fear that my card was stolen,",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+327,How long is a delivery to the US?,card_delivery_estimate,card_delivery_estimate,human_example
+328,What's the expected wait time to recieve my new card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+329,The exchange rate you are using is bad.This can't be the official interbank exchange rate.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+330,I tried to do a transfer and it hasn't worked!,failed_transfer,failed_transfer,failed_transfer
+331,I'm trying to take money from my account but its not letting me. Help!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+332,Is there a reason why my card was declined when I attempted to withdraw money?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+333,An item I bought had the wrong exchange rate applied.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+334,Why was I not able to take cash from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+335,How can I cancel this transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+336,I just checked my account on the App and there is a payment on there that I did not make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+337,I am unable to use my card for some reason.,card_not_working,card_not_working,human_example
+338,"Hi there, I've tried to make a transfer 5 different times and its not working. Is your system down or something?",failed_transfer,failed_transfer,failed_transfer
+339,How long does it take for a new card to ship?,card_arrival,card_delivery_estimate,card_delivery_estimate
+340,Should I keep waiting for my card to be delivered?,card_arrival,card_arrival,card_arrival
+341,When can I expect my card?,card_delivery_estimate,card_arrival,card_arrival
+342,can I choose delivery times to suite me?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+343,I lost my card n need a new one.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+344,I tried to make a transfer like five different times. Why won't your system let me? Is it broke?,failed_transfer,failed_transfer,failed_transfer
+345,I was declined when trying to withdrawal cash!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+346,It is listed in my app that I made a payment which I did not actually make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+347,I think someone stole my card because I can't find it.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+348,Explain the extra ATM fees.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+349,Why has my payment not transferred?,failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+350,WHAT IS THE REASON FOR THAT,card_not_working,exchange_rate,exchange_rate
+351,"My transfer did not work, what was the reason?",failed_transfer,failed_transfer,failed_transfer
+352,I do not recognize the card payment.,card_payment_not_recognised,card_payment_not_recognised,human_example
+353,I don't recognize this payment at all!  Help!,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+354,My card hasn't been working for even small transactions today.,card_not_working,card_not_working,card_not_working
+355,Can you help me to quickly cancel a transaction I accidentally did to the wrong account?,cancel_transfer,cancel_transfer,cancel_transfer
+356,I'm interested in what your exchange rates are based on.,exchange_rate,exchange_rate,exchange_rate
+357,i didnt do this charge,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+358,how long does it take for a transfer to arrive,transfer_not_received_by_recipient,card_delivery_estimate,card_delivery_estimate
+359,How do I go about cancelling a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+360,Why was I charged an extra fee when using an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+361,I sent a transfer to a friend that needs it urgently. It has already been 2 hours and still hasn't come through to her. How long does it normally take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+362,What's the reason my new card hasn't come?,card_arrival,card_arrival,card_arrival
+363,How do you do exchanges?,exchange_rate,exchange_rate,exchange_rate
+364,My card is not working.,card_not_working,card_not_working,card_not_working
+365,Why can't I withdraw cash from this ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+366,I think there was an error in your exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+367,Why is my transfer taking so long. I thought it was supposed to only take 1 day if I made a transfer to someone. Can you wee what went wrong?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+368,My statement has a payment that I do not recall making,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+369,I've been trying to make a transfer and it doesn't seem to be working. (5 times) What is wrong with your system?,failed_transfer,failed_transfer,failed_transfer
+370,I can't seem to use my card. Can you help?,card_not_working,card_not_working,card_not_working
+371,stop the transaction,cancel_transfer,cancel_transfer,cancel_transfer
+372,Can you tell me why I wasn't able to complete my transfer?,failed_transfer,failed_transfer,failed_transfer
+373,What are the exchange rates you assign?,exchange_rate,exchange_rate,exchange_rate
+374,I tried doing an in country transfer earlier this week. I thought it would be there by now but I still don't see the money. Can you check the status on my transfer?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+375,I need to cancel my recent transfer. I made a mistake. Please help quickly before the transfer goes through.,cancel_transfer,cancel_transfer,cancel_transfer
+376,I need my card to be delivered fast,card_delivery_estimate,card_delivery_estimate,human_example
+377,I noticed an extra charge on the purchase that I made last Saturday on my account. Can you see if I received the correct exchange rate?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+378,"It's been two weeks and I haven't gotten my card, what do I do?",card_arrival,card_arrival,card_arrival
+379,Why are you charging fees on cash withdrawals? I went to withdraw some money earlier today after buying groceries. There's a fee that wasn't there before.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+380,There are a couple of payments with my card shown in the app that I really didn't make myself. What's going on with this?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+381,Why is my exchange rate wrong?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+382,"Could you refund my transaction, I paid it into the wrong account. I need to be able to pay it into the right account by tomorrow.",cancel_transfer,cancel_transfer,cancel_transfer
+383,I tried to make a transfer and it didn't work.,failed_transfer,failed_transfer,failed_transfer
+384,Why was I charged an extra fee from the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+385,I want to revert a transaction I did,cancel_transfer,cancel_transfer,cancel_transfer
+386,Can I track the card that you sent me in the mail?,card_arrival,card_arrival,card_arrival
+387,I have been charged way to much so something is apparently wrong with my exchange. I changed Russian Ruble into UK pounds.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+388,"Hello, i just checked my statement and there seems to be a payment from my card that I have never seen before.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+389,My new landlord is a lier and is trying to rip me off by saying I've not paid my rent when I have paid my rent.  What is going on?  They say the money hasn't got to them but I see it going out of my account.  Can you check that the money went to the right place?,transfer_not_received_by_recipient,failed_transfer,failed_transfer
+390,Why can't I withdraw money?,declined_cash_withdrawal,declined_cash_withdrawal,human_example
+391,What do I do if my card has been lost or stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+392,What is the basis of your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+393,I'm still expecting the transaction to be finished,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+394,Why are my withdrawals suddenly being declined?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+395,"help, lost my card",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+396,I payed my rent to my landlord a few days ago and he is saying the it never went though. Everything looks good to me and I even double checked the account number. I don't know what could be causing the confusion. Can you help me please?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+397,I want to change the wrong exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+398,I was not able to use the ATM to get cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+399,My client was converting their Russian ruble into UK pound currency when they noticed their bill was much too high for the exchange. What happened?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+400,Is the exchange rate the same on weekends as the weekdays?,exchange_rate,exchange_rate,exchange_rate
+401,Need help with a stolen card.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+402,Why couldn't I make a withdrawal from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+403,Why am I being charged the wrong currency exchange when I purchased something abroad?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+404,Why is your exchange rate so bad?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+405,The amount of exchange was not correct for the item i bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+406,"A transaction I did to my friend hasn't arrived yet, why?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+407,"Hi, there is a suspicious payment from my card. I definitely do not know who this is or who could have made this payment.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+408,The exchange rate is bad. Are you sure this is the exchange rate?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+409,I cannot seem to use my card.,card_not_working,card_not_working,card_not_working
+410,Why am I charged whenever I withdraw cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+411,I do not recongize a payment in my account.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+412,There is a payment on my card that I do not recognize.  I've never seen the name on the transaction before.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+413,I did a transaction this morning and now I want to cancel it.,cancel_transfer,cancel_transfer,cancel_transfer
+414,I am trying to revert a transcation I did this morning,cancel_transfer,cancel_transfer,cancel_transfer
+415,How's the exchange rate looking right now?,exchange_rate,exchange_rate,exchange_rate
+416,Why am I charged a fee for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+417,"Hi, I have been transferring money to my friends since morning, but all my transactions were getting failed. Can you please look into this issue.",failed_transfer,failed_transfer,failed_transfer
+418,Why was my cash withdrawal declined by the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+419,What is the length of time for one of these items to come to the U.S?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+420,My transfer didn't complete. Why can't I access funds?,failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+421,What should I do if my physical card isn't working?,card_not_working,card_not_working,card_not_working
+422,There was an extra fee when I was at the ATM.  Why?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+423,Why can't my transfer complete?,failed_transfer,failed_transfer,failed_transfer
+424,What is the foreign exchange rate you will apply?,exchange_rate,exchange_rate,exchange_rate
+425,"Can you help me with my card, I think it's broke.",card_not_working,card_not_working,card_not_working
+426,There was a transaction this morning that I'd like to reverse.,cancel_transfer,cancel_transfer,cancel_transfer
+427,What can I do if I lost my card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+428,I'm still waiting for my card that was issued a week ago. What should I do?,card_arrival,card_arrival,card_arrival
+429,A payment on my statement is wrong.,card_payment_not_recognised,failed_transfer,failed_transfer
+430,Has there been any activity on my card today?,lost_or_stolen_card,card_not_working,card_not_working
+431,Could you please help me?  I made my rent payment and have double checked that I sent it to the right account.  The person receiving it says he has not received it but it shows complete on my side.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+432,I'm worried that my card has been compromised because I see a payment that I didn't make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+433,"i need help, i lost my card",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+434,I didn't make this payment and it's on my app,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+435,Why did they take more money out then I withdrawed?,cash_withdrawal_charge,failed_transfer,failed_transfer
+436,There's an error with the rate that is charged.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+437,where do you find your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+438,I want to revert this mornings transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+439,Why did using an ATM cause me to be charged an additional fee?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+440,I believe that my transfer hasn't gone through.,failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+441,please cancel the transaction,cancel_transfer,cancel_transfer,cancel_transfer
+442,Please help me cancel a transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+443,What do you think of the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+444,"Last Saturday, I made a payment and the exchange rate was wrong.  I was charged too much.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+445,Why was I charged for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+446,When did you start charging to make a withdrawal? How much is it now? I always thought it was free.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+447,"I don't think the transaction has gone through, so can I cancel a transfer?",cancel_transfer,cancel_transfer,cancel_transfer
+448,Where is my credit card that was to be mailed?,card_arrival,card_arrival,card_arrival
+449,"The ATM charged me an extra fee, Why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+450,"i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+451,I wanna revert a transaction i did this morning.,cancel_transfer,cancel_transfer,cancel_transfer
+452,I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+453,I need to freeze my card. There are charges on there that i did not authorize. They've been coming out for a couple of days. Can i get this money back?,card_payment_not_recognised,cancel_transfer,cancel_transfer
+454,"When I withdrew my money, why was there an extra charge?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+455,What is the delivery time for US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+456,Why hasn't the transaction I did to my friend arrive yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+457,how do you get exchange rates,exchange_rate,exchange_rate,exchange_rate
+458,How can I tell what foreign exchange rate I will get?,exchange_rate,exchange_rate,exchange_rate
+459,I think that the exchange rate was wrong for the payment made last Saturday - I was charged extra.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+460,What do I do if my card was stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+461,I tried using my card at multiple vendors and now it's not working.,card_not_working,card_not_working,card_not_working
+462,Why hasn't arrived yet a transaction I did to my friend?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+463,Why was I charged a higher exchange rate when I bought something abroad?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,human_example
+464,Why was I charged a fee on a cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+465,I think that my card has been stolen!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+466,WHAT IS THE SOLUTION OF THIS PROBLEM,card_arrival,card_not_working,card_not_working
+467,I transferred some money to my mom 2 days ago and she has not received it. I double checked the information and it looks right. Can you help me?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+468,"When I bought something abroad, the exchange rate was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+469,After purchasing an item I noticed the exchange rate was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+470,I would like to know what your exchange rates are.,exchange_rate,exchange_rate,exchange_rate
+471,Why was I declined from getting cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+472,I noticed the currency exchange rate was incorrect after paying for something in a foreign country.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+473,My card never arrived.,card_arrival,card_arrival,card_arrival
+474,"I was charged for a cash withdrawal, why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+475,What do I need to do to cancel a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+476,I accidentally made a payment to a wrong account. What should I do?,cancel_transfer,cancel_transfer,cancel_transfer
+477,"My card isn't working at all, I need assistance. It's really frustrating.",card_not_working,card_not_working,card_not_working
+478,My statement indicates I made a payment to an unfamiliar merchant.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+479,How do I re-order a damaged card?,card_not_working,card_arrival,card_arrival
+480,I submitted a transaction but it was for the incorrect account.,cancel_transfer,cancel_transfer,cancel_transfer
+481,"I lost my card, what do I do now?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+482,Is there a cash withdrawal fee? Because I just got charged?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+483,"I tried to withdraw some funds from my card, but was declined. How can I get my money?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+484,"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+485,Is it possible to cancel a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+486,How long does it take for a card to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+487,How do your exchange rates factor in?,exchange_rate,exchange_rate,exchange_rate
+488,Shouldn't my new card be here by now?,card_arrival,card_arrival,card_arrival
+489,"After I attempted a transfer, it failed.",failed_transfer,failed_transfer,failed_transfer
+490,"Hello, I wanted to get some more information about ATM Withdraw Fee. I have been withdrawing money for years and notice this charge on my account. I always thought it was no fee since its you guys ATM company that I am withdrawing. Can you please explain?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+491,The exchange rate was not correct for the item I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+492,I bough an item and the exchange rate was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+493,"Yesterday, I made an incorrect payment to the wrong account for my rent payment. I need this addressed as soon as possible and the funds transferred to the correct account by no later than tomorrow.",cancel_transfer,cancel_transfer,cancel_transfer
+494,My withdrawals were going smooth until I got declined today. What is going on?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+495,I sent money for my rent to my landlord but she is claiming it hasn't arrived in her account  Can you trace the transfer I made to make sure it arrived so I can provide proof I sent it and that it has been deposited?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+496,Why won't the machine accept my card anymore?,card_not_working,card_not_working,card_not_working
+497,What's the tracking on the card you sent?,card_arrival,card_arrival,card_arrival
+498,"I was charged a fee when withdrawing cash, can you explain why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+499,Will I know which exchange rate I will get?,exchange_rate,exchange_rate,exchange_rate
+500,Why didn't my transfer work?,failed_transfer,failed_transfer,failed_transfer
+501,something is wrong with my exchange rate charge,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+502,I was charged the wing amount for an item.,card_payment_wrong_exchange_rate,cash_withdrawal_charge,cash_withdrawal_charge
+503,I'm noticing a payment/purchase at a company that I don't recognise.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+504,What are the reasons that my mortgage payment won't go through? I'm getting an error and don't know how to correct to get this transfer to go through.,failed_transfer,failed_transfer,failed_transfer
+505,what is my monthly spending limit because i was refused my money at an atm,declined_cash_withdrawal,cash_withdrawal_charge,cash_withdrawal_charge
+506,Why was I charged for a cash withdrawal at the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+507,My card payment had the wrong exchange rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+508,how to track the card you sent,card_arrival,card_arrival,card_arrival
+509,Could you tell me what your exchange rates are?,exchange_rate,exchange_rate,exchange_rate
+510,The ATM wouldn't let me withdraw cash.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+511,My card doesn't work when I use it.,card_not_working,card_not_working,card_not_working
+512,"How do I get money from an ATM using my card? I can't seem to get it to work? I used the pin I had, but maybe it's wrong? What do I need to do to fix this?",declined_cash_withdrawal,card_not_working,card_not_working
+513,Why was the exchange wrong for the item I purchased?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+514,My rate of exchange was wrong.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+515,My card has been lost! help!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+516,How do you decide what your exchange rates are?,exchange_rate,exchange_rate,exchange_rate
+517,Is there a reason my new card hasn't arrived?,card_arrival,card_arrival,card_arrival
+518,My transaction has not been received. When are you going to process it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+519,I haven't gotten my credit card in the mail.,card_arrival,card_arrival,card_arrival
+520,I cant find my card.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+521,Can I have my card delivered on Tuesday?,card_delivery_estimate,card_delivery_estimate,human_example
+522,How do I fix my card if it is broken?,card_not_working,card_not_working,card_not_working
+523,This is the first time I've tried to get my money out of an ATM and it didn't work. Please give me my money,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+524,Help please!  My rent payment is coming out tomorrow and I made a payment mistake yesterday! Can you put in in the correct account?,cancel_transfer,cancel_transfer,cancel_transfer
+525,My card won't physically work.,card_not_working,card_not_working,card_not_working
+526,I would like help to revert a transaction I did this morning,cancel_transfer,cancel_transfer,cancel_transfer
+527,Can you explain why my transfer was unsuccessful?,failed_transfer,failed_transfer,failed_transfer
+528,How do you determine the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+529,I transferred money and it hasn't come yet,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+530,"My Netflix subscription says that there is an issue with my card information, but I thought everything was fine. Why would it be declined?",card_not_working,card_not_working,card_not_working
+531,When will I get my card shipped to me?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+532,"Hello, I noticed there is a payment from my card to a business that I am not familiar with. I definitely did not make this payment.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+533,I want to cancel a transaction from this morning.,cancel_transfer,cancel_transfer,cancel_transfer
+534,I used the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer
+535,Am I charged more for using the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+536,"I have moved to a new house and set up a rent payment to my landlord, it was supposed to be in her account a few days ago but it hasn't arrived.  I definitely sent it to the right place, can you confirm where the money is?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+537,How soon will I get my card?,card_delivery_estimate,card_arrival,card_arrival
+538,Could you please tell me your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+539,"If I need to cash foreign transfers, how does that work?",exchange_rate,cash_withdrawal_charge,cash_withdrawal_charge
+540,I recently bought something abroad but the exchange rate is incorrect. Why?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+541,I didn't make this payment!,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+542,Why is there a charge when I took out money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+543,There is a strange payment on my card and I don't know what to do.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+544,I have not received the completed transaction.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+545,Can the card was sen to me be tracked?,card_arrival,card_arrival,card_arrival
+546,how long should I expect to wait for my card to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+547,Will I have to wait much longer for my new card to arrive?,card_arrival,card_arrival,card_arrival
+548,What's the card you sent me's tracking number?,card_arrival,card_arrival,card_arrival
+549,I withdrew cash and was charged,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+550,My transfer isn't in,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+551,I tired to get cash in the ATM but it was cancelled,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+552,How come I can't get money at the ATM,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+553,What do I do if my card is stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+554,Can you help me retrieve my card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+555,I am still waiting on my card?,card_arrival,card_arrival,card_arrival
+556,I checked on google and the exchange rate you are using is really bad. Can you update it?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+557,I just realized I made the wrong transaction  yesterday. Would  you please make it correct?I need it by tomorrow.,cancel_transfer,cancel_transfer,cancel_transfer
+558,Why haven't I gotten my new card?,card_arrival,card_arrival,card_arrival
+559,There were a couple of payments that I have noticed on my account with my card that I didn't make. Is it possible that somebody else has my card information?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+560,I transferred some money but it is not here yet,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+561,"I made a mistake when sending a payment, sending it to the wrong account number (with a typo) - can you please cancel the transaction?",cancel_transfer,cancel_transfer,cancel_transfer
+562,The exchange rate was incorrect for this item I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+563,"I needed to send my friends some money urgently.  I tried multiple times to transfer the money this morning, but the transfer keeps failing.  Can you tell me why the transfer is getting rejected?",failed_transfer,failed_transfer,failed_transfer
+564,How are foreign exchange rates determined?,exchange_rate,exchange_rate,exchange_rate
+565,Why is my physical card not working?,card_not_working,card_not_working,card_not_working
+566,to cash withdrawals charge me?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+567,"I just took some cash out of a cash machine in Heathrow airport because I wanted to buy some new sunglasses for my holiday but you've added a fee to the withdrawal, what is this?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+568,The wrong exchange rate was used when I purchased an item.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+569,What do I do if my card is not working?,card_not_working,card_not_working,card_not_working
+570,Do I have a say when it's delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+571,Why is this payment on my app,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+572,Can you please tell me why I cant get money from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+573,I can't withdraw money,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+574,"Hi, I'm in progress of purchasing a flat and am trying to make to make a payment.  An error is appearing, and I need assistance.",failed_transfer,failed_transfer,failed_transfer
+575,"I tried to withdraw cash, but got declined!",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+576,How do I check security settings using the app?,card_not_working,failed_transfer,failed_transfer
+577,ATM apparently not working?  Couldn't access funds in my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+578,I tried to use my card to withdrawal money from the ATM in Notting Hill but it didn't work. This is the first time I've tried using it. Is my card working?,declined_cash_withdrawal,card_not_working,card_not_working
+579,A payment in my account was made by someone I don't know,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+580,Tell me your opinion on the exchange rate.,exchange_rate,exchange_rate,exchange_rate
+581,My card isn't working at all. What happened?,card_not_working,card_not_working,card_not_working
+582,Why did you charge me extra for withdrawing money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+583,Did  my transfer fail?,failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+584,Where can I find the exchange rate for my transfer?,exchange_rate,exchange_rate,exchange_rate
+585,A mortgage payment I'm making is giving me an error message.  This is the first time I'm making this payment and want to know what's wrong.,failed_transfer,failed_transfer,failed_transfer
+586,My card hasn't shown up yet.,card_arrival,card_arrival,card_arrival
+587,The day before yesterday I transferred funds to another account within the country.  The funds have not yet arrived.  I double and triple checked the account number and it was correct.  Why hasn't the transfer been completed yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+588,Are there charges for cash withdrawals?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+589,What's up with the fee for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+590,"I tried to make a transfer, but it didn't work.",failed_transfer,failed_transfer,failed_transfer
+591,I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?,card_not_working,card_not_working,card_not_working
+592,My cash transaction isn't showing on my receipt,transfer_not_received_by_recipient,failed_transfer,failed_transfer
+593,How long is the wait for my card?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+594,How much are the rates of exchange?,exchange_rate,exchange_rate,exchange_rate
+595,My card doesn't seem to work anymore,card_not_working,card_not_working,card_not_working
+596,I saw a fee on my receipt from withdrawing money while shopping earlier.  Is there supposed to be a fee for this type of transaction?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+597,When will my new card arrive?,card_arrival,card_arrival,card_arrival
+598,Why was my cash withdrawal cancelled at the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+599,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+600,What do I do?  My card is broken.,card_not_working,card_not_working,card_not_working
+601,How do you come up with your exchange rate,exchange_rate,exchange_rate,exchange_rate
+602,I need to order a new card as my other one was stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+603,The ATM keeps declining my Transaction . I tried two different ATMs already Would you please check if everything is okay with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+604,Why is there a payment I didn't do in my app?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+605,My foreign currency exchange has been applied incorrectly.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+606,"I need to figure out what these charges are on my account. They've been coming out for a couple of days. Can i get all of this money back? Also, I need to freeze my card.",card_payment_not_recognised,failed_transfer,failed_transfer cancel_transfer
+607,"There's a payment with my card that I definitely didn't do myself, never seen that name before.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+608,I can't seem to be able to use my card,card_not_working,card_not_working,card_not_working
+609,why have i not got my new card?,card_arrival,card_arrival,card_arrival
+610,Why was I charged for cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+611,A foreign purchase I made has the incorrect rate applied to it.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+612,Is there a way to track my card?,card_arrival,card_arrival,card_arrival
+613,My card doesn't seem to work.,card_not_working,card_not_working,card_not_working
+614,"I guess exchange rate for my payment was not correct, as i charged extra on the last saturday.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+615,I need to know what your exchange rates are.,exchange_rate,exchange_rate,exchange_rate
+616,Can I track my card while it is in the process of delivery?,card_arrival,card_arrival,card_arrival
+617,I question today's exchange rate for rubles into pounds. I was hoping for a better return.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+618,How come my cash withdrawal came with an unnecessary fee?!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+619,What are ways to test why my card might not be working?,card_not_working,card_not_working,card_not_working
+620,"What is this card payment, I do not recognize it.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+621,I tried to pull cash from an ATM but it wouldn't let me.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+622,What's the process for exchanges?,exchange_rate,exchange_rate,exchange_rate
+623,Please help!  There was an extra fee when I got cash.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+624,The ATM keeps declining my Transaction . I tried two different ATMs already can you please check if everything is okay with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+625,There are a couple payments with my card in the app I see that I didn't create. What is happening? Maybe someone gained access to my account.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+626,Why can't I take money from my account?,declined_cash_withdrawal,failed_transfer,failed_transfer
+627,Can I stop a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+628,My new landlord says he hasn't received the rent payment that I transferred a couple days ago. I've already checked the account numbers and they are correct. Can you tell me what's going on with this transaction that the transfer isn't showing up on my landlord's end?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+629,Why is the transaction to my friend still pending?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+630,Why is there a fee for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+631,Today I used my card at a restaurant and it was declined. Why?,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+632,My ATM transaction was cancelled.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+633,Can you tell me why I was charged to withdraw cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+634,What foreign exchange rate will I get on weekdays and on the weekends?,exchange_rate,exchange_rate,exchange_rate
+635,What's up with the extra fee I got?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+636,"My card has not been delivered yet and its been a week since I ordered it, please help",card_arrival,card_arrival,card_arrival
+637,How long does it take for cards to be delivered after ordering them?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+638,My new card has not been delivered to my home yet. What is going on?,card_arrival,card_arrival,card_arrival
+639,The exchange rate that was applied for an international purchase was wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+640,Do you have the best exchange rate?,exchange_rate,exchange_rate,exchange_rate
+641,Cancel Transaction,cancel_transfer,cancel_transfer,cancel_transfer
+642,"Cancel my transfer, please.",cancel_transfer,cancel_transfer,cancel_transfer
+643,I have a payment I didnt make on my account,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+644,My payment has an incorrect exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+645,Could you tell me why my cash withdrawal was declined?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+646,I transferred some cash and it has not arrived yet.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+647,My card is missing.  Please help.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+648,I think my card is broke?,card_not_working,card_not_working,card_not_working
+649,I made a mistake and performed a transaction on the wrong account!,cancel_transfer,cancel_transfer,cancel_transfer
+650,I made the incorrect payment for my rent yesterday and this needs to be fixed by no later than tomorrow. How can you help?,cancel_transfer,cancel_transfer,cancel_transfer
+651,How can I check on the status of my new card?,card_arrival,card_arrival,card_arrival
+652,I just realized I made the wrong transaction yesterday. Would  you please make it correct?I need it by tomorrow Please.,cancel_transfer,cancel_transfer,cancel_transfer
+653,This exchange rate on my purchase is wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+654,How long will my most recent transfer take to go through? The recipient needs the money urgently.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+655,I was recently charged for withdrawing money from my bank ATM. How can that be possible when I haven't been charged for using it before?,cash_withdrawal_charge,declined_cash_withdrawal,declined_cash_withdrawal
+656,How will I know what the exchange rate is?,exchange_rate,exchange_rate,exchange_rate
+657,I tried to use the ATM today but it would not accept my card.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+658,The ATM wouldn't let me have my money.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+659,WHY IS THERE AN EXTRA FEE FOR USING THE ATM??!!!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+660,I would like to track the card you sent to me.,card_arrival,card_arrival,card_arrival
+661,I got charged fees for withdrawing cash!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+662,It looks like the exchange rates on my card payment are wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+663,An incorrect exchange rate was applied to an item I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+664,I have an odd payment in my statement,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+665,"When I attempted to make a transfer, it failed.",failed_transfer,failed_transfer,failed_transfer
+666,Why isn't the transfer I made to a friend showing?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+667,There was a problem with the exchange rate on a purchase.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+668,I've already tried 5 times to complete a transfer that's just standard. What's the deal? Is your system down at this time?,failed_transfer,failed_transfer,failed_transfer
+669,A transaction to a friend still hasn't shown up.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+670,I just looked over my statement and I don't recognize the name of a card payment.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+671,I did not charge my account for that transaction.  That's an error.,card_payment_not_recognised,failed_transfer,failed_transfer
+672,Why am I being charged certain fees? I noticed a fee after I withdrew some money for groceries earlier today.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+673,The transfer I tried to make failed.,failed_transfer,failed_transfer,failed_transfer
+674,Why was there an extra charge with the withdrawal of my money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+675,"how long does it take to transfer money, my retailer is waiting",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+676,Why is the exchange rate terrible?  That can't be close to the actual interbank rate.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+677,i disagree with a charge,card_payment_not_recognised,failed_transfer,failed_transfer
+678,"When I tried to transfer funds to my friend today I was unable to do so, why?",failed_transfer,failed_transfer,failed_transfer
+679,Will I be able to track the card that was sent to me?,card_arrival,card_arrival,card_arrival
+680,I messed up a transfer and need to reverse it.,cancel_transfer,cancel_transfer,cancel_transfer
+681,Is there a way to undo a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+682,WHAT IS THE MAIN REASON OF THIS PROBLEM,card_not_working,failed_transfer,failed_transfer
+683,My card won't let me withdraw money.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+684,"I tried to make a withdrawal from the ATM, but it was cancelled.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+685,I need help making this transfer. I keep getting an error. I'm trying to purchase a flat but i need my mortgage payment to go through first. Can you help?,failed_transfer,cancel_transfer,cancel_transfer
+686,Why hasn't my son received the transfer I sent to him earlier?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+687,i havent got my card,card_arrival,card_arrival,card_arrival
+688,I can't find my card! Can you help?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+689,Why does it say my transfer failed?,failed_transfer,failed_transfer,failed_transfer
+690,I am just waiting for the transaction to be completed.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+691,It's been a week since you sent my card and I still don't have it.,card_arrival,card_arrival,card_arrival
+692,There's a payment with my card that I definitely didn't create. I don't know anyone by that name.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+693,I exchanged Russian rubles for British pounds today and got less than I expected. Was exchange rate correct?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+694,I purchased something abroad but the exchange rate is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+695,Someone took my card without my permission.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+696,What are Interbanks current exchange rates?,exchange_rate,exchange_rate,exchange_rate
+697,I was getting some cash out of the ATM but it cancelled on me without warning.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+698,Is there a way to track the delivery of my card?,card_arrival,card_arrival,card_arrival
+699,Help! In the app there is a payment that I don't remember.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+700,What's going on? I was just recently charged for an ATM withdrawal. I've never seen this charge before and before it's always been free.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+701,It seems that the rate I got is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+702,"I just saw the exchange rate you use, but it's so bad that I can't believe that it's the official interbank exchange rate! Is this truly the official interbank exchange rate?",card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+703,Why did the transfer fail when I attempted to do it earlier?,failed_transfer,failed_transfer,failed_transfer
+704,"Please cancel my most recent transfer, it was a mistake. This is an emergency. It needs to be canceled before it goes through.",cancel_transfer,cancel_transfer,cancel_transfer
+705,Why have I been charged for pulling cash out of my own account?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+706,I think my card is lost.  What do I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+707,The card is non-functional.,card_not_working,card_not_working,card_not_working
+708,How do I revert a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+709,"My card has been stolen. I reported it with the police, but I need to report it with you as well.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+710,How long does it take to recieve my new card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+711,"Suddenly, my card won't work.",card_not_working,card_not_working,card_not_working
+712,"I tried using my card, but it doesn't work.",card_not_working,card_not_working,card_not_working
+713,I can't get any money from my account.,declined_cash_withdrawal,failed_transfer,failed_transfer
+714,I don't know if I made this payment on my card.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+715,Why is the exchange rate different from what I expected?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+716,How long will it take my card to get here?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+717,The item i bought exchanged rate was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+718,Is there a problem with your system being down or something? I have already tried 5 times to issue a standard transfer but I'm getting nowhere.,failed_transfer,failed_transfer,failed_transfer
+719,I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer immediately. I cannot do anything from the app.,cancel_transfer,cancel_transfer,cancel_transfer
+720,I went to the Notting Hill ATM to use my card the first time for a cash withdrawal but it didn't work. Does this mean that my card isn't working yet?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+721,What is my money worth in other countries?,exchange_rate,exchange_rate,exchange_rate
+722,Is there a tracking number for the card you sent me?,card_arrival,card_arrival,card_arrival
+723,How is this transfer supposed to work? It's not working for me.,failed_transfer,failed_transfer,failed_transfer
+724,What is the delivery time to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+725,"Your system is broken. My transfers keep failing, 5 times now.",failed_transfer,failed_transfer,failed_transfer
+726,I need to cancel a transfer,cancel_transfer,cancel_transfer,cancel_transfer
+727,There's been a transaction to the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer
+728,I don't recognize a purchase that was made with my card.,card_payment_not_recognised,card_payment_not_recognised,human_example
+729,I'm using the app and I noticed a payment that I didn't make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+730,Please help me!  A payment I made had an error on the account number and I can't cancel on my side.  Can you cancel it?,cancel_transfer,cancel_transfer,cancel_transfer
+731,How is the current exchange rate?,exchange_rate,exchange_rate,exchange_rate
+732,I was charged extra. Was the exchange rate for my payment last Saturday wrong?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+733,There is something wrong with my card. Tried to use it a few times today in different places and it just didn't work. The transactions I tried to make were really small so not sure what's going on,card_not_working,card_not_working,card_not_working
+734,Why would the ATM machine fail to give me the cash withdrawal I requested?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+735,Transfer has failed.,failed_transfer,failed_transfer,failed_transfer
+736,Why was I charged a fee for withdrawing money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+737,"Is my card working? It's the first time I tried using it I tried to get money out of an ATM, but got nothing.",declined_cash_withdrawal,card_not_working,card_not_working
+738,Why am I having trouble withdrawing cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+739,I didn't do a payment and I have it now.,card_payment_not_recognised,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+740,Why have I all of a sudden been charged for my ATM withdrawal? I thought the withdrawals were free because this is the first time I've ever had this problem.,cash_withdrawal_charge,declined_cash_withdrawal,declined_cash_withdrawal
+741,How do you determine your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+742,What are you exchange rates?,exchange_rate,exchange_rate,exchange_rate
+743,why would i be declined if i had money iin my account,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+744,Can you help me transfer money into my friend's bank account? I tried to do it but it keeps rejecting me. I need to get the money in there asap. I have enough and all the account info is correct.,failed_transfer,failed_transfer,failed_transfer
+745,This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+746,I am unable to use my card.,card_not_working,card_not_working,card_not_working
+747,I believe there is a mistake because a payment I didn't make shows in my app.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+748,why wouldnt the atm give me money,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+749,My card is stolen.  Help!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+750,There was a purchase on my card recently to a name that I don't recognize at all. What can be done about this? I need my money back.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+751,Why have I been charged a fee for cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,human_example
+752,I set up a payment to a new payee and sent some money but the person I'm sending it to has not received it.  Can you check where the money is?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+753,I left my card at a restaurant and now its missing.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+754,"My card still hasn't arrived after two weeks, now what?",card_arrival,card_arrival,card_arrival
+755,Been trying to transfer money this morning but keep getting rejected. I don't understand why this is happening.,failed_transfer,failed_transfer,failed_transfer
+756,Is there a tracking number for the card?,card_arrival,card_arrival,card_arrival
+757,"I tried to withdraw cash and got declined, why is that?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+758,"I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?",cancel_transfer,cancel_transfer,cancel_transfer
+759,I did a money transaction and dont have a receipt,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+760,Why isn't my card working anymore?,card_not_working,card_not_working,card_not_working
+761,I didn't make a payment at this business.,card_payment_not_recognised,failed_transfer,failed_transfer
+762,"I sent a payment, but the person I sent it to says they don't have it",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+763,The exchange rate is incorrect for something I bought,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+764,I need to cancel a transfer I made.,cancel_transfer,cancel_transfer,cancel_transfer
+765,The ATM won't let me take out cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+766,"There are a couple payments with my card shown in the app that i really make myself. What's going on with this, maybe someone has access to my card?!",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+767,The atm wouldn't give out cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+768,why hasnt my card come in yet?,card_arrival,card_arrival,card_arrival
+769,i need to know about exchange rates,exchange_rate,exchange_rate,human_example
+770,"I made a mistake and did a transaction to a wrong account, can I cancel?",cancel_transfer,cancel_transfer,cancel_transfer
+771,I made a mistake and need to cancel a transfer.,cancel_transfer,cancel_transfer,cancel_transfer
+772,Can you please tell me where my card is? I ordered it 2 weeks ago!,card_arrival,card_arrival,card_arrival
+773,how soon will my card arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+774,What is your shipping policies for cards?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+775,There is  a charge I don't recognize.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+776,Can it be delivered on a certain date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+777,Why am I being charged for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+778,"I completed a transfer within the UK two days ago, but it is still not showing received.  I have verified the account number is correct already.  Is there anything else I need to do or is there a problem?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+779,"The ATM will not let me get cash, WHY?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+780,why has a transaction to a friend been delayed?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+781,I have a fee for cash withdrawal,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+782,"The exchange rate given to me after a purchase, was incorrect",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+783,I am having problems with my physical card.,card_not_working,card_not_working,card_not_working
+784,Where is my last money transaction,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+785,How long do transfers typically take? Is there a way of speeding the process up? My friend needs the money I sent her desperately.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+786,I believe that my card has been stolen!,lost_or_stolen_card,lost_or_stolen_card,human_example
+787,My recipient hasn't received the money,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+788,how come i was declined,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+789,When did you send me my new card?,card_arrival,card_arrival,card_arrival
+790,There is a payment in the app that I did not approve,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+791,"When I tried to access my cash, I wasn't allowed!",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+792,I was issued a card about a week ago. why hasn't it come in yet?,card_arrival,card_arrival,card_arrival
+793,My new card hasn't came in.,card_arrival,card_arrival,card_arrival
+794,I need help with some transactions in my account that I dont recognize or remember purchasing. Im not sure if the name is just different or what. Should my card be put on hold while the issue gets figured out to be safe or is it ok?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+795,What if there is an error on the exchange rate?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+796,Why is the exchange rate for my payment incorrect?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+797,I need immediate assistance in canceling a transfer which was a mistake. Please help me quickly so this does not go through.,cancel_transfer,cancel_transfer,cancel_transfer
+798,"I tried to get money out of the Notting Hill ATM earlier, but I wasn't able to get it to work. Is my card with issue? It's the first time I tried using it.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+799,"I was supposed to receive my new card by now, but it hasn't came in.",card_arrival,card_arrival,card_arrival
+800,Why won't the ATM let me withdraw money?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+801,"Hello.  I ran into a problem with a transfer this morning.  I was trying to send money to some friends but when I tried to send it, the transfer failed.  I don't know what is causing the transfer to be rejected.  Please let me know what is causing the problem.  Thanks.",failed_transfer,failed_transfer,failed_transfer
+802,Is there a reason my new card hasn't arrived yet?,card_arrival,card_arrival,human_example
+803,"I need you to stop the transfer I just started as soon as possible, I just realized it's not correct!",cancel_transfer,cancel_transfer,cancel_transfer
+804,I need my card immediately.,card_delivery_estimate,card_arrival,card_arrival
+805,Why couldn't I get cash from an ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+806,What do I need to do to correct this failed transfer?,failed_transfer,cancel_transfer,cancel_transfer
+807,Is my card actually working? It's the first time I tried using it,declined_cash_withdrawal,card_not_working,card_not_working
+808,My transfer failed,failed_transfer,failed_transfer,failed_transfer
+809,When can I expect to receive my card?,card_delivery_estimate,card_arrival,card_arrival
+810,I think I am having an issue with withdraws on my card. It was declined on the way to work this morning. This hasn't happened in the past.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+811,There's a payment in the app that I didn't authorize.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+812,How much longer until I get my new card?,card_arrival,card_arrival,card_arrival
+813,The exchange rate was incorrect for an item I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+814,from where are coming your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+815,Why are you charging me for ATM withdrawal? It has always been free before.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+816,Can I track when my card will be delivered?,card_arrival,card_delivery_estimate,card_delivery_estimate
+817,There is a vendor name I don't recognize on a payment from my account. I don't think I made this payment.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+818,Why did I get charged when getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+819,I need to know what foreign exchange rate I can get.,exchange_rate,exchange_rate,exchange_rate
+820,My card was working but now it doesn't.,card_not_working,card_not_working,card_not_working
+821,Why wouldn't a transfer go through?,failed_transfer,failed_transfer,failed_transfer
+822,My bag got stolen with all my cards. Can you please cancel my card and send a new one?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+823,"I am not supposed to be charged a cash withdrawal fee, but I was.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+824,"So, I am in the middle of purchasing a flat. I need the money for the first mortgage payment and it is not going through. I keep receiving an error. Can you find out what's going on and help me complete this transfer?",failed_transfer,failed_transfer,failed_transfer
+825,Are you ripping people off with the exchange rate?  It can't be that atrocious between banks.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+826,"A strange card payment, I do not recognize it.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+827,A percentage fee was charged to my withdrawal.,cash_withdrawal_charge,cash_withdrawal_charge,human_example
+828,The correct exchange rate wasn't given to me for an item I purchased.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+829,I can't get cash from the ATM!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+830,I thought it was free to make a withdrawal. So how much does it cost now?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+831,There's a payment with my card that I didn't perform. I don't know that name shown.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+832,Payment I did not make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+833,I lost my card. Can you help me?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+834,"While getting cash, I was charged a fee.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+835,What do I do if I still have not received my new card?,card_arrival,card_arrival,card_arrival
+836,"Why are you charging for cash withdrawals? I went to withdraw some money earlier today after getting my groceries, and it appears there is a fee that wasn't there before",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+837,I used an ATM and wanted to know why I was charged an extra fee.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+838,Someone else accessed my account and made a payment.,card_payment_not_recognised,card_not_working,card_not_working
+839,What do I do if i accidentally broke my card?,card_not_working,lost_or_stolen_card,lost_or_stolen_card
+840,What value can I get for my currency?,exchange_rate,exchange_rate,exchange_rate
+841,Why was I declined when I tried to get my money?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+842,How long does it take for deliver to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+843,Tried using my ATM card earlier at one of your locations for the first time.  It didn't work.  What is going on?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+844,Can i choose a specific delivery date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+845,On what do you base your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+846,My card is needed soon,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+847,Where can I get your exchange rates from?,exchange_rate,exchange_rate,exchange_rate
+848,"I thought I left my card at a restaurant, but they claim not to have it and now I don't have any idea where it is. I'm so worried that someone might be using it fraudulently. Is there any way to look into this?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+849,How fast can you fix an error in payment?  I made a payment in the wrong account yesterday and it needs to be adjusted by tomorrow for my rent.,cancel_transfer,cancel_transfer,cancel_transfer
+850,my exchange rate looks wrong for my last payment,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+851,What's wrong with my card? The clerk at the grocery store said it was declined.,card_not_working,card_not_working,card_not_working
+852,I need my card ASAP!,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+853,Where is my new card if I haven't received it yet?,card_arrival,card_arrival,card_arrival
+854,I think my card is being used by someone else to make purchases that I didn't authorize! I checked my account and see that there have been quite a few purchases over the last two days that I have no idea where they came from. We need to freeze my card now! And I need to find a way to get my money back.,card_payment_not_recognised,lost_or_stolen_card,lost_or_stolen_card
+855,I bought something in another country but the exchange rate is wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+856,What is the length of a transaction completion?,transfer_not_received_by_recipient,card_delivery_estimate,card_delivery_estimate
+857,"I've tried to send money to my friends and I keep getting rejected. Can you please tell me why, I don't understand.",failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+858,Today I was out eating and my card was declined. Why's that?,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+859,Was I charged more than I should of been for a currency exchange?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+860,"What stopped my transfer, from being accepted?",failed_transfer,failed_transfer,failed_transfer
+861,I want to cancel a transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+862,How are the exchange rates determined?,exchange_rate,exchange_rate,exchange_rate
+863,How do I know what exchange rate I will get?,exchange_rate,exchange_rate,exchange_rate
+864,A payment that I didn't make appears in my app.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+865,"When I was traveling abroad, the exchange rate was applied wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+866,What happens when I money transaction doesn't show up on the receiving side?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+867,Hi I'm sending some money over to an investment bank I do business and the transaction is being rejected. I'm not sure why as I think I have the right details.,failed_transfer,failed_transfer,failed_transfer
+868,Why can't I complete my transfer?,failed_transfer,failed_transfer,failed_transfer
+869,"My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+870,I don't recognize this payment,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+871,"i needed money for a night out with the girls but i was declined, why?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+872,I have a charge for something I didn't buy.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+873,Why is there an unknown card payment?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+874,There is a card payment I'm not familiar with.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+875,Why hasn't my friend received the transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+876,"My cash withdrawal was declined, why?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+877,i need to add express delivery if that's an option,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+878,My transfer hasn't arrived,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+879,I just had a look at my statement. Why have I been changed for using the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+880,Hi something is going on with the app.  I see some payments I didn't make?,card_payment_not_recognised,card_payment_not_recognised,human_example
+881,I can't seem to be able to use my card,card_not_working,card_not_working,card_not_working
+882,Why can I not make a transfer?,failed_transfer,failed_transfer,failed_transfer
+883,maximum how many days get the courier?,card_arrival,card_delivery_estimate,card_delivery_estimate
+884,Why was my exchange rate a different amount than usual?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+885,Why is the ATM not allowing me to get cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+886,Where can I find your exchange rates?,exchange_rate,exchange_rate,exchange_rate
+887,I was under the impression ATM cash withdrawals were free. Why was I suddenly charged for my most recent ATM transaction?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+888,"I want to block my card or deactivate it or something, it's been stolen and I don't want it misused. I want this handled right away.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+889,I'm waiting for my transaction to complete.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+890,"No transactions are being accepted, what's wrong with my card?",card_not_working,card_not_working,card_not_working
+891,When can I expect my new card to get here?,card_delivery_estimate,card_arrival,card_arrival
+892,Can I cancel a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+893,I lost my wallet and all my cards were in it.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+894,I believe i was charged for making a withdrawal after i went grocery shopping. Are you guys charging for this now?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+895,Help! I made a transfer in error and need to cancel it before it's complete!,cancel_transfer,cancel_transfer,cancel_transfer
+896,Why am I being charged more on exchange with things I bought abroad?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+897,Will I be charged for a cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+898,What can I do to track the card you sent me?,card_arrival,card_arrival,card_arrival
+899,Could you explain your rules for ATM fees?,cash_withdrawal_charge,exchange_rate,exchange_rate
+900,Is my card lost? I am still waiting for it to be delivered.,card_arrival,lost_or_stolen_card,lost_or_stolen_card
+901,My card rejected a cash withdrawal. Why?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+902,I am seeing in the App a payment that its not mine,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+903,Why is my transfer taking so long to complete?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+904,Can you tell me why my transfer is failing and help resolve?,failed_transfer,failed_transfer,failed_transfer
+905,I received the wrong exchange rate for an item i bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+906,"I have made 5 attempts to make a very standard survey, yet I can't get it to work. What is the problem? Is there an issue related to your system?",failed_transfer,failed_transfer,failed_transfer
+907,Why was I unable to finish this transfer?,failed_transfer,failed_transfer,failed_transfer
+908,Why wont the other bank take my money?? Is it not good enough?? There's sufficient funds but I keep getting denied a standard transfer. Ive tried 5 times!,failed_transfer,failed_transfer,failed_transfer
+909,Why am I being charged for withdrawing cash but haven't in the past?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+910,What can I do to make my physical card work?,card_not_working,card_not_working,card_not_working
+911,I have a transaction and would like to know if I it's cancelable?,cancel_transfer,cancel_transfer,cancel_transfer
+912,I have lost my card! What is my next step?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+913,Can you please assist me in completing a transfer? I'm trying and I keep getting an error. I'm trying to purchase a flat and pay the initial mortgage payment. All I keep getting is an error. Can you find out what's happening here?,failed_transfer,failed_transfer,failed_transfer
+914,My payment had a wrong exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+915,I messed up and made a transaction using the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer
+916,My friend says he hasn't received my transaction,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+917,I've been trying to do a transfer multiple times and have failed? Is the system down?,failed_transfer,failed_transfer,failed_transfer
+918,What should I do if my card is stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+919,"I hate this ATM, it charged me an extra fee, Why did it charge?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+920,What went wrong when I tried to do my transfer?,failed_transfer,failed_transfer,failed_transfer
+921,How do I know how much money I will have when I travel abroad?,exchange_rate,exchange_rate,exchange_rate
+922,I made a purchase and was charged at the wrong foreign exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+923,I've checked multiple times to make sure the account number listed is the right one after attempting to make a transfer within the country the day before yesterday. The transfer is still not available so can you please find out what is going on?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+924,I made a transfer the day before yesterday within this country. It is still not showing up at all. I have double-checked and the account number is certainly right. I've actually type this multiple times. can you look into what is going on here?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+925,Why wouldn't the ATM give me my money?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+926,My transfer is failing when I try to do it.,failed_transfer,failed_transfer,failed_transfer
+927,My card isn't here yet.,card_arrival,card_arrival,card_arrival
+928,When will I get my money? It's been too long.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,human_example
+929,Why is your exchange rate different on different days?,exchange_rate,exchange_rate,exchange_rate
+930,Can I have it by a certain date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+931,I noticed a different charge while I was taking my money out.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+932,How long will it take to deliver to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+933,I sent money to someone but they haven't gotten it yet,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+934,Why was I charged a fee for withdrawing money off my card?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+935,I'd like to know what the foreign exchange rate will be.,exchange_rate,exchange_rate,exchange_rate
+936,I sent some money and the account hasn't recived the transfer I made.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+937,Currently I can't get my card to work.,card_not_working,card_not_working,card_not_working
+938,There is payment showing that I didn't do.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+939,Is there a reason I was charged an extra fee for using the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+940,"I have been charged to much for the object I bought when abroad, the exchange rate seems to be wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+941,I bought an item at the wrong exchange rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+942,I need my card as quick as possible,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+943,How come I got charged extra for withdrawing cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+944,How long until the card arrives?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+945,"I just saw a charge for a cash withdrawal that I made! ATM withdrawals have always been free in the past, so why is there suddenly a charge? What is it going to cost me now?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+946,my card was frozen due to putting in the wrong pin too much.  how many tries do i have,declined_cash_withdrawal,card_not_working,card_not_working
+947,Can you tell me how long it takes for a new card to come?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+948,I have a payment that I didn't make.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+949,I've got charges on my account I did not authorize. Can I get this money back from the last couple of days that it's been coming out? I also need to freeze my card.,card_payment_not_recognised,failed_transfer,failed_transfer
+950,"Could I please cancel my transfer, I paid it into the wrong account. I need to pay it into the right account by tomorrow.",cancel_transfer,cancel_transfer,cancel_transfer
+951,You did not give me the correct exchange rate for an item that I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+952,I recently bought something in foreign currency and I am unsure of the exchange rate. Is this rate applied correctly?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+953,My app is displaying a payment I didn't make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+954,I'm still waiting for my new card.,card_arrival,card_arrival,card_arrival
+955,I am just waiting on the completion of the transaction.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+956,Is my card frozen?,card_not_working,card_not_working,card_not_working
+957,"I changed the currency, but why is it costing more?",card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+958,I can't find my card!  What should I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+959,There is a payment done with my card which i definitely did not do.Never seen that name before.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+960,The recipient can not locate funds.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+961,I noticed that the exchange rate applied to a recent purchase I made abroad was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+962,"I purchased something abroad, and the exchange rate that was applied was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+963,Why is my friend not getting a transaction arrival yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+964,How can I check on the delivery status of my card?,card_arrival,card_arrival,card_arrival
+965,I need help right now. I realize I sent my payment to the wrong account number after making a typo. Please cancel the transfer now since I can't do it from the app.,cancel_transfer,cancel_transfer,cancel_transfer
+966,I swear that there are 2 payments on the app that I didn't make.  Could my card me stolen?  Please advise what I should do.,card_payment_not_recognised,lost_or_stolen_card,lost_or_stolen_card
+967,I have a payment in my statement that is off,card_payment_not_recognised,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+968,My transfer failed to process correctly. Is there a reason this would happen?,failed_transfer,failed_transfer,human_example
+969,"I recently purchased something, and the exchange rate was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+970,"Hi, I am on vacation in Spain and someone stole my bag with my phone and wallet with cards and everything. Can you block it ASAP and then I want to order a new one also ASAP.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+971,There are a couple of payments with my card shown in the app that I really didn't make myself. Why is it happened?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+972,My withdrawal from the ATM was cancelled.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+973,I made a purchase but the exchange rate is wrong?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+974,I'm not able to withdraw money from the ATM but I'm not sure why.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+975,How long should it take for my new card to arrive in them mail? What should I do if I never receive it?,card_arrival,card_arrival,card_arrival
+976,I have tried using my card for the first time at the ATM of Notting Hill to withdrawal cash but it didn't work. Does this mean my card isn't working?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+977,My card hasn't arrived in the mail yet. I ordered it two weeks ago. What can I do?,card_arrival,card_arrival,card_arrival
+978,How can I track my card's delivery?,card_arrival,card_delivery_estimate,card_delivery_estimate
+979,It is extremely important that I cancel the transfer I made yesterday and put the money into a different account.  Is this possible?,cancel_transfer,cancel_transfer,cancel_transfer
+980,My exchange rate isn't correct.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+981,Why is there a payment I didn't do?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+982,I bought an item then noticed the exchange rate was wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+983,"I accidentally made a payment from the wrong account yesterday. It's my rent payment, and it's very large, so the account I paid from won't be able to cover the amount. It's really important that the payment be made from the right account?",cancel_transfer,cancel_transfer,cancel_transfer
+984,I was charged the wrong exchange rate on a purchase,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+985,My card is lost!  Please help me!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+986,Why can't I get cash out?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+987,I haven't gotten my new card.,card_arrival,card_arrival,card_arrival
+988,My transaction from earlier needs to be reversed.,cancel_transfer,cancel_transfer,cancel_transfer
+989,I was charged a fee for withdrawing cash.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+990,My card has gone missing.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+991,"I sent money to someone but they haven't gotten it, what's going on?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+992,The exchange rate is incorrect on an item I recently purchased in a foreign country.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+993,Can you provide information for freezing my card immediately?,lost_or_stolen_card,cancel_transfer,cancel_transfer
+994,Why is the exchange rate on my card wrong?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+995,"The day before yesterday, I performed a transfer within the country. It still has not completed. Can you check on that? The account number is definitely correct, as I've checked.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+996,What are the exchange rates?,exchange_rate,exchange_rate,exchange_rate
+997,My morning transaction needs to be canceled.,cancel_transfer,cancel_transfer,cancel_transfer
+998,"This morning, I tried to send money to my friends several times but each time the transfer fails.  Why does it keep failing?  The transfer gets rejected but I do not know what is causing it to be rejected.",failed_transfer,failed_transfer,failed_transfer
+999,Why didn't my friend's transaction arrive yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1000,I would like to cancel my previous transaction,cancel_transfer,cancel_transfer,cancel_transfer
+1001,Why is my ATM cash withdrawal not working?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1002,I don't have my card in 1 week.  Should I be worried?,card_arrival,card_arrival,card_arrival
+1003,What is the time for a transfer?,transfer_not_received_by_recipient,card_delivery_estimate,card_delivery_estimate
+1004,When will it get delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1005,"I didn't mean to do the transfer, is there any way to cancel it?",cancel_transfer,cancel_transfer,cancel_transfer
+1006,My cash transaction isn't showing on my account,transfer_not_received_by_recipient,failed_transfer,failed_transfer
+1007,I am worried that too much time has gone by for a transfer to be completed.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1008,How are exchange rates calculated at this bank?,exchange_rate,exchange_rate,exchange_rate
+1009,What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.,failed_transfer,failed_transfer,failed_transfer
+1010,A payment I didn't do shows in my app,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1011,The card that I have isn't working. This is the physical card.,card_not_working,card_not_working,card_not_working
+1012,Hi - I have made a transaction to my new landlord but unfortunately it shows on my end but not on the landlord's end. The numbers are correct. Can you confirm when that will go through?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1013,What to do if my physical card is not working?,card_not_working,card_not_working,card_not_working
+1014,Does the package with my card have tracking?,card_arrival,card_arrival,card_arrival
+1015,My card no longer works.,card_not_working,card_not_working,card_not_working
+1016,Why are my transfers not going through.  I have tried over 4 times to get it to work.  This is just a simple transfer.  Is something else causing this in the system?  Is it broken?,failed_transfer,failed_transfer,failed_transfer
+1017,why has a cash withdrawal charged me?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1018,Are you able to guide me to my card's location?,lost_or_stolen_card,card_arrival,card_arrival
+1019,My app shows a payment I didn't make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1020,Please cancel my last transaction.,cancel_transfer,cancel_transfer,cancel_transfer
+1021,"Hi, I made a transfer yesterday that I need to reverse.  I need to put the money in a different account.",cancel_transfer,cancel_transfer,cancel_transfer
+1022,The ATM didnt let me get cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1023,i need to expedite my card,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1024,"I performed a transfer within the country the day before yesterday, but it has not gone through? Can you check on that? The account number is definitely correct, as I've checked.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1025,"i accidentally entered in my retailers information, what should i do next",transfer_not_received_by_recipient,cancel_transfer,cancel_transfer
+1026,The ATM wouldn't allow me to withdraw money,declined_cash_withdrawal,declined_cash_withdrawal,human_example
+1027,Help Me!  I lost my card.  What should I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1028,I transferred some cash and it didn't arrive,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1029,My card stopped working after multiple transactions. Why?,card_not_working,card_not_working,card_not_working
+1030,wheres my money receipt,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1031,I believe you charged me too much to exchange my money,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1032,I tried to make a transfer and it failed.,failed_transfer,failed_transfer,failed_transfer
+1033,Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.,lost_or_stolen_card,lost_or_stolen_card,human_example
+1034,I am being charged the wrong amount on my card.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1035,When will the transaction be done?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1036,"I got a transfer fail message, but no explanation of why-- what happened?",failed_transfer,failed_transfer,failed_transfer
+1037,Why do I have a charge for an ATM withdrawal? I thought these were free?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1038,Why did my transfer fail?  What can I do?,failed_transfer,failed_transfer,failed_transfer
+1039,Need help to get my card to work.,card_not_working,card_not_working,card_not_working
+1040,I want to know your exchange rates.,exchange_rate,exchange_rate,exchange_rate
+1041,Why can't I withdraw cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1042,I didn't realize that there were any fees for withdrawing money from my account--this has never happened to me before.  What exactly are the fees?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1043,After looking at the app I noticed a couple of payments I know I did not make. Is it possible someone has accessed my card? What is actually going on?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1044,Was there a way for me to get tracking for that?,card_arrival,card_arrival,card_arrival
+1045,Why am I being charged extra when I withdrew money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1046,How long will it take to get to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1047,I want to reverse a transaction I did this morning,cancel_transfer,cancel_transfer,cancel_transfer
+1048,I saw I was charged extra for money I withdrew?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1049,when will my transfer arrive,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1050,I can't get my actual card to work,card_not_working,card_not_working,card_not_working
+1051,How long is delivery to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1052,Why did the bank reject my transfer?,failed_transfer,failed_transfer,failed_transfer
+1053,The currency exchange for my purchase in foreign currency is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1054,I need clarity on why my card is not working.,card_not_working,card_not_working,card_not_working
+1055,Someone took my card without permission,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1056,How do I report my card as lost or stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1057,Why can't I make a transfer?,failed_transfer,failed_transfer,failed_transfer
+1058,How do I deactivate a stolen card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1059,What do I do if the machine rejects my card?,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+1060,I have a confusing payment appear on my statement and I don't recognise it!,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1061,Can you tell me whats going on with my card it seems to be not working?,card_not_working,card_not_working,card_not_working
+1062,Why am I unable to withdrawal cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1063,I sent a payment to the wrong account number - can that transaction be reversed? I am worried about accidentally giving my money away.,cancel_transfer,cancel_transfer,cancel_transfer
+1064,Why was there a fee on my cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1065,"When exchanging, how much are the rates?",exchange_rate,exchange_rate,exchange_rate
+1066,Can I choose the day it's delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1067,I don't need to transfer anymore and I want to cancel it.,cancel_transfer,cancel_transfer,cancel_transfer
+1068,Why is the exchange rate different on my recent purchase?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1069,Why didn't I receive the correct exchange rate for an item that I purchased?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1070,I checked the app and there is a payment that I don't recognize.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1071,Do you charge for making a withdrawal? I took some money out of my account earlier and I was charged for this.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1072,"I haven't received my card yet, how long does it normally take?",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1073,"I have arranged a transfer, but no longer need to send it. How do I stop the transfer?",cancel_transfer,cancel_transfer,cancel_transfer
+1074,explain the interbank exchange rate,exchange_rate,exchange_rate,human_example
+1075,My cash withdrawal was declined.  Why?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1076,The ATM machines keep declining my card and I don't know why. I thought I had money in my account. Why is this happening?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1077,My card wont work at an ATM,declined_cash_withdrawal,card_not_working,card_not_working
+1078,What's the foreign exchange rate I will receive?,exchange_rate,exchange_rate,exchange_rate
+1079,I can't get the ATM to give me any cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1080,My card was stolen last night.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1081,The app isn't showing my transactions,transfer_not_received_by_recipient,failed_transfer,failed_transfer
+1082,Can I choose when my card is delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1083,Why did you charge a fee when I withdrew from an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1084,Why hasn't my transfer gone through,failed_transfer,failed_transfer,failed_transfer
+1085,Seems like the exchange rate for my payment last Saturday was wrong. I was charged extra.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,human_example
+1086,I am inquiring about why there was an extra fee charged when I used an ATM.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1087,I am having trouble withdrawing cash.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1088,Why doesn't the person I sent money to see that transfer yet?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1089,I have a strange transaction on my account which appears to pertain to a cash withdrawal I made outside Nandos in Leeds.  What is that for?  Is it fraud?,cash_withdrawal_charge,card_payment_not_recognised,card_payment_not_recognised
+1090,Is there a reason that my transfer failed?,failed_transfer,failed_transfer,failed_transfer
+1091,Why was my account assessed a fee for an ATM transaction?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1092,Where did the money transfer go?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1093,Is the fee with my cash withdrawal a mistake?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1094,Why do I get declined when I try to withdraw cash?,declined_cash_withdrawal,declined_cash_withdrawal,human_example
+1095,Please explain the exchange rates.,exchange_rate,exchange_rate,exchange_rate
+1096,How do I fix a broken card?,card_not_working,card_not_working,card_not_working
+1097,I inadvertently completed a transaction on a wrong account.,cancel_transfer,cancel_transfer,cancel_transfer
+1098,"I don't recognize this payment on my app, I am sure I didn't spend any money there.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1099,"I sent some money to somebody a couple of hours ago, and they still have yet to receive it.  They really need the money, how much longer are they going to have to wait?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1100,The app is showing a payment I never made.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1101,I am having an issue with an in country transfer I did a few days ago. It has yet to appear in my account. I have checked to be sure that all account information is correct multiple times. What is taking the transfer so long?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1102,The exchange rate applied is wrong for my international purchase.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1103,How much money can I withdraw before fees? I noticed a fee on my card but I didn't think I had hit the limit of how much I could withdraw in a month.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1104,I used foreign currency to buy something and I think the rate applied is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1105,I bought something and I take issue with the exchange rate applied.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1106,I don't understand why I was charged extra for withdrawing money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1107,How is an exchange rate calculated?,exchange_rate,exchange_rate,exchange_rate
+1108,I think my card is broke it's not working anymore,card_not_working,card_not_working,card_not_working
+1109,"I tried and tried, but I could not complete my transfer. Tell me what is wrong.",failed_transfer,failed_transfer,failed_transfer
+1110,"Why can't I transfer my money into someone else's account? I should be able to do so right? Why does it keep rejecting my transfer? There's no reason, all my info is correct and the money is there.",failed_transfer,failed_transfer,failed_transfer
+1111,Why was I unable to complete my transfer?,failed_transfer,failed_transfer,failed_transfer
+1112,How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1113,Why did you charge me extra when I withdrew cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1114,Why won't my card accept any transactions?,card_not_working,card_not_working,card_not_working
+1115,Please explain your exchange rate policy.,exchange_rate,exchange_rate,exchange_rate
+1116,Is there a reason a payment is showing complete on my side but the person who is receiving it has not gotten it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1117,"I got this stupid fee after taking cash out, why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1118,are you sending me my card?,card_delivery_estimate,card_arrival,card_arrival
+1119,How do i cancel a charge?,cancel_transfer,cancel_transfer,cancel_transfer
+1120,I tried to transfer money but it didn't go through,failed_transfer,failed_transfer,failed_transfer
+1121,What is the wait time for delivery to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1122,I made a transaction to the wrong account!,cancel_transfer,cancel_transfer,cancel_transfer
+1123,I see an unfamiliar payment on my statement.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1124,Does the exchange rate change each day for purchases? There is a different rate on my purchase.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+1125,Do you know what your exchange rates are?,exchange_rate,exchange_rate,exchange_rate
+1126,I ordered my card but it still isn't here,card_arrival,card_arrival,card_arrival
+1127,Do you know the rate of exchange?,exchange_rate,exchange_rate,exchange_rate
+1128,What should I do if I think my card was stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1129,I tried to get cash but it was declined!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1130,How come I got to pay to get my money from the ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1131,I ordered my card and it isn't here yet. I need it ASAP. When can I expect to get it?,card_delivery_estimate,card_arrival,card_arrival
+1132,My card stopped working. How do I check if there is a freeze on it?,card_not_working,card_not_working,card_not_working
+1133,My card hasn't arrived.,card_arrival,card_arrival,card_arrival
+1134,Someone stole my card!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1135,I wasn't able to use my card today when I went out for lunch. Wondering why that is?,card_not_working,card_not_working,card_not_working
+1136,"There are charges on my card from the past few day I am pretty sure I didnt make, can you please freeze it for me? How do I get my money returned since it wasnt me?",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1137,What foreign exchange rate will I get?,exchange_rate,exchange_rate,exchange_rate
+1138,2 weeks ago I ordered my new card.  It isn't here.  What should I do?,card_arrival,card_arrival,card_arrival
+1139,Can you track my card for me?,card_arrival,card_arrival,card_arrival
+1140,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that several times already.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1141,How long do I have  to wait for my transaction to be completed?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1142,When are cards shipped?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1143,There are some charges that I don't recognize.  It happened days ago.  Can I get these charges back?  Should I cancel my card?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1144,"Hello, a few days ago I transferred my rent check to my landlord, however, he is saying that it has not gone though. On my end everything looks fine and I double checked the account number. Is there anything else that could be holding up the check?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1145,"I bought something in another currency, but the exchange rate was incorrect.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1146,"Hi, I sent my landlord my rent money a few days ago and while everything seems good on my end he says that he never got the money. I double checked the account number and it's correct. Can you help me figure this out?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1147,I lost track of my card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1148,I sent money and the recipient has not received their money after two weeks.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1149,my statement contains an unknown payment,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1150,Has my card been lost in delivery?,card_arrival,lost_or_stolen_card,lost_or_stolen_card
+1151,What exchange rate is it?,exchange_rate,exchange_rate,exchange_rate
+1152,I made a mistake this morning when I did a transfer. How do I reverse it?,cancel_transfer,cancel_transfer,cancel_transfer
+1153,How do you calculate exchange rates?,exchange_rate,exchange_rate,exchange_rate
+1154,"extra fees on a cash withdrawal, not cool.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1155,how long does delivery take?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1156,Does this app have the same exchange rate as third parties?,exchange_rate,exchange_rate,exchange_rate
+1157,In the App I see a payment that is not mine.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1158,Where did my money go? I'm not able to withdraw it from my ATM.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1159,I've lost my card. What can I do about that?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1160,A fee shouldn't apply to me if my card was stolen.,lost_or_stolen_card,failed_transfer,failed_transfer
+1161,The exchange rate used on your app is really bad. I'm considering closing my account because of it.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+1162,How do I know when my new card is going to arrive?,card_arrival,card_arrival,card_arrival
+1163,Is there a specific date i can have it delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1164,What do I need to do to get my new card which I have requested 2 weeks ago?,card_arrival,card_arrival,card_arrival
+1165,I purchased an item and the exchange rate was wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1166,"I attempted a transfer, but it failed.",failed_transfer,failed_transfer,failed_transfer
+1167,Why didn't my transfer complete?,failed_transfer,failed_transfer,failed_transfer
+1168,I tried to get funds in hard cash but it was rejected!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1169,I think there has been a mistake on my exchange rate for this purchase.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,human_example
+1170,How long does it take to receive my card?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1171,I did not do this payment,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1172,My ATM withdrawal was declined.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1173,When will my new card be delivered?,card_arrival,card_delivery_estimate,card_delivery_estimate
+1174,I'm panicking!  I lost my card!  Help!,lost_or_stolen_card,lost_or_stolen_card,human_example
+1175,"I tried to get money out of an ATM in Notting Hill earlier, but it didn't work. Is my card actually working? It's the first time I tried using it",declined_cash_withdrawal,card_not_working,card_not_working
+1176,Still waiting for transfer to be completed.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1177,Can I have it delivered on a specific date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1178,Why on earth is the exchange rate so bad?   Can I get a rate closer to the actual interbank rate?,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+1179,How do you find the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+1180,How long does it take for something to be delivered to the U.S?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1181,The ATM cancelled a transaction on me when I was trying to get some cash out.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1182,I placed my order a week ago. Is it ok that my card isn't here yet?,card_delivery_estimate,card_arrival,card_arrival
+1183,There is a strange card payment I don't recognise.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1184,How long will I have to wait for my new card?,card_delivery_estimate,card_arrival,card_arrival
+1185,I goofed up and used the wrong account.  Please help.,cancel_transfer,cancel_transfer,cancel_transfer
+1186,I just initiated a transfer but I'd like to cancel it.,cancel_transfer,cancel_transfer,cancel_transfer
+1187,I could not get the ATM to work,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1188,I have tried 5 times at this point to complete a transfer that's simply standard. What appears to be the problem? Is your system messed up?,failed_transfer,failed_transfer,failed_transfer
+1189,I wasn't able to withdraw money at an ATM,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1190,Does the card you sent have a tracking number?,card_arrival,card_arrival,card_arrival
+1191,Is there a reason why a recipient might not see my money transaction,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1192,I still haven't gotten my new card.  When will it get here?,card_arrival,card_arrival,card_arrival
+1193,I need some help now please! There are some transactions on my account that I do not remember purchasing. Can they be reversed? Can you please cancel or freeze my card so I don't keep getting charged?!,card_payment_not_recognised,cancel_transfer,cancel_transfer
+1194,"|I moved out of my old house two weeks ago and cancelled my direct debit to my old landlord, this direct debit was working fine.  Now I've moved in to a new place and set up a transfer to a new landlord but it's not reached her yet, can you check it please?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1195,I can't use my card for anything,card_not_working,card_not_working,card_not_working
+1196,"To deliver to the US, how long will it take?",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1197,Why hasn't my in country transfer gone through yet? I confirmed the account info a couple days ago but the payment hasn't been posted yet.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1198,How do I know what the exchange rate will be when I make an exchange.,exchange_rate,exchange_rate,exchange_rate
+1199,My ATM withdrawal was cancelled,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1200,When should I expect to receive my card?,card_delivery_estimate,card_arrival,card_arrival
+1201,My card hasn't been working when I try to use it.,card_not_working,card_not_working,card_not_working
+1202,I just did a money transaction but its not showing they received it,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1203,I need my card delivered as soon as possible.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1204,Someone might have access to my card!  There are some strange payments showing up on my account.  What do I do?,card_payment_not_recognised,lost_or_stolen_card,lost_or_stolen_card
+1205,My card didn't work at the ATM in Notting Hill.  Is my card working?,declined_cash_withdrawal,card_not_working,card_not_working
+1206,I see a strange payment in my account.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1207,Why do I see extra charges for withdrawing my money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1208,What are the steps I need to take to cancel a transaction?,cancel_transfer,cancel_transfer,cancel_transfer
+1209,I used my card the other day to get cash from an ATM and was charged an extra fee. I don't understand why I am being charged a fee all of a sudden. I thought it was free to withdraw from an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1210,The ATM keeps declining my card! I tried two different ATMs already can you please check if everything is alright with my account??,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1211,"Hi, I am unable to use my card in ATM. I had tried my card in two ATMs but both ATMs declined it. Could you please check my account?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1212,A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.,cancel_transfer,cancel_transfer,cancel_transfer
+1213,What is this strange payment in my account?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1214,The exchange rate for my card payment doesn't seem right.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1215,Do you have info about the card on delivery?,card_arrival,card_delivery_estimate,card_delivery_estimate
+1216,I don't see the transaction I made to a friend on my account.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1217,When will my card be delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1218,"Please check my Card. As Withdrawal was working fine so far, but this morning suddenly got declined. Can you please check the problem?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1219,How quickly can you get me my card?,card_delivery_estimate,card_arrival,card_arrival
+1220,"In regards to my card payment, the exchange rate is incorrect.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1221,i entered my pin in wrong and got it frozen. how many tries do i have,declined_cash_withdrawal,card_not_working,card_not_working
+1222,I was unable to transfer money from my account.,failed_transfer,failed_transfer,failed_transfer
+1223,HOW LONG TO TAKE THE TIME TO SOLVE,card_not_working,card_delivery_estimate,card_delivery_estimate
+1224,The exchange rate looks wrong on a holiday purchase,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1225,"I think there may be something wrong with my card. I have never had issues with withdraws before, but this morning on the way to work it was suddenly declined.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1226,What is the status of my card's delivery?,card_arrival,card_delivery_estimate,card_delivery_estimate
+1227,How long do transfers take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1228,Why do I have a strange payment on my statement?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1229,Are there ATM fees?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1230,I looked at my statement and found a payment I and found a mistake.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1231,Why did I get charged for withdrawing cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1232,My card was declined at a restaurant today and I am not sure why.,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+1233,"I didn't want to make a transaction, I want to revert it",cancel_transfer,cancel_transfer,cancel_transfer
+1234,Why is my card being declined at the ATM? I have tried multiple ATMs and i keep running into the same problem. Could you verify that everything is okay with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1235,where is my new card?,card_arrival,card_arrival,card_arrival
+1236,atm refused to give me money,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1237,"The ATM would not give me cash,why?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1238,How come my card doesn't work anymore?,card_not_working,card_not_working,card_not_working
+1239,I need to report a stolen card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1240,I used the wrong account number!,cancel_transfer,cancel_transfer,cancel_transfer
+1241,There is a payment in the app I did not make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1242,I need to cancel a transaction immediately.,cancel_transfer,cancel_transfer,cancel_transfer
+1243,Why was there a fee when I pulled cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1244,"I tried to get money out of the Notting Hill ATM earlier, but wasn't able to. Is my card working okay? It's the first time I tried using it.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1245,"My transfer failed, why?",failed_transfer,failed_transfer,failed_transfer
+1246,Why am I not able to get cash from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1247,How long until my card will get here?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1248,"There are a couple payments with my card shown in the app that i really didn't make myself. What's happenning with this, does someone has access to my card?!",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1249,Please check my payment from last Saturday as I feel I have been overcharged on the exchange rate.  Thank you.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1250,Why am I unable to withdraw my money through this card?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1251,"Give me my card, I need it now!",card_delivery_estimate,card_arrival,card_arrival
+1252,When will my card be here?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1253,"I was told that withdrawing cash from the ATM is free, but I'm charged a fee. Why is this?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1254,How many days to deliver to a US customer?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1255,When I purchased a product in another country the currency exchange was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1256,"It seems I've suddenly been charged for my recent ATM cash withdrawal. What's up with that? I though withdrawals are free, you never charged me so far!",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1257,is the a reason why my transfer has failed?,failed_transfer,failed_transfer,failed_transfer
+1258,How long will it be  before the person I sent money to is able to see it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1259,"This morning I wanted to make a withdrawal before work, but my card was declined! Please double check it for me as this is the first time it was declined.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1260,"I've just made a money transfer to the wrong account, I need to stop the money from being moved as it may be going to someone I don't know.  Please can you help?",cancel_transfer,cancel_transfer,cancel_transfer
+1261,What do you use to figure out the exchange rate for the card?,exchange_rate,exchange_rate,exchange_rate
+1262,My money transaction hasn't arrived.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1263,How do you do currency exchanges?,exchange_rate,exchange_rate,exchange_rate
+1264,I was denied cash at an ATM,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1265,"I made a transaction, but I made it to an account I didn't mean to make it to.",cancel_transfer,cancel_transfer,cancel_transfer
+1266,Why can't I get cash from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1267,Why am I being charged to make cash withdrawals? I thought they were supposed to be free!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1268,"My card couldn't complete a transfer, why?",failed_transfer,failed_transfer,failed_transfer
+1269,I need to know where this charge is coming from?,card_payment_not_recognised,failed_transfer,failed_transfer
+1270,Why can't I take cash out of the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1271,What do I do if my card gets broken?,card_not_working,card_not_working,card_not_working
+1272,I want to revert a transaction I did this morning,cancel_transfer,cancel_transfer,cancel_transfer
+1273,Why won't cash come out of the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1274,I made a transfer to my friend earlier and she hasn't received it yet.  What's the hold up?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1275,Why can't the person I sent the money transfer to see it?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1276,Is there any way to know how the transaction got on my account?,card_payment_not_recognised,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1277,"I made a mistake of transferring, can I cancel my previous transfer?",cancel_transfer,cancel_transfer,cancel_transfer
+1278,My card won't work at all for anything.,card_not_working,card_not_working,card_not_working
+1279,Could I chose the date to have it delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1280,I recently made a transfer that I would like to cancel,cancel_transfer,cancel_transfer,cancel_transfer
+1281,What caused my transfer to fail?,failed_transfer,failed_transfer,failed_transfer
+1282,I got cash and was charged a fee that shouldn't be there!,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1283,I saw a payment come out of my account for a merchant I don't remember.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1284,How can I periodically check the delivery of the card you sent?,card_arrival,card_delivery_estimate,card_delivery_estimate
+1285,My transfer didn't work! Help!,failed_transfer,failed_transfer,failed_transfer
+1286,Why was I charged a fee when I withdrew money?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1287,How can I cancel a transfer I made,cancel_transfer,cancel_transfer,cancel_transfer
+1288,Your foreign exchange rate is wrong.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+1289,Send me my card now! ASAP,card_delivery_estimate,card_arrival,card_arrival
+1290,I didn't make a payment that shows in my app.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1291,Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.,declined_cash_withdrawal,card_not_working,card_not_working
+1292,I did a transaction to a wrong account!,cancel_transfer,cancel_transfer,cancel_transfer
+1293,How do the foreign exchange rates work?,exchange_rate,exchange_rate,exchange_rate
+1294,Is it possible for me to track the card is was mailed to me?,card_arrival,card_arrival,card_arrival
+1295,I just realised I made the wrong payment yesterday. Can you please change it to the right account? It's my rent payment and really really needs to be in the right account by tomorrow,cancel_transfer,cancel_transfer,cancel_transfer
+1296,My transaction is on the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer
+1297,I was declined when I tried to take out cash!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1298,My card is missing.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1299,Can you tell me why I haven't received my new card yet?,card_arrival,card_arrival,card_arrival
+1300,I tried to make a transfer but it failed. will you tell me why?,failed_transfer,failed_transfer,failed_transfer
+1301,My ATM card isn't working for a withdrawl,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1302,Please help revert my transaction from this morning.,cancel_transfer,cancel_transfer,cancel_transfer
+1303,I bought an item and the exchange rate was wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1304,How can I the person see my money transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1305,"I have not received my card and it's been a week, what do I do?",card_arrival,card_arrival,card_arrival
+1306,I entered a typo when I was transferring money and now I've sent it to an incorrect account.  This is so bad!  I need it cancelled now.,cancel_transfer,cancel_transfer,cancel_transfer
+1307,Can you tell me if I can track the card you sent me?,card_arrival,card_arrival,card_arrival
+1308,Why did I get declined when trying to get cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1309,"I just pulled money out of the ATM and was charged a fee, WHy?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1310,Your exchange rate was off.  I was charged extra on my payment that I made last Saturday.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1311,Is there any way to cancel a recent transfer?  I did not mean to make it and need to make sure it does not go through.,cancel_transfer,cancel_transfer,cancel_transfer
+1312,My transfer didn't work how come?,failed_transfer,failed_transfer,human_example
+1313,The exchange rate on my payment doesn't look right,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1314,"Errors keep showing up every time I try to make this transfer and I am on a time crunch,  could you please help.",failed_transfer,failed_transfer,failed_transfer
+1315,Why was I not able to get cash from the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1316,I was using a foreign currecy to make a payment and the applied the wrong rate.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1317,I need help with understanding why my card is not working.,card_not_working,card_not_working,card_not_working
+1318,"Hi, I am currently in the process of buying a flat and I am waiting for the mortgage to go through but it keeps showing up as an error.  Do you know what could be causing this and can you help me get the money over.",failed_transfer,failed_transfer,failed_transfer
+1319,Why has my new card still not come?,card_arrival,card_arrival,card_arrival
+1320,Why am I charged a fee for withdrawing cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1321,"Hi , I just came to know I made the wrong transaction  yesterday. Would  you please make it correct?I need it by tomorrow.",cancel_transfer,cancel_transfer,cancel_transfer
+1322,"Is there a fee when I get cash from an ATM? Is there a limit I can take out? If there is a fee, what is it?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1323,Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1324,What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1325,I need to change a transfer.,cancel_transfer,cancel_transfer,cancel_transfer
+1326,How long will it take for me to get my card?,card_arrival,card_delivery_estimate,card_delivery_estimate
+1327,Why was the exchange rate so wrong when I bought something!,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1328,When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?,card_not_working,card_not_working,card_not_working
+1329,How long is the delivery time to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+1330,I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer now. There isn't an option from the app.,cancel_transfer,cancel_transfer,cancel_transfer
+1331,What is the extra fee I was charged when using an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1332,What could possibly be the cause of my failed transfer?,failed_transfer,failed_transfer,failed_transfer
+1333,Can you tell me what the problem with my card is? It was declined at a restaurant today.,card_not_working,card_not_working,card_not_working
+1334,the exchange rate is wrong from something I got in another country,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1335,My card seems to not be working at all.,card_not_working,card_not_working,card_not_working
+1336,Who do I call to cancel a transfer?,cancel_transfer,cancel_transfer,cancel_transfer
+1337,How do I find out how or where this transaction on my account came from?,card_payment_not_recognised,failed_transfer,failed_transfer
+1338,How does the exchange rate work on this app?,exchange_rate,exchange_rate,exchange_rate
+1339,Is there a charge for cash withdrawals? I always thought it was free.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1340,"My card has been declined by two separate ATM, and I'm worried something is wrong with my account. Would you please see if my account is okay?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1341,What exchange rate will I receive?,exchange_rate,exchange_rate,exchange_rate
+1342,The App shows a fraudulent payment made on my account.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1343,How long does it take for money to transfer?  I sent some to a friend and it hasn't gone through yet.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1344,"I made a transfer for my rent payment about 2 days ago, but my landlord hasn't received it yet. It shows as done on my  side, and I've double check all account numbers and they are correct. Can you verify that the transaction was actually made?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1345,I've never been to that store.  That's a fraudulent charge.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1346,Where is the tracking number for the card?,card_arrival,card_arrival,card_arrival
+1347,Since when do you charge to make a withdrawal? I've always done it for free. So how much is it now?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1348,I think my wallet fell out on the Tube today! I realized as soon as I got to my desk. How do I cut off the card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1349,I see a payment on my statement for  a place I didn't make a purchase at.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1350,I entered the correct pin but I still couldnt get funds.,declined_cash_withdrawal,card_not_working,card_not_working
+1351,Every ATM I visit is rejecting my card and I don't know why. There should be money on it. Can you check it to see if something is wrong or if I'm doing something wrong?,declined_cash_withdrawal,card_not_working,card_not_working
+1352,I haven't been able to complete any transactions on my card today. Do you know what's wrong?,card_not_working,card_not_working,human_example
+1353,Exchange rate for my card payment is wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1354,Why was my withdrawal declined,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1355,What do I do now that I can't use this card?,card_not_working,card_not_working,card_not_working
+1356,My card was declined at a restaurant today and I don't know what the problem is.,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+1357,My new card isn't here and it was issued a week ago.,card_arrival,card_arrival,card_arrival
+1358,What is your opinion on the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+1359,I wasn't charged the correct exchange rate for an item I purchased.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+1360,Please help.  There is a payment in the app that isn't mine.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1361,Why is my transaction taking so long to complete?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1362,What factors effect the exchange rate?,exchange_rate,exchange_rate,exchange_rate
+1363,There's a payment in my history I don't recognize,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1364,I have tried sending a standard transfer five times and it hasn't gone through. What is the problem?,failed_transfer,failed_transfer,failed_transfer
+1365,Why hasn't my card arrived yet?,card_arrival,card_arrival,card_arrival
+1366,there is a charge i dont recognize,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+1367,"I just transferred my friend money, but she hasn't received it yet, and it's been a few hours. Can you tell me when to expect it to go through?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+1368,Why did I get a fee for getting cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1369,i withdraw cash from the ATM and was charged a fee,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+1370,What factors determine your exchange rate?,exchange_rate,exchange_rate,human_example
+1371,I think that the card is stolen.  What are my next steps?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1372,My card was stolen. What do I need to do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+1373,"Please double check my card - withdrawal was working fine so far, but this morning on the way to work it suddenly got declined!",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+1374,"Hi, I am disappointed to see such a bad exchange rate and hope you can assist me. Would you be able to confirm the official interbank exchange rate for me?",card_payment_wrong_exchange_rate,exchange_rate,exchange_rate
+1375,I just sent money but the person I sent it to doesn't see it. What happened?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient

@@ -1,0 +1,19 @@
+{
+  "note": "Thirteen first replies used a name that was not one of the twelve intents. Those rows were sent back to the same model with the instruction to answer with an exact name. The stored label is the second reply.",
+  "row_indexes": [134, 220, 435, 490, 535, 539, 552, 655, 659, 700, 939, 1089, 1091],
+  "first_replies": {
+    "134": "card_withdrawal_charge: the customer is asking about a fee for withdrawing cash",
+    "220": "card_withdrawal_charge_question",
+    "435": "card_withdrawal_charge_error: the customer is asking about a fee for withdrawing cash and suspecting incorrect charges",
+    "490": "card_withdrawal_charge",
+    "535": "card_withdrawal_charge: the customer is asking about fees specifically for using an ATM",
+    "539": "card_withdrawal_foreign_transfer_instructions",
+    "552": "card_withdrawal_blocked_or_declined",
+    "655": "card_withdrawal_charge: the customer is asking about a fee for withdrawing money from an ATM and is confused about the",
+    "659": "card_withdrawal_charge_error",
+    "700": "card_withdrawal_charge: the customer is asking about a fee for withdrawing cash",
+    "939": "card_withdrawal_charge: the customer is asking about a fee for using an ATM",
+    "1089": "card_withdrawal_fraud: the customer is suspicious about a cash withdrawal transaction and is asking if it is fraudulent",
+    "1091": "card_withdrawal_charge: the customer is asking about a fee for an ATM transaction"
+  }
+}

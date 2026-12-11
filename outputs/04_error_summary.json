@@ -1,0 +1,644 @@
+{
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.9416666666666667,
+      "macro_f1": 0.9420311550172845,
+      "n_errors": 28,
+      "per_class_f1": {
+        "cancel_transfer": 0.9743589743589743,
+        "card_arrival": 0.8395061728395061,
+        "card_delivery_estimate": 0.926829268292683,
+        "card_not_working": 0.9382716049382716,
+        "card_payment_not_recognised": 0.9629629629629629,
+        "card_payment_wrong_exchange_rate": 0.975,
+        "cash_withdrawal_charge": 0.975,
+        "declined_cash_withdrawal": 0.961038961038961,
+        "exchange_rate": 0.9620253164556962,
+        "failed_transfer": 0.925,
+        "lost_or_stolen_card": 0.9487179487179487,
+        "transfer_not_received_by_recipient": 0.9156626506024096
+      },
+      "confusions": [
+        {
+          "true": "card_arrival",
+          "predicted": "card_delivery_estimate",
+          "count": 3,
+          "examples": [
+            "When will I get my card?",
+            "How long does a card delivery take?"
+          ]
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "card_arrival",
+          "count": 2,
+          "examples": [
+            "my card was not in the mail again can you advise?",
+            "I am waiting for my card to arrive."
+          ]
+        },
+        {
+          "true": "card_not_working",
+          "predicted": "card_arrival",
+          "count": 2,
+          "examples": [
+            "I've tried my card a bunch of times and it never worked.",
+            "Nothing goes through on my card."
+          ]
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "card_arrival",
+          "count": 2,
+          "examples": [
+            "My card was taken from me",
+            "I cannot find my credit card."
+          ]
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "predicted": "failed_transfer",
+          "count": 2,
+          "examples": [
+            "transaction failed?",
+            "I need to find out why my transfer didn't get there."
+          ]
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 2,
+          "examples": [
+            "What is stopping my money from transferring?",
+            "Says my transfer can't be completed?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "card_not_working",
+          "count": 1,
+          "examples": [
+            "How do I locate my card?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1,
+          "examples": [
+            "I ordered a card but it has not arrived. Help please!"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "lost_or_stolen_card",
+          "count": 1
+        },
+        {
+          "true": "exchange_rate",
+          "predicted": "card_delivery_estimate",
+          "count": 1
+        },
+        {
+          "true": "exchange_rate",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "card_payment_wrong_exchange_rate",
+          "predicted": "cash_withdrawal_charge",
+          "count": 1
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "card_payment_not_recognised",
+          "count": 1
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "failed_transfer",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "card_arrival",
+          "count": 1
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "cash_withdrawal_charge",
+          "predicted": "card_payment_not_recognised",
+          "count": 1
+        }
+      ]
+    },
+    "linear_svm": {
+      "accuracy": 0.9375,
+      "macro_f1": 0.937748186948686,
+      "n_errors": 30,
+      "per_class_f1": {
+        "cancel_transfer": 0.9743589743589743,
+        "card_arrival": 0.8461538461538461,
+        "card_delivery_estimate": 0.8888888888888888,
+        "card_not_working": 0.9382716049382716,
+        "card_payment_not_recognised": 0.9620253164556962,
+        "card_payment_wrong_exchange_rate": 0.9512195121951219,
+        "cash_withdrawal_charge": 0.975,
+        "declined_cash_withdrawal": 0.9743589743589743,
+        "exchange_rate": 0.9743589743589743,
+        "failed_transfer": 0.9135802469135802,
+        "lost_or_stolen_card": 0.95,
+        "transfer_not_received_by_recipient": 0.9047619047619048
+      },
+      "confusions": [
+        {
+          "true": "card_arrival",
+          "predicted": "card_delivery_estimate",
+          "count": 3,
+          "examples": [
+            "When will I get my card?",
+            "How long does a card delivery take?"
+          ]
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "card_arrival",
+          "count": 3,
+          "examples": [
+            "my card was not in the mail again can you advise?",
+            "How long will it take for the card to arrive?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 2,
+          "examples": [
+            "I ordered a card but it has not arrived. Help please!",
+            "My card has not arrived yet."
+          ]
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "predicted": "failed_transfer",
+          "count": 2,
+          "examples": [
+            "transaction failed?",
+            "I need to find out why my transfer didn't get there."
+          ]
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 2,
+          "examples": [
+            "What is stopping my money from transferring?",
+            "Says my transfer can't be completed?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "card_not_working",
+          "count": 1,
+          "examples": [
+            "How do I locate my card?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "lost_or_stolen_card",
+          "count": 1,
+          "examples": [
+            "I'm starting to think my card is lost because it still hasn't arrived, can you help?"
+          ]
+        },
+        {
+          "true": "exchange_rate",
+          "predicted": "card_delivery_estimate",
+          "count": 1,
+          "examples": [
+            "Is it a good time to exchange?"
+          ]
+        },
+        {
+          "true": "exchange_rate",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "card_payment_wrong_exchange_rate",
+          "predicted": "cash_withdrawal_charge",
+          "count": 1
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "lost_or_stolen_card",
+          "count": 1
+        },
+        {
+          "true": "card_not_working",
+          "predicted": "failed_transfer",
+          "count": 1
+        },
+        {
+          "true": "card_not_working",
+          "predicted": "card_arrival",
+          "count": 1
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "card_arrival",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "failed_transfer",
+          "count": 1
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "card_delivery_estimate",
+          "count": 1
+        },
+        {
+          "true": "cash_withdrawal_charge",
+          "predicted": "card_payment_not_recognised",
+          "count": 1
+        }
+      ]
+    },
+    "perceptron": {
+      "accuracy": 0.9145833333333333,
+      "macro_f1": 0.9139596050862487,
+      "n_errors": 41,
+      "per_class_f1": {
+        "cancel_transfer": 0.9382716049382716,
+        "card_arrival": 0.7945205479452054,
+        "card_delivery_estimate": 0.85,
+        "card_not_working": 0.9156626506024096,
+        "card_payment_not_recognised": 0.935064935064935,
+        "card_payment_wrong_exchange_rate": 0.9411764705882353,
+        "cash_withdrawal_charge": 0.9620253164556962,
+        "declined_cash_withdrawal": 0.961038961038961,
+        "exchange_rate": 0.9512195121951219,
+        "failed_transfer": 0.9113924050632911,
+        "lost_or_stolen_card": 0.95,
+        "transfer_not_received_by_recipient": 0.8571428571428571
+      },
+      "confusions": [
+        {
+          "true": "card_arrival",
+          "predicted": "card_delivery_estimate",
+          "count": 4,
+          "examples": [
+            "When will I get my card?",
+            "i have not received my card"
+          ]
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "card_arrival",
+          "count": 4,
+          "examples": [
+            "How long will it take to get to me?",
+            "How long will it take to arrive?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 3,
+          "examples": [
+            "I ordered a card but it has not arrived. Help please!",
+            "My card has not arrived yet."
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "lost_or_stolen_card",
+          "count": 2,
+          "examples": [
+            "I did not get my card yet, is it lost?",
+            "I'm starting to think my card is lost because it still hasn't arrived, can you help?"
+          ]
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "predicted": "failed_transfer",
+          "count": 2,
+          "examples": [
+            "transaction failed?",
+            "I need to find out why my transfer didn't get there."
+          ]
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "cancel_transfer",
+          "count": 2,
+          "examples": [
+            "An unauthorized payment is in my app",
+            "What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!"
+          ]
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 2,
+          "examples": [
+            "I could not get my transfer to happen correctly and was wondering why?",
+            "Says my transfer can't be completed?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "card_not_working",
+          "count": 1,
+          "examples": [
+            "How do I locate my card?"
+          ]
+        },
+        {
+          "true": "card_arrival",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "exchange_rate",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "card_delivery_estimate",
+          "predicted": "exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "card_not_working",
+          "predicted": "failed_transfer",
+          "count": 1
+        },
+        {
+          "true": "card_not_working",
+          "predicted": "card_delivery_estimate",
+          "count": 1
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "lost_or_stolen_card",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "cancel_transfer",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "predicted": "exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "predicted": "cancel_transfer",
+          "count": 1
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "card_delivery_estimate",
+          "count": 1
+        },
+        {
+          "true": "card_payment_not_recognised",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "cash_withdrawal_charge",
+          "count": 1
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "predicted": "transfer_not_received_by_recipient",
+          "count": 1
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "card_not_working",
+          "count": 1
+        },
+        {
+          "true": "failed_transfer",
+          "predicted": "exchange_rate",
+          "count": 1
+        },
+        {
+          "true": "cash_withdrawal_charge",
+          "predicted": "card_payment_not_recognised",
+          "count": 1
+        },
+        {
+          "true": "cash_withdrawal_charge",
+          "predicted": "card_payment_wrong_exchange_rate",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "confusions_shared_by_all_models": [
+    {
+      "true": "card_arrival",
+      "predicted": "card_delivery_estimate",
+      "counts": {
+        "logistic_regression": 3,
+        "linear_svm": 3,
+        "perceptron": 4
+      },
+      "total": 10
+    },
+    {
+      "true": "card_delivery_estimate",
+      "predicted": "card_arrival",
+      "counts": {
+        "logistic_regression": 2,
+        "linear_svm": 3,
+        "perceptron": 4
+      },
+      "total": 9
+    },
+    {
+      "true": "transfer_not_received_by_recipient",
+      "predicted": "failed_transfer",
+      "counts": {
+        "logistic_regression": 2,
+        "linear_svm": 2,
+        "perceptron": 2
+      },
+      "total": 6
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "transfer_not_received_by_recipient",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 2,
+        "perceptron": 3
+      },
+      "total": 6
+    },
+    {
+      "true": "failed_transfer",
+      "predicted": "transfer_not_received_by_recipient",
+      "counts": {
+        "logistic_regression": 2,
+        "linear_svm": 2,
+        "perceptron": 2
+      },
+      "total": 6
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "lost_or_stolen_card",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 2
+      },
+      "total": 4
+    },
+    {
+      "true": "declined_cash_withdrawal",
+      "predicted": "card_not_working",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    },
+    {
+      "true": "exchange_rate",
+      "predicted": "card_payment_wrong_exchange_rate",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    },
+    {
+      "true": "lost_or_stolen_card",
+      "predicted": "transfer_not_received_by_recipient",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    },
+    {
+      "true": "cancel_transfer",
+      "predicted": "transfer_not_received_by_recipient",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "card_not_working",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    },
+    {
+      "true": "cash_withdrawal_charge",
+      "predicted": "card_payment_not_recognised",
+      "counts": {
+        "logistic_regression": 1,
+        "linear_svm": 1,
+        "perceptron": 1
+      },
+      "total": 3
+    }
+  ]
+}

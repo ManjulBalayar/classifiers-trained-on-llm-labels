@@ -1,0 +1,89 @@
+{
+  "zero_shot": [
+    {
+      "row_index": 204,
+      "text": "The past few times I've been to the ATM, I was charged a withdrawal fee. Have your policies changed regarding fees?",
+      "first_reply": "card_withdrawal_charge_policy_changes",
+      "repair_reply": "cash_withdrawal_charge",
+      "repair_label": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 247,
+      "text": "Why was my transaction declined?",
+      "first_reply": "card_payment_declined: the customer wants to know why a card payment was declined",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 348,
+      "text": "Explain the extra ATM fees.",
+      "first_reply": "card_withdrawal_charge",
+      "repair_reply": "cash_withdrawal_charge",
+      "repair_label": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 626,
+      "text": "Why can't I take money from my account?",
+      "first_reply": "card_withdrawal_blocked: the customer is asking why they cannot withdraw money from their account",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 765,
+      "text": "The ATM won't let me take out cash",
+      "first_reply": "card_withdrawal_rejected",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 858,
+      "text": "Today I was out eating and my card was declined. Why's that?",
+      "first_reply": "card_payment_declined",
+      "repair_reply": "card_not_working",
+      "repair_label": "card_not_working"
+    },
+    {
+      "row_index": 899,
+      "text": "Could you explain your rules for ATM fees?",
+      "first_reply": "card_withdrawal_charge",
+      "repair_reply": "cash_withdrawal_charge",
+      "repair_label": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 1062,
+      "text": "Why am I unable to withdrawal cash?",
+      "first_reply": "card_withdrawal_not_allowed: the customer is asking why they are unable to withdraw cash",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 1229,
+      "text": "Are there ATM fees?",
+      "first_reply": "card_withdrawal_charge",
+      "repair_reply": "cash_withdrawal_charge",
+      "repair_label": "cash_withdrawal_charge"
+    },
+    {
+      "row_index": 1232,
+      "text": "My card was declined at a restaurant today and I am not sure why.",
+      "first_reply": "card_payment_declined",
+      "repair_reply": "card_payment_not_recognised",
+      "repair_label": "card_payment_not_recognised"
+    },
+    {
+      "row_index": 1259,
+      "text": "This morning I wanted to make a withdrawal before work, but my card was declined! Please double check it for me as this is the first time it was declined.",
+      "first_reply": "card_payment_declined: the customer is asking about a declined card payment, specifically a cash withdrawal",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    },
+    {
+      "row_index": 1315,
+      "text": "Why was I not able to get cash from the ATM?",
+      "first_reply": "card_withdrawal_not_allowed",
+      "repair_reply": "declined_cash_withdrawal",
+      "repair_label": "declined_cash_withdrawal"
+    }
+  ],
+  "few_shot": []
+}

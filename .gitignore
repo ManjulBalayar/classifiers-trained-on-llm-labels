@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.log
+*.out
+missfont.log
+
+# Reports, slides, and the class template stay on this machine
+*.tex
+*.pdf
+*.pptx
+
+# Incomplete local few-shot run and scratch backups
+data/labels/train_llm_fewshot.csv
+.zs_backup/

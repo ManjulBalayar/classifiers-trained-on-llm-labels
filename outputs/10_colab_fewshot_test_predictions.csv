@@ -1,0 +1,481 @@
+text,human_label,logistic_regression,linear_svm,perceptron
+How do I locate my card?,card_arrival,card_arrival,card_arrival,card_arrival
+"I still have not received my new card, I ordered over a week ago.",card_arrival,card_arrival,card_arrival,card_arrival
+I ordered a card but it has not arrived. Help please!,card_arrival,transfer_not_received_by_recipient,transfer_not_received_by_recipient,card_arrival
+Is there a way to know when my card will arrive?,card_arrival,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+My card has not arrived yet.,card_arrival,card_arrival,card_arrival,card_arrival
+When will I get my card?,card_arrival,card_arrival,card_arrival,card_arrival
+Do you know if there is a tracking number for the new card you sent me?,card_arrival,card_arrival,card_arrival,card_arrival
+i have not received my card,card_arrival,card_arrival,card_arrival,card_arrival
+still waiting on that card,card_arrival,card_arrival,card_arrival,card_arrival
+Is it normal to have to wait over a week for my new card?,card_arrival,card_arrival,card_arrival,card_arrival
+How do I track my card?,card_arrival,card_arrival,card_arrival,card_arrival
+How long does a card delivery take?,card_arrival,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I still don't have my card after 2 weeks.  What should I do?,card_arrival,card_arrival,card_arrival,card_arrival
+still waiting on my new card,card_arrival,card_arrival,card_arrival,card_arrival
+I am still waiting for my card after 1 week.  Is this ok?,card_arrival,card_arrival,card_arrival,card_arrival
+"I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",card_arrival,card_delivery_estimate,card_delivery_estimate,transfer_not_received_by_recipient
+I've been waiting longer than expected for my card.,card_arrival,card_delivery_estimate,card_delivery_estimate,transfer_not_received_by_recipient
+Why hasn't my card been delivered?,card_arrival,card_arrival,card_arrival,card_arrival
+Where is my new card? I have been waiting a week!,card_arrival,card_arrival,card_arrival,card_arrival
+My card still hasn't arrived after 2 weeks. Is it lost?,card_arrival,card_arrival,card_arrival,card_arrival
+"I did not get my card yet, is it lost?",card_arrival,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Status of the card I ordered.,card_arrival,card_arrival,card_arrival,card_arrival
+How long should my new card take to arrive?,card_arrival,card_delivery_estimate,card_arrival,card_arrival
+I ordered my card 2 weeks ago and it still isn't here? What do I do?,card_arrival,card_arrival,card_arrival,card_arrival
+"My card has not arrived yet, where is it?",card_arrival,card_arrival,card_arrival,card_arrival
+What is the tracking number for my card that was mailed?,card_arrival,card_arrival,card_arrival,card_arrival
+I think something went wrong with my card delivery as I haven't received it yet.,card_arrival,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+"I'm still waiting for delivery of my new card, why is it taking so long?",card_arrival,card_arrival,card_arrival,transfer_not_received_by_recipient
+"I ordered a card a week ago, and it's still not here. What do I do?",card_arrival,card_arrival,card_arrival,card_arrival
+i want to track the card you sent,card_arrival,card_arrival,card_arrival,card_arrival
+My card hasn't arrived yet.,card_arrival,card_arrival,card_arrival,card_arrival
+I was expecting my new card and am wondering why I haven't received it yet?,card_arrival,card_arrival,card_arrival,card_arrival
+How do I know when my card will arrive?,card_arrival,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I'm still waiting on my card to be delivered.,card_arrival,card_arrival,card_arrival,card_arrival
+Does the card you sent have a way to track to it?,card_arrival,card_arrival,card_arrival,card_arrival
+I ordered a card and I still haven't received it. It's been two weeks. What can I do?,card_arrival,card_arrival,card_arrival,card_arrival
+"I'm starting to think my card is lost because it still hasn't arrived, can you help?",card_arrival,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Is there tracking info available?,card_arrival,card_arrival,card_arrival,card_arrival
+What is the tracking number for the card you sent?,card_arrival,card_arrival,card_arrival,card_arrival
+Where is the tracking number for the card you sent me?,card_arrival,card_arrival,card_arrival,card_arrival
+I need to know your exchange rates.,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What exchange rates do you offer?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How did you come up with your exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Where do you guys acquire your exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How do I find the exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What are your international exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How often do your exchange rates change,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Please advise what is the exchange rate,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How are exchange rates calculated?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+what are exchange rates based on,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+what are exchange rates,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What are the most current exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Can you explain your exchange rate policy to me?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Is it a good time to exchange?,exchange_rate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+What is the exchange rate like on this app?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Do you have a list of exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Can you tell me where you get your exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Will I get a curreng foreign exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What currencies is an exchange rate calculated in?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Where do you get your exchange rates from?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What is the base of the exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What exchange rate do you use?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+The exchange rates are?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What do you base your exchange rates on?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What foreign exchange rate will you use?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How much will I get with the exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+The exchange rate would be?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What is the exchange rate like?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How do your exchange rates work?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+what is the exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Where did your guys exchange rates come from?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+How are you determining your exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+I'm trying to figure out the current exchange rate.,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+From where are you getting your exchange rates?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+Can you tell me the foreign exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+why do your exchange rates change,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What kind of foreign exchange rate will I get when I exchange my money?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What is my foreign exchange rate?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+when does the rate get determined,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+What is the current exchange rate for me?,exchange_rate,exchange_rate,exchange_rate,exchange_rate
+I purchased something in a foreign currency but the rate applied is wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I made a currency exchange and think I was charged more than I should of been.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+the card payment exchange rate is wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The exchange rate was wrong when I bought something outside the country.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The exchange rate on my purchase is wrong.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+This rate is too low. Are you sure your using the right exchange rate.,card_payment_wrong_exchange_rate,exchange_rate,exchange_rate,exchange_rate
+"I bought something, but the exchange rate looks wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The rate applied to my foreign purchase was incorrect,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I bought something in a foreign currency but the rate applied is wrong!,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+My exchange went wrong. I swapped Russian Ruble for UK pounds and was charged too much.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+You did not apply the correct exchange rate for an item that I bought.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The rate of exchange for my card payment is incorrect,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The rate for a currency exchange was wrong when I bought something.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Why is the exchange rate wrong when I purchase something abroad?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I bought an item and noticed the exchange rate was not correct.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I bought something overseas and the wrong exchange rate is on my statement.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The exchange rate for my transaction last Saturday seems to have been wrong I got charged extra.  Please fix.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Why is your exchange rate for my card payment wrong,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Why am I being charged more ?,card_payment_wrong_exchange_rate,cash_withdrawal_charge,cash_withdrawal_charge,card_payment_wrong_exchange_rate
+I purchased an item and the exchange rate I was given was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I don't think my card payment exchange rate is correct.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+"When I made a purchase last Saturday, I was charged extra. Did I receive the right exchange rate?",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+They charged me wrong for a currency exchange on a purchase.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I believe my card payment exchange rate is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+"Hi, I have been overcharged for my payment last Saturday. I guess exchange rate was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The exchange rate seems off on this transaction,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+"The exchange rate given to me wasn't correct, after i purchased an item",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+"Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",card_payment_wrong_exchange_rate,exchange_rate,exchange_rate,exchange_rate
+I'm pretty sure something went wrong with my exchange. I changed Russian Ruble to UK pounds and was charged way too much!,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I wasn't applied the correct exchange rate for an item I bought,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+the conversion value for my card payments is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_arrival
+The wrong exchange rate was used when I bought something with a foriegn currency.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I paid for something in foreign currency but noticed the exchange rate is incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The incorrect rate was used in my foreign purchase,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Why was the exchange rate incorrect for an item I recently bought?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Why is my exchange rate wrong for an item I bought?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+How can I check the exchange rate applied to my transaction?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+Your exchange rate is totally wrong for my card payment,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I go the wrong exchange rate applied to my purchase in a foreign country.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+I need my card now!,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+my card was not in the mail again can you advise?,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+i need my card quick,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+How long will it take to get to me?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I'm just wondering when my card will get here.,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+Can you get me my card fast?,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+How long will it take to deliver something to US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+"I live in the US, how long will it take for delivery?",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+When can I expect my card to be delivered to the US?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I need my card quickly,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+Does delivery to the US take long?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+How long will it take to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+Can I have my card delivered on a specific day?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+What is the difference between standard and express delivery?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+Can it be delivered by a specific date?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+May I choose when it's delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I need it delivered on a certain date.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+When should I expect my card?,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+How long does it take to get my card? Can I choose when to receive it?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+How long will it take for the card to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_arrival
+How fast can you deliver?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+"Ordered awhile back, what is the ETA in the US?",card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+How long should I expect for the card to arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_arrival
+Whats the delivery time to the United States?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+When will the card arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_not_working
+Send my card as soon as you are able to.,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+When are cards delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+How long does shipping take to get to a US destination?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+Can I get my card expedited?,card_delivery_estimate,card_arrival,card_delivery_estimate,card_delivery_estimate
+How long until my card is delivered?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I need my card to come as soon as possible.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_arrival
+When can I expect to receive my new card?,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+I am waiting for my card to arrive.,card_delivery_estimate,card_arrival,card_arrival,card_arrival
+I need my card as soon as possible.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_arrival
+I need it delivered by Saturday.,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+What's the U.S. Delivery time?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+When will my card arrive?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+can I choose a date for delivery?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+Can I make sure my card is delivered on a specific day?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+Can I have it be delivered at a certain time?,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate,card_delivery_estimate
+I've tried my card a bunch of times and it never worked.,card_not_working,card_arrival,card_arrival,card_not_working
+I can't get my card to work.,card_not_working,card_not_working,card_not_working,card_not_working
+My card appears to be broken how can I fix it?,card_not_working,card_not_working,card_not_working,card_not_working
+How do I know why my card isn't working?,card_not_working,card_not_working,card_not_working,card_not_working
+My card broke.,card_not_working,card_not_working,card_not_working,card_not_working
+My card won't work.,card_not_working,card_not_working,card_not_working,card_not_working
+Why is my card not working?,card_not_working,card_not_working,card_not_working,card_not_working
+Can you please identify the problem with my bank card?,card_not_working,card_not_working,card_not_working,failed_transfer
+How do I unblock my card using the app?,card_not_working,card_arrival,card_arrival,failed_transfer
+My card does not work,card_not_working,card_not_working,card_not_working,card_not_working
+How can I get my physical card to work?,card_not_working,card_not_working,card_not_working,card_not_working
+Can someone assist me by explaining why my card is not working?,card_not_working,card_not_working,card_not_working,card_not_working
+Help me.  My card doesn't work.,card_not_working,card_not_working,card_not_working,card_arrival
+Can a card stop working?,card_not_working,card_not_working,card_not_working,card_not_working
+I think my card is broken,card_not_working,card_not_working,card_not_working,card_not_working
+Why isn't my card working?,card_not_working,card_not_working,card_not_working,card_not_working
+My card isn't working anymore.,card_not_working,card_not_working,card_not_working,card_not_working
+My card was declined today when eating and I need to know what's wrong.,card_not_working,card_not_working,declined_cash_withdrawal,declined_cash_withdrawal
+My card doesn't work.,card_not_working,card_not_working,card_not_working,card_not_working
+How can I resolve a problem where my card won't go through at all?,card_not_working,card_not_working,card_not_working,card_not_working
+My actual card isn't working.,card_not_working,card_not_working,card_not_working,card_not_working
+Is my card broken?,card_not_working,card_not_working,card_not_working,card_not_working
+I broke my card,card_not_working,card_not_working,card_not_working,card_not_working
+My card stopped working,card_not_working,card_not_working,card_not_working,card_not_working
+"My card is broke, what do I do?",card_not_working,card_not_working,card_not_working,card_not_working
+"I tried using my card today and it's not working, can you help me?",card_not_working,card_not_working,card_not_working,card_not_working
+My card stopped working when I use it,card_not_working,card_not_working,card_not_working,card_not_working
+I can't use my card.,card_not_working,card_not_working,card_not_working,card_not_working
+Need help with my card. It's not working.,card_not_working,card_not_working,card_not_working,card_not_working
+I cannot use my card.,card_not_working,card_not_working,card_not_working,card_not_working
+The card I've got seems to be broken.,card_not_working,card_not_working,card_not_working,card_not_working
+My card isn't working,card_not_working,card_not_working,card_not_working,card_not_working
+My card suddenly quit working.,card_not_working,card_not_working,card_not_working,card_not_working
+I have tried to use my card several times and it does not work.,card_not_working,card_not_working,card_not_working,card_not_working
+The card I have doesn't work.,card_not_working,card_not_working,card_not_working,card_not_working
+My card doesn't accept any transaction at all. What's wrong??,card_not_working,card_not_working,card_not_working,card_not_working
+How can i check if my card is working?,card_not_working,card_not_working,card_not_working,card_not_working
+Nothing goes through on my card.,card_not_working,card_arrival,card_arrival,card_arrival
+How do I find out why my card won't work?,card_not_working,card_not_working,card_not_working,card_not_working
+"Could it be that I deactivated my card, its not working?",card_not_working,card_not_working,card_not_working,card_not_working
+"My entire gym bag, including my wallet, was stolen out of my locker today. Everything in my wallet is gone - how do I block the card to make it can't be used?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I can't find my card and think it may have been stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"I cant find my card, it's gone.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+My card is lost! What can I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I lost my card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Oh no!  I lost my card!  Help!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"I believe my card has been stolen, what can I do about this situation? It's urgent.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Help! Someone stole my card!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Help.  I have a stolen card!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"card is lost, please help",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+How do I report my card stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+My card is gone I think it was stolen,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Is a copy of the police report necessary for completing the report process?,lost_or_stolen_card,exchange_rate,exchange_rate,lost_or_stolen_card
+I lost my wallet today with all my credit cards. Will you please block the card and send a replacement?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+How do I deal with a stolen card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Can you freeze my card it was stolen,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Help!  I can't find my card.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+What should I do if I lost my card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I need help with a lost card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I think my card was stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"Someone stole my wallet earlier today, not sure exactly when, probably on Piccadilly circus. Can you check if there were any attempts to use the card and obviously block it?",lost_or_stolen_card,card_not_working,lost_or_stolen_card,card_not_working
+I think I lost my card . I dont know how long it has been missing. Can you see if maybe someone else has been using it?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,card_not_working
+How can I freeze a stolen card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+What should I do if my card is missing?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+My bags were stolen. I need a new card but need to cancel the stolen one.,lost_or_stolen_card,cancel_transfer,lost_or_stolen_card,lost_or_stolen_card
+Somehow I am missing my card.  What should I do?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+My card was taken from me,lost_or_stolen_card,card_arrival,card_arrival,card_arrival
+My card got lost.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Some idiot stole my card.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+How do I report my card lost or stolen?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+My card is lost! What do I do now?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I'm in Spain and my stuff has been stolen. My card was with it and I need a new one shipped and the old one frozen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I believe my credit card was stolen.,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,card_arrival
+How do I report a stolen card?,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+"Somebody has stolen my card, I need help please.",lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I cannot find my credit card.,lost_or_stolen_card,card_arrival,lost_or_stolen_card,card_arrival
+Are you able to locate my card?,lost_or_stolen_card,card_arrival,card_arrival,card_arrival
+My card got stolen!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+Help me please!  My card was stolen!,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card,lost_or_stolen_card
+I made a transaction this morning and would like to revert it.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Can i cancel a charge?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Can I cancel my transaction?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I made a transaction but did it to the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Tell me how to cancel a transfer.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I need you to cancel a transfer that I made.  It is the wrong account number and the app won't let me stop the transaction.  Please stop it!,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+"I need to cancel my recent transfer immediately, I made a mistake there, please help quickly before it goes through",cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I would like to revert a transaction I did this morning,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+If I make a transaction can I cancel it?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+How can I cancel a transfer?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Is there any way to cancel a transfer?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I accidentally made a transaction to the wrong account.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I want to cancel a transfer right away! Can you help?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Help me cancel my transaction,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+"This is URGENT, I typed the wrong payment information for a payment I needed to make and have clicked send, I need to reverse the transaction immediately.",cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Can I cancel a transfer,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I want to reverse my transaction from earlier,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Is there a way to revert my transaction from this morning?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I'd like to cancel a transfer,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Can I cancel a transfer if is already processed?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I transferred the wrong amount and would like to cancel the transaction.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I made a mistake when I did a transfer so now what can I do to fix that?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I need to cancel an incorrect transaction.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+How do I cancel my transfer?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I made a mistake with a transaction!,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I submitted a transaction to the incorrect account.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+The transfer I just made needs to be cancelled right now. It was my mistake. Please help me cancel it before it goes through!,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I want to go back on what I did this morning,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Can a transaction be cancelled?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+How do i cancel my transaction?,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+My transaction needs to be canceled.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I need to make an immediate cancellation related to a transfer. This was a mistake. Please assist quickly so this does not actually go through.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I made a mistake and need to cancel a transaction,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I made an error in payment yesterday and I need it fixed asap because it's for my rent tomorrow.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+Cancel my last transfer,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+"My recent transfer needs to be cancelled immediately; it was a mistake, please can you cancel it before it goes through?",cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I need help cancelling a transaction.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+I don't want the transaction to go through now,cancel_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+Can I change the amount I made on a payment that I made to the payment is correct.,cancel_transfer,card_payment_not_recognised,card_payment_not_recognised,cancel_transfer
+Please help me!  I need to cancel a transaction.,cancel_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+"I completed an in country transfer a few days ago and was sure to check the account information several times since the transaction was completed, but the funds are still not available. What is the problem?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+My money transfer has not arrived.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I am still waiting for a transaction to be completed,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I made a money transaction but the recipient can't see it,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I tried to send someone money but they haven't received it.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+How long does it take for a transfer to get to a recipient?,transfer_not_received_by_recipient,card_delivery_estimate,card_delivery_estimate,transfer_not_received_by_recipient
+How can the recipient see my money transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I transferred money but the recipient says it has not arrived. Why would this be?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+The transfer I did hasn't arrived,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+how long do money transfers take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I transferred some money and it didint arrive,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+Where is the transfer I started?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+transaction failed?,transfer_not_received_by_recipient,failed_transfer,failed_transfer,failed_transfer
+"I just finished sending money, but it's not logging on the recipient side.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I completed a money transaction but the recipient hasn't received it,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+The receipient doesn't see my money transfer.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I need to find out why my transfer didn't get there.,transfer_not_received_by_recipient,failed_transfer,failed_transfer,failed_transfer
+"I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I sent money.  They haven't received it.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"The day before yesterday, I performed a transfer which was within this country. It still hasn't gone through. Can you check on that? The account number is definitely correct, as I've checked and double checked.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I transferred some money but the receiver can't pick it up for some reason.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+Where is the transaction I made to a friend?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+My friend still hasn't gotten a transaction I made.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+Im waiting for my transaction to go through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I made a transaction and it is taking a very long time to go through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,cancel_transfer
+Is there a reason why my transaction is taking so long?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+How long will it take for my transaction to be completed?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I sent some money and the receiver can't access it.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+The person I sent money to hasn't gotten it yet!,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+When will my funds transfer?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"How long does it take for transfers to finish?  I sent funds to my pal, and she says that she has not gotten anything.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+"How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+How long until my friend receives my transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+Why hasn't my recipient received their money?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I am still awaiting the completion of the transaction.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I transferred some money but the recipient is having trouble withdrawing.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+I have a strange payment in my statement,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There is a charge on my card that I did not make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I saw a payment i did not do,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There is a payment that is not mine in the app.  Please advise/,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+An unauthorized payment is in my app,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I did not make this card payment.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+What should I do if I see a payment I didn't make?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I found an unauthorized card payment,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+there is a transaction on my account that i didnt make,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I don't recall making that payment?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There are some payments with my card that I don't know where they are coming from. Just checked today and it's been since a couple days as well! What to I do? Can I revert this retrospectively? My card needs to be frozen immediately as well!,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Has someone accessed my card there are payments I did not make that are showing up on the app.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,lost_or_stolen_card
+There are some strange charges on my card that I didn't make from a few days ago.  Is my card stolen and if so should I cancel it?  Will I get refunded the charges?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Why would there be a payment on my account I don't recognize?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I have a payment I didn't do,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There is a payment that is not mine.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_wrong_exchange_rate
+Can you freeze my account?  I just saw there are transactions on my account that I don't recognize.  How can I fix this?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There is a card payment I do not recognise.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I don't recognise a card payment,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Payment i did not do,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+"Please put a freeze on my card,  I am worried there has been some payments on it and I don't know what for.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I think my statement has a fraudulent charge,card_payment_not_recognised,failed_transfer,failed_transfer,failed_transfer
+"I'm concerned about a payment that has recently been made on my card.  I do not recognize the name that the transaction went to, can you help me?",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!,card_payment_not_recognised,lost_or_stolen_card,lost_or_stolen_card,cancel_transfer
+I have a payment listed in error.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_wrong_exchange_rate
+What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I'm not familiar with a card payment.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I have an unauthorized transaction on my statement,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+There is a payment in the App that is not mine.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I don't know where this transaction came from?,card_payment_not_recognised,failed_transfer,failed_transfer,failed_transfer
+I see a charge on my account that I don't recall making. I feel like my account may have been compromised.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+"I know I didn't make this payment showing up on my card, I don't remember this person at all.",card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Somebody used my card to make a purchase,card_payment_not_recognised,card_not_working,card_not_working,card_arrival
+There's a recent charge on my card that I know I didn't make because I've never seen the name before. Can we investigate this?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Some of my card payments look different than where I purchased products from. Why is that?,card_payment_not_recognised,card_arrival,card_payment_not_recognised,card_arrival
+There is a strange payment on my statement. What should I do?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+I think there has been a purchase made that wasn't by me.,card_payment_not_recognised,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate
+There is a fraudulent charge on my statement.,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+What is the payment in my account that I did not do?,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+In my statement there is a payment that is I do not recognize,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised,card_payment_not_recognised
+Can you tell me why you won't let me get my own money out of the money machine? I know I used the right PIN.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+My withdrawal was cancelled.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+This is very frustrating. I can't get my card to work on any ATM I try and I've tried 3 of them so far. What's going on? Can you please fix this issue immediately?,declined_cash_withdrawal,card_not_working,card_not_working,card_not_working
+The ATM did not allow me to withdraw,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why was my ATM transaction cancelled?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The ATM keeps declining my card. I tried at a couple different ATMs. Can you tell me if there's a problem with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I was at the ATM trying to made a withdraw and I was declined.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The ATM didn't let me get any cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I want to know why I have been unable to withdrawn funds.,declined_cash_withdrawal,failed_transfer,failed_transfer,cash_withdrawal_charge
+"I need your help to check my account, please! My card keeps being declined at the ATM, and I've already tried two different ones!",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+"Hi, My card withdrawal was declined this morning. It was working fine till yesterday. Please check and inform me.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+"Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I tried to make a cash withdrawal and it was declined. Why did this happen?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I can't get money out of the ATM,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The ATM is declining my card. I tried at two different ATMs. Can you tell me if there's anything wrong with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The withdrawal was declined I am unsure as to why this happened?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I was declined when I tried to get cash.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why was I declined at the ATM today when I was trying to make a withdraw?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+What are some reasons that would cause ATM machines to decline my card? It has happened to me multiple times!,declined_cash_withdrawal,card_arrival,declined_cash_withdrawal,card_arrival
+Why did the ATM machine fail to give me a cash withdrawal?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+My ATM transaction was unsuccessful.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I attempted to get cash but was declined.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I tried to withdraw money but I was declined!,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+How come I can't take money out of the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The ATM keeps declining my card. I tried at two different ATMs. Can you tell me if there's an issue with my account?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why was my cash withdrawal declined?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why could I not get cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+why couldn't I get cash in the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why can't I get cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why didn't the ATM give me my money?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+i tried to withdraw money from an atm and i was declined on front of my friends. Why did this happen?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The ATM isn't giving out any money.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why was I declined getting cash?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+I couldn't get cash at the atm,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+"Oh my goodness, my card has been declined twice at ATM! I tried two different ATM, but each one declined my card! Can you tell me what's going on with my account?",declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Why could I not choose cash at the ATM?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+My cash withdrawl was declined why?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+Is there a reason that the ATM declined my transaction?,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+The cash I tried to draw from the ATM was not approved.,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+atm would not give me cash,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal,declined_cash_withdrawal
+dont understand why transfer failed,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Please help me make a transfer. I keep receiving an error and I'm trying to make the initial mortgage payment for a flat I'm buying. What is the deal here?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer didn't work,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"Fix your system. I can't make transfers, I've tried like 5 times already.",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Tell me why my transfer failed!,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer did not go through.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why was I not able to complete a transfer?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Can you help me figure out what's happening? I'm trying to transfer money to a friend but it keeps getting returned. I'm not sure what i'm doing wrong.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why did my transfer not go through?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer didn't go through.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+I could not get my transfer to happen correctly and was wondering why?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+how come my transfer didn't work,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"I transferred my funds, why did it not go through?",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why has my transfer failed?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why did my transfer fail?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why hasn't my transfer been made?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer will not go through.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer keeps failing and I just want to transfer the money can you please make it work?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why would a transfer fail?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+What are your policies for card transfers?,failed_transfer,exchange_rate,exchange_rate,cash_withdrawal_charge
+Is the system down? I've been trying to do a transfer and have failed?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+I tried to make a transfer but it failed,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why couldn't I complete a transfer?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer appeared not to work.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+What is stopping my money from transferring?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",failed_transfer,cancel_transfer,cancel_transfer,cancel_transfer
+My attempted transfer failed.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"I can not seem to make a successful transfer, can you tell me what I'm doing wrong?",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"Please help me as i am continuously facing the issue in transferring money to my friends, as all my transactions are getting failed.",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"I am trying to make a transfer and am unsuccessful, can you please tell me why?",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+My transfer did not seem to work.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+"I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!",failed_transfer,failed_transfer,failed_transfer,failed_transfer
+help me with my transfer,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Says my transfer can't be completed?,failed_transfer,transfer_not_received_by_recipient,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+can you tell me why my transfer failed?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Why didn't my transfer go through?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+Can you provide a reason as to why my transfer did not work?,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+I tried to transfer money and it did not work.,failed_transfer,failed_transfer,failed_transfer,failed_transfer
+I see some fees for cash withdraw.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+How come I was charged extra when I withdrew cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why am I being charged when I withdraw cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+What is this charge on my account for a cash withdrawl?,cash_withdrawal_charge,failed_transfer,cash_withdrawal_charge,card_payment_not_recognised
+Why are fees charged on cash withdrawals? I went to withdraw some money earlier today after shopping. There's a fee that wasn't there before.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"How come you charge for cash withdrawals? I withdrew cash after buying groceries today, and there seems to be a new fee",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+It looks like I was charged a withdrawal fee for going to my ATM. Why is that because I haven't been charged previously for doing so?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"Do ATM cash withdrawals carry a charge now? They've been free in the past, but all of a sudden I have to pay to make ATM withdrawals?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why is there an extra charge for money that was withdrawn?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why was I charged a fee for withdrawing cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why did I get a fee?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why did my cash get charged a fee that should not be there.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why did I have to pay a fee when I got cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"Hi, I am calling about a recent transaction that has happened on my account.  I recently went to the ATM, and tried to make a withdrawal on my account.  I just happened to check my transaction slip and noticed a fee for my withdrawal.  How can I resolve this, I didn't know fees were charged for this type of action.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+A fee was charged for my recent withdrawal.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I got a fee for an ATM withdrawal.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+What is the reason for this fee I got after a simple cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Did you start charging for cash withdrawals? I thought it was free so far but noticed suddendly there is a fee. How much do I need to pay?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Is there a fee for withdrawing cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"I've notice I was charged for withdrawing cash, can you explain why?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why was my account charged for using an ATM?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why is there a charge on my account for taking out cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+An ATM fee was attached to my recent withdrawal.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I thought cash withdrawals didn't have a fee,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why did I get charged a fee when I tried to obtain cash?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"While I was checking out in the grocery store, I realized I needed cash so I requested some.  However, I noticed there was a fee for this transaction.  Why did I get charged a fee?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Using an ATM caused me to incur an additional fee. Why?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I was charged extra for a withdrawal,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Is there a limit on how much I can withdraw from my account without being charged?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"More fees, this time for withdrawing my own cash. Why are you robbing me?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I have never been charged a fee for cash withdrawal before. When did that change?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I was charged for a cash withdrawal.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why did you charge me for a cash withdrawal?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I took cash and got charged a fee,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Was charged an ATM fee despite it being a small withdrawal on the 1st day of the month. I thought I was allowed 200 per month?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+I had a wrong fee charged at this ATM.,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+"When I got cash, I'm pretty sure there was a glitch that overcharged me.",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,card_payment_wrong_exchange_rate
+"My account got charged for taking out cash, why did this happen?",cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge
+Why is there a fee for withdrawing?,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge,cash_withdrawal_charge

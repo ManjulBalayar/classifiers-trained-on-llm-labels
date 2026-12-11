@@ -1,0 +1,138 @@
+{
+  "selection_metric": "validation_macro_f1",
+  "random_seed": 42,
+  "fit_on": "train_only",
+  "selected": [
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9507246376811594,
+      "val_macro_f1": 0.9448653626771187,
+      "test_accuracy": 0.9416666666666667,
+      "test_macro_f1": 0.9420311550172845
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9478260869565217,
+      "val_macro_f1": 0.9429814269125535,
+      "test_accuracy": 0.9375,
+      "test_macro_f1": 0.937748186948686
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.1,
+      "train_accuracy": 0.9992732558139535,
+      "train_macro_f1": 0.9991966593153415,
+      "val_accuracy": 0.9043478260869565,
+      "val_macro_f1": 0.8961001492839346,
+      "test_accuracy": 0.9145833333333333,
+      "test_macro_f1": 0.9139596050862487
+    }
+  ],
+  "grid": [
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 0.1,
+      "train_accuracy": 0.8539244186046512,
+      "train_macro_f1": 0.8149404080631095,
+      "val_accuracy": 0.8376811594202899,
+      "val_macro_f1": 0.7871334509864504,
+      "selected": false
+    },
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 0.9869186046511628,
+      "train_macro_f1": 0.9855841911642655,
+      "val_accuracy": 0.9449275362318841,
+      "val_macro_f1": 0.9383242000929943,
+      "selected": false
+    },
+    {
+      "model": "logistic_regression",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9507246376811594,
+      "val_macro_f1": 0.9448653626771187,
+      "selected": true,
+      "test_accuracy": 0.9416666666666667,
+      "test_macro_f1": 0.9420311550172845
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 0.1,
+      "train_accuracy": 0.9847383720930233,
+      "train_macro_f1": 0.9842707132230591,
+      "val_accuracy": 0.9333333333333333,
+      "val_macro_f1": 0.9278243897885696,
+      "selected": false
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 1.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9478260869565217,
+      "val_macro_f1": 0.9429814269125535,
+      "selected": true,
+      "test_accuracy": 0.9375,
+      "test_macro_f1": 0.937748186948686
+    },
+    {
+      "model": "linear_svm",
+      "param_name": "C",
+      "param_value": 10.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9478260869565217,
+      "val_macro_f1": 0.9417789139713569,
+      "selected": false
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.01,
+      "train_accuracy": 0.9992732558139535,
+      "train_macro_f1": 0.9991966593153415,
+      "val_accuracy": 0.9014492753623189,
+      "val_macro_f1": 0.8910914981358794,
+      "selected": false
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 0.1,
+      "train_accuracy": 0.9992732558139535,
+      "train_macro_f1": 0.9991966593153415,
+      "val_accuracy": 0.9043478260869565,
+      "val_macro_f1": 0.8961001492839346,
+      "selected": true,
+      "test_accuracy": 0.9145833333333333,
+      "test_macro_f1": 0.9139596050862487
+    },
+    {
+      "model": "perceptron",
+      "param_name": "eta0",
+      "param_value": 1.0,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "val_accuracy": 0.9014492753623189,
+      "val_macro_f1": 0.8933364277460499,
+      "selected": false
+    }
+  ]
+}
