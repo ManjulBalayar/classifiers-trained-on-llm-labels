@@ -7,10 +7,11 @@ __pycache__/
 *.out
 missfont.log
 
-# Reports, slides, and the class template stay on this machine
+# Reports, slides, the class template, and the Colab notebook stay on this machine
 *.tex
 *.pdf
 *.pptx
+*.ipynb
 
 # Incomplete local few-shot run and scratch backups
 data/labels/train_llm_fewshot.csv
